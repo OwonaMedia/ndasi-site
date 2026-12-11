@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nos Produits | Ndasi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="assets/product-explorer.css">
-    <!-- slide-menu styles: style.css (AUDIT FIX) -->
-    <!-- NDASI_SEO -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nos Produits | Ndasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/product-explorer.css">
+<!-- NDASI_SEO -->
     <meta name="description" content="Catalogue Ndasi : blocs creux, pavés autobloquants et BTS/SEB avec formats et photos pour chantiers au Cameroun.">
     <link rel="canonical" href="https://ndasi.com/products-fr.html">
     <link rel="alternate" hreflang="en" href="https://ndasi.com/products.html">
@@ -36,53 +36,52 @@
 </head>
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <a href="index-fr.html" class="logo">
-            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo">
-        </a>
-        <!-- Hamburger Button -->
-        <button class="hamburger-btn" id="hamburgerBtn" onclick="toggleSlideMenu()" aria-label="Basculer le menu de navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </header>
-    <!-- Slide Menu Overlay -->
-    <div class="slide-menu-overlay" id="slideMenuOverlay" onclick="toggleSlideMenu()"></div>
-    <!-- Slide Menu -->
-    <div class="slide-menu" id="slideMenu">
-        <!-- Navigation Links -->
-        <nav class="menu-nav-links">
-            <a href="about-fr.html" onclick="toggleSlideMenu()">À Propos</a>
-            <a href="production-fr.html" onclick="toggleSlideMenu()">Production</a>
-            <a href="products-fr.html" onclick="toggleSlideMenu()">Produits</a>
-            <a href="https://ndasi.com/shop/" onclick="toggleSlideMenu()">Boutique</a>
-            <a href="services-fr.html" onclick="toggleSlideMenu()">Services</a>
-            <a href="future-fr.html" onclick="toggleSlideMenu()">Innovation</a>
-            <a href="blog.php" onclick="toggleSlideMenu()">Blog</a>
-            <a href="https://cmrec.ndasi.com/?lang=fr" onclick="toggleSlideMenu()">Sécurité chantier</a>
-            <a href="contact-fr.html" onclick="toggleSlideMenu()">Contact</a>
-        </nav>
-        <!-- Language Switcher -->
-        <div class="menu-language-switcher">
-            <a href="products.html" class="lang-btn" title="English">EN</a>
-            <a href="products-fr.html" class="lang-btn active" title="Français">FR</a>
-        </div>
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="https://ndasi.com/products.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index-fr.html#prices">Prix</a>
+      <a href="index-fr.html#calculator">Calculateur</a>
+      <a href="index-fr.html#products">Produits</a>
+      <a href="index-fr.html#production">Production</a>
+      <a href="index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     </div>
+  </div>
+</header>
 
-    <section class="page-hero" style="height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 205px; position: relative;">
-        <div style="max-width: 900px; position: relative; z-index: 1;">
-            <h1 class="page-headline">Catalogue de Produits.</h1>
-            <p style="font-size: 1.25rem; color: var(--text-secondary); margin-top: 15px;">Spécifications techniques adaptées aux exigences structurelles, à l'esthétique et au budget.</p>
-        </div>
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at center, #ffffff 0%, #f5f5f7 100%);"></div>
-        <img src="pexels-ron-lach-8820182.jpg" style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; z-index: -1; border-radius: 0;" alt="Catalogue de Produits Background">
-    </section>
+<!-- ══════════ PAGE HEAD ══════════ -->
+<section class="page-head">
+  <div class="wrap">
+    <div class="kicker">03 — Catalogue technique</div>
+    <h1>Catalogue de <em>Produits.</em></h1>
+    <p>Spécifications techniques adaptées aux exigences structurelles, à l’esthétique et au budget.</p>
+  </div>
+</section>
 
-
-    <section class="cseb-advantages" style="max-width:1100px;margin:0 auto 40px;padding:0 20px;">
-      <div style="background:#f5f5f7;border:1px solid #d2d2d7;border-radius:16px;padding:24px 28px;">
+<!-- ══════════ CSEB ADVANTAGES (Bestand) ══════════ -->
+<section style="padding:56px 0 0">
+  <div class="wrap">
+    <div style="background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;">
         <h2 style="margin:0 0 12px;font-size:1.4rem;">Pourquoi choisir les CSEB plutôt que les parpaings en Afrique tropicale&nbsp;?</h2>
         <ul style="margin:0 0 0 1.2em;">
           <li style="margin:0 0 10px;"><strong>Confort thermique naturel.</strong> Grâce à leur masse thermique élevée et à la régulation de l’humidité, les murs en CSEB gardent les pièces plus fraîches sous climat tropical que les parpaings creux classiques.</li>
@@ -92,305 +91,167 @@
         </ul>
       </div>
     </section>
+  </div>
+</section>
 
-
-    <!-- BLOCS CREUX - GAMME COMPLÈTE -->
-    <section>
-        <h2 style="margin-bottom: 10px;">
-            <i class="fas fa-cube" style="margin-right: 15px; color: var(--accent-color);"></i>Blocs Creux - Gamme Complète
-        </h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary);">Blocs de ciment haute performance pour murs porteurs, fondations et applications structurelles lourdes.</p>
-
-        <div class="px-explorer" data-px-explorer data-categories="hollow"></div>
-    </section>
-
-    <!-- PAVÉS EN BÉTON -->
-    <section style="padding: 80px 20px; background: var(--bg-light);">
-        <h2 style="margin-bottom: 10px;">
-            <i class="fas fa-road" style="margin-right: 15px; color: var(--accent-color);"></i>Pavés en Béton Auto-bloquants
-        </h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary);">Solutions de pavage premium pour allées, patios et projets d'aménagement paysager.</p>
-
-        <div class="px-explorer" data-px-explorer data-categories="pavers"></div>
-    </section>
-
-    <!-- BLOCS DE TERRE STABILISÉE (SEB) - CONSTRUCTION DURABLE -->
-    <section style="padding: 80px 20px;">
-        <h2 style="margin-bottom: 10px;">
-            <i class="fas fa-leaf" style="margin-right: 15px; color: var(--accent-color);"></i>Blocs de Terre Stabilisée (SEB) - Construction Durable
-        </h2>
-        <p style="margin-bottom: 40px; color: var(--text-secondary);">Matériaux de construction négatifs en carbone fabriqués à partir de terre locale. Propriétés thermiques supérieures et avantages environnementaux.</p>
-
-        <div class="px-explorer" data-px-explorer data-categories="seb"></div>
-    </section>
-
-    <section class="official-tariff price-list" id="tarifs" style="max-width:1100px;margin:40px auto 0;padding:0 20px 80px;">
-      <div style="background:#f5f5f7;border:1px solid #d2d2d7;border-radius:16px;padding:24px 28px;">
-        <h2 style="margin:0 0 16px;font-size:1.4rem;">Liste des tarifs officiels</h2>
-        <div style="overflow-x:auto;">
-          <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;">
-            <thead>
-              <tr style="background:#1d1d1f;color:#fff;text-align:left;">
-                <th style="padding:12px 16px;font-weight:600;">Produit</th>
-                <th style="padding:12px 16px;font-weight:600;">Prix</th>
-                <th style="padding:12px 16px;font-weight:600;">Unité</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">Briques pour murs (Wall blocks)</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;font-weight:700;">375 FCFA</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">par unité</td>
-              </tr>
-              <tr style="background:#fafafa;">
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">Briques de fondation (Foundation blocks)</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;font-weight:700;">450 FCFA</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">par unité</td>
-              </tr>
-              <tr>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">Briques pour dalle (Decking blocks)</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;font-weight:700;">550 FCFA</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">par unité</td>
-              </tr>
-              <tr style="background:#fafafa;">
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">Briques CSEB (Compressed Stabilized Earth Blocks)</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;font-weight:700;">300 FCFA</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">par unité</td>
-              </tr>
-              <tr>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">Pavés autobloquants (Interlocking pavers)</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;font-weight:700;">12 000 FCFA</td>
-                <td style="padding:12px 16px;border-top:1px solid #d2d2d7;">par m²</td>
-              </tr>
-            </tbody>
-          </table>
+  <section class="sec" style="padding:70px 0 30px">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <div class="kicker" style="color:var(--terra)">Blocs Creux</div>
+          <h2>Gamme <em>complète.</em></h2>
         </div>
-        <p style="margin:16px 0 8px;">Livraison incluse dans la ville de Yaoundé. Hors Yaoundé : frais de livraison calculés après commande.</p>
-        <p style="margin:0 0 12px;">Paiement : Mobile Money (MTN / Orange Money via NotchPay, en FCFA) ou carte bancaire (Stripe).</p>
-        <p style="margin:0;"><a href="https://ndasi.com/shop/" style="font-weight:600;color:var(--accent-color,#0071e3);">Commander dans la boutique →</a></p>
+        <p>Blocs de ciment haute performance pour murs porteurs, fondations et applications structurelles lourdes.</p>
       </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="privacy-fr.html">Politique de Confidentialité</a>
-                <a href="terms-fr.html">Conditions d'Utilisation</a>
-                <a href="refunds-fr.html">Ventes et Remboursements</a>
-                <a href="legal-fr.html">Mentions Légales</a>
-            </div>
-            <div class="footer-social" aria-label="Réseaux sociaux">
-                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi sur Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
-                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi sur Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
-            </div>
-
-            <p>Copyright © 2023 Ndasi Owona.</p>
-        </div>
-    </footer>
-
-    <!-- Lightbox -->
-    <div id="lightbox" class="lightbox-overlay" style="display: none;">
-        <div class="lightbox-content">
-            <img id="lightbox-img" src="" alt="Full size image">
-            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-        </div>
+      <div class="px-explorer" data-px-explorer data-categories="hollow"></div>
     </div>
-
-    <!-- SCRIPTS -->
-    <script>
-        // Slide Menu Toggle Function
-        function toggleSlideMenu() {
-            const hamburgerBtn = document.getElementById('hamburgerBtn');
-            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
-            const slideMenu = document.getElementById('slideMenu');
-            const body = document.body;
-            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
-            const open = !slideMenu.classList.contains('active');
-            hamburgerBtn.classList.toggle('active', open);
-            slideMenuOverlay.classList.toggle('active', open);
-            slideMenu.classList.toggle('active', open);
-            body.classList.toggle('nav-open', open);
-            body.style.overflow = open ? 'hidden' : '';
-            // Hard guarantee: some WebViews ignored .slide-menu.active { transform }
-            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
-            slideMenuOverlay.style.opacity = open ? '1' : '0';
-            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
-            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
-            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        }
-        // Close menu on escape key
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                const slideMenu = document.getElementById('slideMenu');
-                if (slideMenu.classList.contains('active')) {
-                    toggleSlideMenu();
-                }
-            }
-        });
-
-        // Lightbox functionality
-        function openLightbox(imageSrc) {
-            // Create lightbox if it doesn't exist
-            let lightbox = document.getElementById('lightbox');
-            if (!lightbox) {
-                lightbox = document.createElement('div');
-                lightbox.id = 'lightbox';
-                lightbox.className = 'lightbox-overlay';
-                lightbox.innerHTML = `
-                    <div class="lightbox-content">
-                        <img id="lightbox-img" src="" alt="Full size image">
-                        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-                    </div>
-                `;
-                document.body.appendChild(lightbox);
-
-                // Add event listeners
-                lightbox.addEventListener('click', function(e) {
-                    if (e.target === this) {
-                        closeLightbox();
-                    }
-                });
-
-                document.addEventListener('keydown', function(e) {
-                    if (e.key === 'Escape') {
-                        closeLightbox();
-                    }
-                });
-            }
-            const lightboxImg = document.getElementById('lightbox-img');
-            lightboxImg.src = imageSrc;
-            lightbox.style.display = 'flex';
-        }
-
-        function closeLightbox() {
-            const lightbox = document.getElementById('lightbox');
-            if (lightbox) {
-                lightbox.style.display = 'none';
-            }
-        }
-    </script>
-
-    <style>
-        .lightbox-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.9);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 10000;
-            cursor: pointer;
-        }
-
-        .lightbox-content {
-            position: relative;
-            max-width: 90%;
-            max-height: 90%;
-        }
-
-        .lightbox-content img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-        }
-
-        .lightbox-close {
-            position: absolute;
-            top: -40px;
-            right: 0;
-            background: rgba(255, 255, 255, 0.2);
-            color: white;
-            border: none;
-            font-size: 30px;
-            cursor: pointer;
-            padding: 5px 10px;
-            border-radius: 5px;
-        }
-
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .card {
-            background: white;
-            border-radius: 12px;
-            padding: 25px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            border: 1px solid var(--border-color);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
-        }
-
-        .card img {
-            width: 100%;
-            border-radius: 8px;
-            margin-bottom: 20px;
-        }
-
-        .card h3 {
-            color: var(--text-primary);
-            margin-bottom: 15px;
-            font-size: 1.2rem;
-        }
-
-        .card ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .card li {
-            color: var(--text-secondary);
-            margin-bottom: 8px;
-            font-size: 0.9rem;
-        }
-
-        .card li strong {
-            color: var(--text-primary);
-        }
-    </style>
-
-<!-- NDASI_SEO_FAQ -->
-    <section class="seo-faq" aria-labelledby="seo-faq-heading">
-        <div class="inner-container" style="max-width: 900px; margin: 0 auto; padding: 60px 20px;">
-            <h2 id="seo-faq-heading" style="margin-bottom: 24px;">Questions fréquentes</h2>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Où se trouve Ndasi ?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi fabrique des matériaux de construction à son complexe d'usine à Mvan / Entrée Complexe Beac, Yaoundé, Cameroun. Contactez info@ndasi.com, téléphone +237 6 51 32 25 91 ou WhatsApp +237 6 51 32 25 91 pour visites et devis.</p>
-            </div>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Quels produits Ndasi fabrique-t-elle ?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi produit des blocs creux calibrés, des pavés béton autobloquants et des blocs de terre stabilisée (BTS/SEB) pour projets résidentiels, institutionnels et ONG au Cameroun.</p>
-            </div>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Que sont les blocs BTS ou SEB ?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Les blocs de terre stabilisée (BTS/SEB/CSEB) combinent sol local et faible liant, compressés hydrauliquement. Par rapport aux parpaings classiques en Afrique tropicale, ils offrent des intérieurs plus frais grâce à la masse thermique et à la régulation de l’humidité, demandent nettement moins de ciment, coûtent 300 FCFA l’unité, ont un meilleur bilan carbone, une bonne résistance, une bonne isolation phonique et une esthétique moderne.</p>
-            </div>
+  </section>
+  <section class="sec" style="padding:70px 0 70px">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <div class="kicker" style="color:var(--terra)">Pavés en Béton Auto-bloquants</div>
+          <h2>Pavage <em>premium.</em></h2>
         </div>
-    </section>
-<!-- /NDASI_SEO_FAQ -->
+        <p>Solutions de pavage premium pour allées, patios et projets d’aménagement paysager.</p>
+      </div>
+      <div class="px-explorer" data-px-explorer data-categories="pavers"></div>
+    </div>
+  </section>
+  <section class="sec" style="padding:70px 0 70px">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <div class="kicker" style="color:var(--terra)">Blocs de Terre Stabilisée (SEB)</div>
+          <h2>Construction <em>durable.</em></h2>
+        </div>
+        <p>Matériaux de construction négatifs en carbone fabriqués à partir de terre locale. Propriétés thermiques supérieures et avantages environnementaux.</p>
+      </div>
+      <div class="px-explorer" data-px-explorer data-categories="seb"></div>
+    </div>
+  </section>
 
-    <a class="facebook-float" href="https://m.me/272264419298083?ref=lang_fr" target="_blank" rel="noopener noreferrer" aria-label="Messenger">
-        <i class="fab fa-facebook-messenger" aria-hidden="true"></i>
-        <span class="facebook-tooltip">Écrivez-nous sur Messenger</span>
-    </a>
+<!-- ══════════ OFFICIAL PRICE LIST (Bestand) ══════════ -->
+<section class="sec" id="prices" style="padding:40px 0 90px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <div class="kicker" style="color:var(--terra)">03 — Catalogue technique</div>
+        <h2>Liste des tarifs officiels</h2>
+      </div>
+    </div>
+    <div class="price-card rv">
+      <div class="price-row">
+        <span class="idx">P—01</span>
+        <div><h3>Briques pour murs (Wall blocks)</h3></div>
+        <span class="use">par unité</span>
+        <div class="amount">375 <small>FCFA / par unité</small></div>
+        <a class="btn btn-dark btn-sm order-btn" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander</a>
+      </div>
+      <div class="price-row">
+        <span class="idx">P—02</span>
+        <div><h3>Briques de fondation (Foundation blocks)</h3></div>
+        <span class="use">par unité</span>
+        <div class="amount">450 <small>FCFA / par unité</small></div>
+        <a class="btn btn-dark btn-sm order-btn" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander</a>
+      </div>
+      <div class="price-row">
+        <span class="idx">P—03</span>
+        <div><h3>Briques pour dalle (Decking blocks)</h3></div>
+        <span class="use">par unité</span>
+        <div class="amount">550 <small>FCFA / par unité</small></div>
+        <a class="btn btn-dark btn-sm order-btn" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander</a>
+      </div>
+      <div class="price-row">
+        <span class="idx">P—04</span>
+        <div><h3>Briques CSEB (Compressed Stabilized Earth Blocks)</h3></div>
+        <span class="use">par unité</span>
+        <div class="amount">300 <small>FCFA / par unité</small></div>
+        <a class="btn btn-dark btn-sm order-btn" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander</a>
+      </div>
+      <div class="price-row">
+        <span class="idx">P—05</span>
+        <div><h3>Pavés autobloquants (Interlocking pavers)</h3></div>
+        <span class="use">par m²</span>
+        <div class="amount">12 000 <small>FCFA / par m²</small></div>
+        <a class="btn btn-dark btn-sm order-btn" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <a class="whatsapp-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20vos%20produits%20et%20souhaite%20un%20devis." target="_blank" rel="noopener noreferrer" aria-label="Devis WhatsApp">
-        <i class="fab fa-whatsapp" aria-hidden="true"></i>
-        <span class="whatsapp-tooltip">Demander un devis sur WhatsApp</span>
-    </a>
-<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+<!-- ══════════ FAQ (Bestand) ══════════ -->
+<section class="sec" style="background:var(--paper-2);border-top:1px solid var(--line);padding:80px 0">
+  <div class="wrap">
+    <div class="faq rv" style="margin-top:0">
+      <h3>Questions fréquentes</h3>
+      <div class="faq-item">
+        <button class="faq-q">Où se trouve Ndasi ?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Ndasi fabrique des matériaux de construction à son complexe d'usine à Mvan / Entrée Complexe Beac, Yaoundé, Cameroun. Contactez info@ndasi.com, téléphone +237 6 51 32 25 91 ou WhatsApp +237 6 51 32 25 91 pour visites et devis.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Quels produits Ndasi fabrique-t-elle ?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Ndasi produit des blocs creux calibrés, des pavés béton autobloquants et des blocs de terre stabilisée (BTS/SEB) pour projets résidentiels, institutionnels et ONG au Cameroun.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Que sont les blocs BTS ou SEB ?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Les blocs de terre stabilisée (BTS/SEB/CSEB) combinent sol local et faible liant, compressés hydrauliquement. Par rapport aux parpaings classiques en Afrique tropicale, ils offrent des intérieurs plus frais grâce à la masse thermique et à la régulation de l’humidité, demandent nettement moins de ciment, coûtent 300 FCFA l’unité, ont un meilleur bilan carbone, une bonne résistance, une bonne isolation phonique et une esthétique moderne.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="index-fr.html#products">Blocs creux</a></li>
+          <li><a href="index-fr.html#products">Fondation &amp; plancher</a></li>
+          <li><a href="index-fr.html#products">Pavés autobloquants</a></li>
+          <li><a href="index-fr.html#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="index-fr.html#prices">Prix officiels</a></li>
+          <li><a href="index-fr.html#production">Production</a></li>
+          <li><a href="index-fr.html#calculator">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
+    </div>
+  </div>
+</footer>
+
+<!-- floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20produits%20et%20j%27aimerais%20un%20devis." target="_blank" rel="noopener" aria-label="Demander un devis sur WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
 <script src="assets/products.js"></script>
 <script src="assets/product-explorer.js"></script>
+<script src="assets/ndasi.js"></script>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
 </body>
 </html>
