@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sales and Refunds | Ndasi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- slide-menu styles: style.css (AUDIT FIX) -->
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo">
+        </a>
+        <!-- Hamburger Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" onclick="toggleSlideMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="slideMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <!-- Slide Menu Overlay -->
+    <div class="slide-menu-overlay" id="slideMenuOverlay" onclick="toggleSlideMenu()"></div>
+    <!-- Slide Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <!-- Navigation Links -->
+        <nav class="menu-nav-links">
+            <a href="about.html" onclick="toggleSlideMenu()">About</a>
+            <a href="production.html" onclick="toggleSlideMenu()">Production</a>
+            <a href="products.html" onclick="toggleSlideMenu()">Products</a>
+            <a href="services.html" onclick="toggleSlideMenu()">Services</a>
+            <a href="future.html" onclick="toggleSlideMenu()">Innovation</a>
+            <a href="blog.php" onclick="toggleSlideMenu()">Blog</a>
+            <a href="https://cmrec.ndasi.com/?lang=en" onclick="toggleSlideMenu()">Site Security</a>
+            <a href="contact.html" onclick="toggleSlideMenu()">Contact</a>
+        </nav>
+        <!-- Language Switcher -->
+        <div class="menu-language-switcher">
+            <a href="refunds.html" class="lang-btn active" title="English">EN</a>
+            <a href="refunds-fr.html" class="lang-btn" title="Français">FR</a>
+        </div>
+    </div>
+
+    <section class="inner-container">
+        <h1 class="page-headline" style="font-size: 2.5rem;">Sales and Refunds</h1>
+        <p style="margin-bottom: 40px; color: var(--text-secondary);">Our commitment to customer satisfaction.</p>
+
+        <div style="max-width: 800px;">
+            <h3>1. Sales Policy</h3>
+            <p style="margin-bottom: 20px;">All sales are subject to product availability and credit approval. We reserve the right to refuse or cancel any order for any reason.</p>
+
+            <h3>2. Pricing</h3>
+            <p style="margin-bottom: 20px;">All prices are subject to change without notice. The price charged will be the price in effect at the time the order is placed.</p>
+
+            <h3>3. Payment Terms</h3>
+            <p style="margin-bottom: 20px;">Payment is due upon order placement unless otherwise arranged. We accept cash, bank transfer, and mobile money payments.</p>
+
+            <h3>4. Delivery</h3>
+            <p style="margin-bottom: 20px;">Delivery charges and estimated delivery times will be provided during the ordering process.</p>
+
+            <h3>5. Returns</h3>
+            <p style="margin-bottom: 20px;">Due to the nature of construction materials, returns are only accepted for damaged or defective products within 7 days of delivery.</p>
+
+            <h3>6. Refunds</h3>
+            <p style="margin-bottom: 20px;">Refunds for defective products will be processed within 14 business days after inspection and approval.</p>
+
+            <h3>7. Damaged Products</h3>
+            <p style="margin-bottom: 20px;">Please inspect products upon delivery. Any damage must be reported immediately and photographed.</p>
+
+            <h3>8. Contact for Issues</h3>
+            <p>For any sales or refund inquiries, please contact us at info@ndasi.com or call +237 6 51 32 25 91 (WhatsApp: +237 6 51 32 25 91).</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="legal.html">Legal</a></div>
+            <div class="footer-social" aria-label="Social media">
+                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
+                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+            </div>
+
+            <p>© 2023 Ndasi Owona.</p>
+        </div>
+    </footer>
+
+<script>
+        function toggleSlideMenu() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
+            const slideMenu = document.getElementById('slideMenu');
+            const body = document.body;
+            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
+            const open = !slideMenu.classList.contains('active');
+            hamburgerBtn.classList.toggle('active', open);
+            slideMenuOverlay.classList.toggle('active', open);
+            slideMenu.classList.toggle('active', open);
+            body.classList.toggle('nav-open', open);
+            body.style.overflow = open ? 'hidden' : '';
+            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
+            slideMenuOverlay.style.opacity = open ? '1' : '0';
+            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
+            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
+            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+</script>
+
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+</body>
+</html>

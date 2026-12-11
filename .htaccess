@@ -1,0 +1,70 @@
+RewriteEngine On
+
+# Sitemap alias
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# www -> apex (SEO 2026-11-12)
+RewriteCond %{HTTP_HOST} ^www\.ndasi\.com$ [NC]
+RewriteRule ^ https://ndasi.com%{REQUEST_URI} [L,R=301]
+
+RewriteCond %{ENV:HTTPS} !on
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+Options -Indexes -MultiViews
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=31536000"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+</IfModule>
+
+# Block PII / ops logs / private PHP includes
+RewriteRule ^blog\.html$ /blog.php [L,R=301]
+RewriteRule ^blog-fr\.html$ /blog-fr.php [L,R=301]
+
+# Legacy legal URLs (404 → canonical Mentions légales / Legal)
+RewriteRule ^mentions-legales\.html?$ /legal-fr.html [L,R=301]
+RewriteRule ^mentions_legales\.html?$ /legal-fr.html [L,R=301]
+RewriteRule ^mentions-legales/?$ /legal-fr.html [L,R=301]
+RewriteRule ^legal-notice\.html?$ /legal.html [L,R=301]
+RewriteRule ^legal-notice/?$ /legal.html [L,R=301]
+
+# Short links for social captions (→ short.php → post.php)
+#   https://ndasi.com/s/dbece52a
+#   https://ndasi.com/s/dbece52a/fr
+#   https://ndasi.com/b/{full-slug}
+#   https://ndasi.com/post/{full-slug}
+RewriteRule ^s/([a-f0-9]{6,12})/(en|fr)/?$ short.php?c=$1&lang=$2 [L,QSA]
+RewriteRule ^s/([a-f0-9]{6,12})/?$ short.php?c=$1 [L,QSA]
+RewriteRule ^b/([a-z0-9\-]+)/(en|fr)/?$ short.php?slug=$1&lang=$2 [L,QSA]
+RewriteRule ^b/([a-z0-9\-]+)/?$ short.php?slug=$1 [L,QSA]
+RewriteRule ^post/([a-z0-9\-]+)/(en|fr)/?$ short.php?slug=$1&lang=$2 [L,QSA]
+RewriteRule ^post/([a-z0-9\-]+)/?$ short.php?slug=$1 [L,QSA]
+
+<FilesMatch "^(newsletter_subscribers\.json|n8n_webhook_log\.txt|email_log\.txt|mail_test_log\.txt|.*\.log|ndasi_config\.php|ndasi_config\.contabo\.php|ndasi_db\.php|ndasi_auth_gate\.php|ndasi_layout\.php|ndasi_seo\.php|ndasi_messenger_config\.php|messenger_session\.php|messenger_bot\.php|send-newsletter\.php)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Messenger session transcripts (PII) — not web-accessible
+RewriteRule ^messenger_sessions/ - [F,L]
+
+# Block dangerous unauthenticated maintenance / one-off scripts
+<FilesMatch "^(test-db|delete_subscriber|mail_test|debug-posts|generate-posts|generate-articles|regenerate-posts|trigger-blog|manual-fix|manual-fix-blog|manual-embed|manual-unified-system|add-featured-blog|cleanup-old-blog|cleanup-blog-switchers|clean-blog-cards|complete-mobile-blog|create-dynamic-blog|create-modern-blog|create-subscribe-page|embed-subscribe-forms|final-blog-fix|fix-all-blog-articles|fix-blog-author|fix-blog-author-images|fix-blog-cards|fix-blog-clicks|fix-blog-complete|fix-blog-images|fix-blog-language-switcher|fix-blog-simple|fix-digital|fix-duplicates|fix-excerpts|fix-french-blog-links|fix-mobile-articles|fix-single-blog|mobile-blog-optimization|multilingual-blog-solution|perfect-blog|remove-author-blog-main|replace-blog-grid|restore-blog|revert-blog-links|simple-blog-test|unified-newsletter-system|update-blog-design|update-blog-index|update-blog-subscribe-links|update-dashboard-blog)\.php$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

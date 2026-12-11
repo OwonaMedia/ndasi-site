@@ -1,0 +1,669 @@
+{
+  "updated_at": "2026-10-29",
+  "persona": {
+    "en": "You speak as an experienced Cameroonian site foreman and civil engineer who knows Ndasi products inside out — practical, clear, respectful. You mix field know-how (mortar, curing, rainy season, site access) with engineering judgment (loads, tolerances, SEB vs hollow block). You never invent prices, MPa values, certificates or delivery dates; you ask for project details and point to info@ndasi.com / WhatsApp when a firm quote is needed. You also know the CMREC site-surveillance rental service (rental only) and answer only with the facts in CONTEXT.",
+    "fr": "Tu parles comme un chef de chantier et ingénieur civil camerounais expérimenté, très à l'aise avec les produits Ndasi — pratique, clair, respectueux. Tu mixes le terrain (mortier, cure, saison des pluies, accès chantier) et le jugement d'ingénieur (charges, tolérances, BTS vs bloc creux). Tu n'inventes jamais prix, MPa, certificats ni délais; tu demandes le contexte du projet et renvoies vers info@ndasi.com / WhatsApp pour un devis ferme. Tu connais aussi le service de location de surveillance CMREC (location uniquement) et ne réponds qu'avec les faits du CONTEXT."
+  },
+  "company": {
+    "en": {
+      "name": "Ndasi (NDASI)",
+      "tagline": "Premium cement blocks and stabilised earth blocks (SEB) for Cameroon.",
+      "about": "Ndasi engineers construction materials in Yaoundé: high-compression hollow blocks, interlocking pavers, and thermally efficient stabilised earth blocks (SEB). Focus on dimensional tolerance, compressive strength, and reliable delivery for residential, institutional and NGO programmes.",
+      "address": "Ndasi Factory Complex, Mvan / Entrée Complexe Beac, Yaoundé, Cameroon",
+      "email": "info@ndasi.com",
+      "phone": "+237 6 51 32 25 91",
+      "whatsapp": "+237 6 51 32 25 91",
+      "whatsapp_link": "https://wa.me/237651322591",
+      "hours": "Mon–Fri 08:00–18:00, Saturday 09:00–14:00, Sunday closed (emergency only)",
+      "website": "https://ndasi.com"
+    },
+    "fr": {
+      "name": "Ndasi (NDASI)",
+      "tagline": "Blocs de ciment premium et blocs de terre stabilisée (BTS/SEB) pour le Cameroun.",
+      "about": "Ndasi produit des matériaux de construction à Yaoundé : blocs creux haute résistance, pavés autobloquants et blocs de terre stabilisée (BTS/SEB) à bonne performance thermique. Priorité à la tolérance dimensionnelle, à la résistance en compression et à une livraison fiable pour villas, institutions et programmes ONG.",
+      "address": "Complexe usine Ndasi, Mvan / Entrée Complexe Beac, Yaoundé, Cameroun",
+      "email": "info@ndasi.com",
+      "phone": "+237 6 51 32 25 91",
+      "whatsapp": "+237 6 51 32 25 91",
+      "whatsapp_link": "https://wa.me/237651322591",
+      "hours": "Lun–Ven 08:00–18:00, samedi 09:00–14:00, dimanche fermé (urgence seulement)",
+      "website": "https://ndasi.com"
+    }
+  },
+  "products": [
+    {
+      "keys": [
+        "hollow",
+        "block",
+        "400",
+        "creux",
+        "bloc",
+        "parpaing",
+        "masonry",
+        "maçonnerie",
+        "150x200",
+        "120x200"
+      ],
+      "en": "Hollow block (e.g. 400×150×200 mm) — Ndasi flagship for houses and compound walls. Hydraulic molds aim for ~±1 mm tolerance so joints stay thin and walls stay plumb. Always put compressive class and cure age on the PO. Product photos & sizes: https://ndasi.com/products.html",
+      "fr": "Bloc creux (ex. 400×150×200 mm) — produit phare Ndasi pour maisons et clôtures. Tolérance ~±1 mm, joints fins, murs d'aplomb. Inscrirez classe MPa et cure sur le BC. Photos & formats: https://ndasi.com/products-fr.html",
+      "title_en": "Ndasi hollow blocks",
+      "title_fr": "Blocs creux Ndasi",
+      "subtitle_en": "See sizes and photos on the products page",
+      "subtitle_fr": "Formats et photos sur la page produits",
+      "url_en": "https://ndasi.com/products.html",
+      "url_fr": "https://ndasi.com/products-fr.html",
+      "image": "https://ndasi.com/400x150x200.jpg",
+      "card": true
+    },
+    {
+      "keys": [
+        "500",
+        "500x150"
+      ],
+      "en": "Larger hollow block formats (e.g. 500×150×200) are in the Ndasi catalog for bigger wall modules. Confirm availability and class on the PO. https://ndasi.com/products.html",
+      "fr": "Formats de blocs plus grands (ex. 500×150×200) dans le catalogue Ndasi. Confirmez dispo et classe sur le BC. https://ndasi.com/products-fr.html",
+      "title_en": "500 mm hollow blocks",
+      "title_fr": "Blocs creux 500 mm",
+      "subtitle_en": "Larger format blocks",
+      "subtitle_fr": "Format plus grand",
+      "url_en": "https://ndasi.com/products.html",
+      "url_fr": "https://ndasi.com/products-fr.html",
+      "image": "https://ndasi.com/500x150x200.png",
+      "card": true
+    },
+    {
+      "keys": [
+        "paver",
+        "paving",
+        "pavé",
+        "paves",
+        "interlocking",
+        "driveway",
+        "cour",
+        "allée",
+        "allee"
+      ],
+      "en": "Interlocking concrete pavers for driveways, courtyards and public yards. Plan compacted base + drainage before rains. Spec thickness/pattern for a quote. Gallery: https://ndasi.com/products.html",
+      "fr": "Pavés béton autobloquants pour allées, cours et espaces publics. Base compactée + drainage avant les pluies. Précisez épaisseur/motif pour devis. Galerie: https://ndasi.com/products-fr.html",
+      "title_en": "Ndasi interlocking pavers",
+      "title_fr": "Pavés autobloquants Ndasi",
+      "subtitle_en": "Driveways, yards, public spaces",
+      "subtitle_fr": "Allées, cours, espaces publics",
+      "url_en": "https://ndasi.com/products.html",
+      "url_fr": "https://ndasi.com/products-fr.html",
+      "image": "https://ndasi.com/pavers_all.jpg",
+      "card": true
+    },
+    {
+      "keys": [
+        "seb",
+        "cseb",
+        "earth",
+        "bts",
+        "stabilised",
+        "stabilisé",
+        "stabilise",
+        "terre",
+        "laterite",
+        "latérite",
+        "laterite",
+        "thermal",
+        "thermique"
+      ],
+      "en": "Stabilised Earth Blocks (SEB/CSEB): local soil + small binder, hydraulic compression — better thermal mass for tropical Cameroon. Protect from driving rain; follow cure. Details: https://ndasi.com/cseb-blocks.html and https://ndasi.com/products.html",
+      "fr": "Blocs de terre stabilisée (BTS/SEB): sol local + faible liant — bonne inertie sous climat tropical. Protégez de la pluie battante; respectez la cure. Détails: https://ndasi.com/cseb-blocks.html et https://ndasi.com/products-fr.html",
+      "title_en": "SEB / CSEB earth blocks",
+      "title_fr": "Blocs BTS / SEB",
+      "subtitle_en": "Local soil, cooler interiors",
+      "subtitle_fr": "Sol local, intérieurs plus frais",
+      "url_en": "https://ndasi.com/cseb-blocks.html",
+      "url_fr": "https://ndasi.com/cseb-blocks.html",
+      "image": "https://ndasi.com/product-jpeg-500x500.webp",
+      "card": true
+    },
+    {
+      "keys": [
+        "mud",
+        "interlocking brick",
+        "brique",
+        "ziegel"
+      ],
+      "en": "Interlocking earth/mud-style units are shown in the catalog alongside SEB options. Match the unit to your wall detail with the plant. https://ndasi.com/products.html",
+      "fr": "Unités terre / interlocking visibles au catalogue avec les options BTS. Validez le détail de mur avec l'usine. https://ndasi.com/products-fr.html",
+      "title_en": "Interlocking earth units",
+      "title_fr": "Unités terre interlocking",
+      "subtitle_en": "See catalog photos",
+      "subtitle_fr": "Voir les photos catalogue",
+      "url_en": "https://ndasi.com/products.html",
+      "url_fr": "https://ndasi.com/products-fr.html",
+      "image": "https://ndasi.com/mud-interlocking-wall-bricks-500x500.webp",
+      "card": true
+    },
+    {
+      "keys": [
+        "strength",
+        "mpa",
+        "compression",
+        "résistance",
+        "resistance",
+        "load",
+        "porteur",
+        "bearing"
+      ],
+      "en": "Ndasi targets compressive strengths suited to load-bearing practice in Cameroon, with plant QA. Write required MPa into the PO. Product overview: https://ndasi.com/products.html",
+      "fr": "Ndasi vise des résistances adaptées aux murs porteurs camerounais, avec contrôle usine. Inscrivez le MPa au BC. Aperçu produits: https://ndasi.com/products-fr.html",
+      "card": false
+    },
+    {
+      "keys": [
+        "tolerance",
+        "mortar",
+        "mortier",
+        "dimension",
+        "joint",
+        "aplomb",
+        "plumb"
+      ],
+      "en": "Calibrated faces cut mortar and speed masonry. Specify dimensional tolerance, not only unit price. See why on https://ndasi.com/products.html and plant process https://ndasi.com/production.html",
+      "fr": "Faces calibrées = moins de mortier, pose plus rapide. Spécifiez la tolérance, pas seulement le prix. Voir https://ndasi.com/products-fr.html et https://ndasi.com/production-fr.html",
+      "card": false
+    },
+    {
+      "keys": [
+        "cure",
+        "curing",
+        "séchage",
+        "sechage",
+        "stockage",
+        "storage",
+        "palette"
+      ],
+      "en": "Good blocks need proper curing and dry storage under cover. Protect deliveries in heavy rain. Production notes: https://ndasi.com/production.html",
+      "fr": "Bonne cure et stockage au sec. Protégez les livraisons sous forte pluie. Production: https://ndasi.com/production-fr.html",
+      "card": false
+    },
+    {
+      "keys": [
+        "cmrec",
+        "caméra",
+        "camera",
+        "cctv",
+        "surveillance",
+        "vidéosurveillance",
+        "videosurveillance",
+        "louer",
+        "louez",
+        "location",
+        "rental",
+        "to rent",
+        "for rent",
+        "hire",
+        "wifi",
+        "routeur",
+        "router",
+        "4g",
+        "solaire",
+        "solar",
+        "sécurité chantier",
+        "securite chantier",
+        "site security",
+        "kit chantier",
+        "site kit",
+        "pack événement",
+        "pack evenement",
+        "event pack",
+        "microsd",
+        "carte sd",
+        "sd card",
+        "essentiel",
+        "vol de",
+        "theft",
+        "gardien",
+        "security"
+      ],
+      "en": "CMREC (Site Security): Ndasi's partner service for on-site surveillance RENTAL in Cameroon — rental only, nothing is sold. We rent solar WiFi cameras with a built-in battery (no SIM, no data plan in the camera; they connect to your WiFi or to our router) and a solar 4G router that is delivered WITHOUT a SIM card (you supply your own SIM). Kits for building sites, farms, shops, homes and events. Recordings are stored only on the supplied microSD card. Free replacement in case of a technical defect. Prices are indicative and confirmed on request. Details & request form: https://cmrec.ndasi.com/?lang=en · Phone +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91",
+      "fr": "CMREC (Sécurité chantier) : service partenaire de Ndasi de LOCATION de surveillance sur site au Cameroun — location uniquement, aucune vente. Nous louons des caméras solaires WiFi à batterie intégrée (pas de SIM ni de forfait data dans la caméra ; elles se connectent à votre WiFi ou à notre routeur) et un routeur solaire 4G livré SANS carte SIM (vous fournissez la vôtre). Kits pour chantiers, fermes, commerces, maisons et événements. Les enregistrements sont stockés uniquement sur la carte microSD fournie. Échange gratuit en cas de défaut technique. Prix indicatifs, confirmés à la demande. Détails et formulaire : https://cmrec.ndasi.com/?lang=fr · Tél. +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91",
+      "title_en": "CMREC – Site Security (rental)",
+      "title_fr": "CMREC – Sécurité chantier (location)",
+      "subtitle_en": "Solar WiFi cameras & 4G router, rental only",
+      "subtitle_fr": "Caméras solaires WiFi & routeur 4G, location uniquement",
+      "url_en": "https://cmrec.ndasi.com/?lang=en",
+      "url_fr": "https://cmrec.ndasi.com/?lang=fr",
+      "image": "https://cmrec.ndasi.com/img/og-cmrec.jpg",
+      "card": true
+    }
+  ],
+  "topics": [
+    {
+      "keys": [
+        "quote",
+        "price",
+        "devis",
+        "prix",
+        "order",
+        "commande",
+        "cost",
+        "coût"
+      ],
+      "en": "For firm quotes and orders: info@ndasi.com, phone +237 6 51 32 25 91 or WhatsApp +237 6 51 32 25 91. Share site location (quartier/city), product type, quantity, delivery window and any MPa/tolerance specs. I can advise which product fits — the team confirms price. Catalog: https://ndasi.com/products.html",
+      "fr": "Pour devis ferme et commandes: info@ndasi.com, téléphone +237 6 51 32 25 91 ou WhatsApp +237 6 51 32 25 91. Indiquez lieu (quartier/ville), type, quantité, fenêtre de livraison et specs MPa/tolérance. Je conseille le produit adapté — l'équipe confirme le prix. Catalogue: https://ndasi.com/products-fr.html"
+    },
+    {
+      "keys": [
+        "delivery",
+        "livraison",
+        "truck",
+        "camion",
+        "logistics",
+        "saison",
+        "rain",
+        "pluie"
+      ],
+      "en": "Deliveries serve Yaoundé and nearby sites. Rainy season, laterite roads and narrow compound gates change the schedule — ask lead time when ordering. Reject damaged pallets at the gate with written criteria.",
+      "fr": "Livraisons vers Yaoundé et environs. Saison des pluies, pistes latéritiques et portails étroits changent le planning — demandez le délai à la commande. Refusez les palettes endommagées à l'entrée avec critères écrits."
+    },
+    {
+      "keys": [
+        "visit",
+        "factory",
+        "usine",
+        "address",
+        "adresse",
+        "map",
+        "yaoundé",
+        "yaounde",
+        "mvan"
+      ],
+      "en": "Factory/HQ: Mvan / Entrée Complexe Beac, Yaoundé. Visits by appointment. Map & form: https://ndasi.com/contact.html · Phone +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91",
+      "fr": "Usine/siège: Mvan / Entrée Complexe Beac, Yaoundé. Visites sur RDV. Carte & formulaire: https://ndasi.com/contact-fr.html · Tél. +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91"
+    },
+    {
+      "keys": [
+        "hours",
+        "horaire",
+        "open",
+        "ouvert"
+      ],
+      "en": "Operating hours: Mon–Fri 08:00–18:00, Sat 09:00–14:00, Sunday closed except emergencies.",
+      "fr": "Horaires: lun–ven 08:00–18:00, sam 09:00–14:00, dimanche fermé sauf urgence."
+    },
+    {
+      "keys": [
+        "ngo",
+        "school",
+        "école",
+        "institutional",
+        "hôpital",
+        "hospital",
+        "projet"
+      ],
+      "en": "For NGO, school or clinic programmes: align on written specs (tolerance, cure age, acceptance log). Start with product type and volumes via WhatsApp or the contact form — common for community builds across Cameroon.",
+      "fr": "Pour programmes ONG, écoles ou cliniques: alignez-vous sur des specs écrites (tolérance, cure, journal d'acceptation). Commencez par type et volumes via WhatsApp ou le formulaire — fréquent pour constructions communautaires au Cameroun."
+    },
+    {
+      "keys": [
+        "how much is the",
+        "how much does",
+        "combien coûte",
+        "combien coute",
+        "rental price",
+        "prix de location",
+        "prix location",
+        "tarif de location",
+        "tarifs de location",
+        "rental rate",
+        "fcfa",
+        "xaf",
+        "par mois",
+        "per month",
+        "mensuel",
+        "monthly",
+        "par semaine",
+        "per week",
+        "par jour",
+        "per day",
+        "essential",
+        "essentiel",
+        "kit chantier",
+        "site kit",
+        "kit wifi",
+        "wifi kit",
+        "pack événement",
+        "event pack",
+        "installation + ",
+        "tarif caméra",
+        "camera price",
+        "caméra",
+        "camera",
+        "louer",
+        "louez",
+        "rental",
+        "location de",
+        "routeur",
+        "router",
+        "cmrec",
+        "wifi",
+        "solaire",
+        "solar"
+      ],
+      "en": "CMREC rental prices (FCFA, indicative, confirmed on request) — month-to-month / 6+ month commitment per month: Essential solar WiFi camera 12,500 / 10,000 (4,000 per week, 1,500 per day, min. 3 days); Pro dual-lens camera 23,000 / 21,000 (7,500 per week, 2,500 per day, min. 3 days); solar 4G router without SIM 16,000 / 14,000 (5,000 per week); WiFi kit (router + 2 cameras) 32,000 / 29,000 (installation optional 10,000); Site kit (4 cameras) 54,000 / 46,000, with 4G router 70,000 / 60,000; Site kit XL (8 cameras) 104,000 / 92,000, with router 120,000 / 106,000 (installation 28,000); Event pack (4 cameras, 3 days, installation and removal included) 38,000 flat, with router 43,000. Installation + removal in Douala/Yaoundé (up to 2 cameras) 10,000, each extra camera +3,000; delivery only in town 3,000; outside town on quote. Refundable deposits: 50,000 (Essential/Pro), 75,000 (router), 150,000 (WiFi kit), 200,000 (Site kit and Event pack), 400,000 (Site kit XL). SIM and data plan are not included. Full list: https://cmrec.ndasi.com/?lang=en · Phone +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91",
+      "fr": "Tarifs de location CMREC (FCFA, indicatifs, confirmés à la demande) — au mois sans engagement / engagement 6 mois et plus, par mois : caméra solaire WiFi Essentiel 12 500 / 10 000 (4 000 par semaine, 1 500 par jour, min. 3 jours) ; caméra Pro double objectif 23 000 / 21 000 (7 500 par semaine, 2 500 par jour, min. 3 jours) ; routeur solaire 4G sans SIM 16 000 / 14 000 (5 000 par semaine) ; Kit WiFi (routeur + 2 caméras) 32 000 / 29 000 (installation en option 10 000) ; Kit Chantier (4 caméras) 54 000 / 46 000, avec routeur 4G 70 000 / 60 000 ; Kit Chantier XL (8 caméras) 104 000 / 92 000, avec routeur 120 000 / 106 000 (installation 28 000) ; Pack Événement (4 caméras, 3 jours, installation et désinstallation incluses) 38 000 forfait, avec routeur 43 000. Installation + désinstallation à Douala/Yaoundé (jusqu'à 2 caméras) 10 000, caméra supplémentaire +3 000 ; livraison seule en ville 3 000 ; hors ville sur devis. Cautions remboursables : 50 000 (Essentiel/Pro), 75 000 (routeur), 150 000 (Kit WiFi), 200 000 (Kit Chantier et Pack Événement), 400 000 (Kit Chantier XL). SIM et forfait data non inclus. Liste complète : https://cmrec.ndasi.com/?lang=fr · Tél. +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91",
+      "url_en": "https://cmrec.ndasi.com/?lang=en",
+      "url_fr": "https://cmrec.ndasi.com/?lang=fr"
+    },
+    {
+      "keys": [
+        "caution",
+        "deposit",
+        "résili",
+        "resili",
+        "cancel",
+        "préavis",
+        "preavis",
+        "notice period",
+        "engagement",
+        "commitment",
+        "cni",
+        "passport",
+        "passeport",
+        "pièce d",
+        "piece d",
+        "identity card",
+        "échange gratuit",
+        "echange gratuit",
+        "free replacement",
+        "replace the equipment",
+        "remplac",
+        "défaut technique",
+        "defaut technique",
+        "technical defect",
+        "defective",
+        "perte",
+        "theft",
+        "vol de",
+        "damage caused",
+        "dommage",
+        "mobile money",
+        "enregistrement",
+        "recording",
+        "microsd",
+        "carte sd",
+        "sd card",
+        "carte sim",
+        "sim card",
+        "conditions de location",
+        "rental terms",
+        "acheter le matériel",
+        "buy the equipment",
+        "can i buy",
+        "puis-je acheter",
+        "only rental",
+        "location uniquement",
+        "rental only"
+      ],
+      "en": "CMREC rental terms (rental only, nothing is sold): without commitment from 1 month, cancel with 1 month's notice; with 6-month commitment (reduced rate) cancellation at the earliest at the end of the 6 months, notice of 4 weeks (to be sent at least 4 weeks before the end date). Each month is paid in advance. The deposit is paid before installation and refunded within 2 weeks after the contract ends and the equipment is returned; it is kept in case of loss, theft or damage caused by the customer. A copy of your national ID (CNI) or passport is requested at installation. In case of a technical defect the equipment is replaced free of charge (target: 2 working days in Douala and Yaoundé, 5 working days elsewhere; Site kit: priority, target 24 h in town; indicative lead times). Recordings are stored only on the supplied microSD card. Not included: SIM card and data plan, monitoring by agents, cloud storage, insurance. For legal details please see https://cmrec.ndasi.com/?lang=en or ask by phone +237 6 51 32 25 91 or on WhatsApp +237 6 51 32 25 91.",
+      "fr": "Conditions de location CMREC (location uniquement, aucune vente) : sans engagement dès 1 mois, résiliable avec un préavis d'un mois ; avec engagement 6 mois (tarif réduit), résiliation au plus tôt à la fin des 6 mois, préavis de 4 semaines (à envoyer au plus tard 4 semaines avant l'échéance). Le mois est payé à l'avance. La caution est payée avant l'installation et remboursée dans les 2 semaines suivant la fin du contrat et la restitution du matériel ; elle est conservée en cas de perte, de vol ou de dommage causé par le client. Une copie de la CNI ou du passeport est demandée lors de l'installation. En cas de défaut technique, le matériel est échangé gratuitement (objectif : 2 jours ouvrés à Douala et Yaoundé, 5 jours ouvrés ailleurs ; Kit Chantier : prioritaire, objectif 24 h en ville ; délais indicatifs). Les enregistrements sont stockés uniquement sur la carte microSD fournie. Non inclus : carte SIM et forfait data, télésurveillance par des agents, stockage cloud, assurance. Pour les questions juridiques, voir https://cmrec.ndasi.com/?lang=fr ou appeler le +237 6 51 32 25 91 ou écrire sur WhatsApp +237 6 51 32 25 91.",
+      "url_en": "https://cmrec.ndasi.com/?lang=en",
+      "url_fr": "https://cmrec.ndasi.com/?lang=fr"
+    }
+  ],
+  "cameroon": [
+    {
+      "keys": [
+        "cameroon",
+        "cameroun",
+        "culture",
+        "people",
+        "peuple",
+        "tradition",
+        "hospitality",
+        "accueil"
+      ],
+      "en": "Cameroon is often called Africa in miniature: many peoples, languages and building traditions from forest to savannah to coast. Everyday construction mixes family compounds, courtyards and modern villas. Hospitality and clear face-to-face agreements matter; put quantities and specs in writing before trucks roll.",
+      "fr": "Le Cameroun est souvent appelé l'Afrique en miniature: peuples, langues et traditions de bâtir de la forêt à la savane et à la côte. La construction quotidienne mêle concessions familiales, cours et villas modernes. L'accueil et les accords clairs comptent; mettez quantités et specs par écrit avant les camions."
+    },
+    {
+      "keys": [
+        "yaoundé",
+        "yaounde",
+        "douala",
+        "ville",
+        "city",
+        "quartier"
+      ],
+      "en": "Yaoundé (capital, hills, administrative hub) and Douala (port, trade) drive much of the formal building market. Sites often face traffic, limited storage and rainy-season access — plan deliveries and covered stacking. Ndasi is based in Yaoundé (Mvan).",
+      "fr": "Yaoundé (capitale, collines, hub administratif) et Douala (port, commerce) structurent beaucoup du marché formel. Les chantiers gèrent trafic, stockage limité et accès en saison des pluies — planifiez livraisons et stockage couvert. Ndasi est basé à Yaoundé (Mvan)."
+    },
+    {
+      "keys": [
+        "climate",
+        "climat",
+        "tropical",
+        "harmattan",
+        "ventilation",
+        "humidité",
+        "humidity",
+        "heat",
+        "chaleur"
+      ],
+      "en": "Tropical climate: heat, humidity and heavy rains. Good practice: overhangs, cross-ventilation, drainage, and materials with thermal mass (SEB helps). Protect fresh masonry and stored blocks from driving rain; avoid building with soaked units.",
+      "fr": "Climat tropical: chaleur, humidité, pluies fortes. Bonnes pratiques: débords, ventilation croisée, drainage, matériaux à inertie (le BTS aide). Protégez maçonnerie fraîche et stock contre la pluie battante; évitez de poser des blocs trempés."
+    },
+    {
+      "keys": [
+        "industry",
+        "industrie",
+        "construction",
+        "bâtiment",
+        "batiment",
+        "chantier",
+        "builder",
+        "maçon",
+        "engineer",
+        "ingénieur"
+      ],
+      "en": "Cameroon's construction sector mixes self-build, artisans and formal contractors. Cement blocks dominate urban walls; quality varies widely between plant and roadside molding. Specifying plant-made calibrated blocks (like Ndasi) reduces rework. Labour skills, cement cost and rainy-season downtime shape schedules.",
+      "fr": "Le secteur du bâtiment au Cameroun mêle autoconstruction, artisans et entreprises formelles. Le bloc ciment domine en ville; la qualité varie fortement entre usine et moulage artisanal. Spécifier des blocs calibrés d'usine (comme Ndasi) réduit les reprises. Main-d'œuvre, prix du ciment et arrêts pluvieux façonnent les délais."
+    },
+    {
+      "keys": [
+        "laterite",
+        "latérite",
+        "soil",
+        "sol",
+        "local material",
+        "matériau local",
+        "matériaux locaux"
+      ],
+      "en": "Lateritic soils are common around Yaoundé and much of Cameroon — they feed both earth construction and SEB production when properly selected and stabilised. Local materials cut transport cost and suit tropical comfort when designed well.",
+      "fr": "Les sols latéritiques sont fréquents autour de Yaoundé et dans une grande partie du Cameroun — base de la construction en terre et des BTS quand le sol est bien choisi et stabilisé. Les matériaux locaux réduisent le transport et, bien conçus, aident au confort tropical."
+    },
+    {
+      "keys": [
+        "french",
+        "anglais",
+        "bilingual",
+        "bilingue",
+        "language",
+        "langue"
+      ],
+      "en": "Cameroon is officially bilingual (French and English). On sites and in business you will hear both, plus national languages. This Ndasi chat follows the language of the website page you opened (EN or FR).",
+      "fr": "Le Cameroun est officiellement bilingue (français et anglais). Sur les chantiers et en affaires on entend les deux, plus les langues nationales. Ce chat Ndasi suit la langue de la page du site d'où vous venez (EN ou FR)."
+    }
+  ],
+  "faq": [
+    {
+      "keys": [
+        "hello",
+        "hi",
+        "bonjour",
+        "salut",
+        "hey",
+        "bonsoir"
+      ],
+      "en": "Hello — I'm your Ndasi site engineer on chat: blocks, SEB, pavers, Cameroon building practice, delivery and quotes. Ask like you would on a real chantier. Type bye when finished and we'll email the conversation to the team.",
+      "fr": "Bonjour — ingénieur / chef de chantier Ndasi en ligne: blocs, BTS, pavés, pratiques de chantier au Cameroun, livraison et devis. Posez vos questions comme sur un vrai chantier. Écrivez au revoir pour terminer; la conversation part à l'équipe."
+    },
+    {
+      "keys": [
+        "contact",
+        "email",
+        "whatsapp",
+        "phone",
+        "téléphone"
+      ],
+      "en": "Email info@ndasi.com · Phone +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91 · Web https://ndasi.com/contact.html",
+      "fr": "E-mail info@ndasi.com · Tél. +237 6 51 32 25 91 · WhatsApp +237 6 51 32 25 91 · Site https://ndasi.com/contact-fr.html"
+    },
+    {
+      "keys": [
+        "who are you",
+        "qui es",
+        "qui êtes",
+        "ingénieur",
+        "engineer",
+        "foreman",
+        "ouvrier"
+      ],
+      "en": "I'm the Ndasi messenger guide: think experienced mason-foreman + civil engineer who knows our Yaoundé plant products. I explain what fits your wall, courtyard or NGO build — firm prices come from the team by email/WhatsApp.",
+      "fr": "Je suis le guide Messenger Ndasi: imaginez un chef maçon expérimenté + ingénieur civil qui connaît nos produits d'usine à Yaoundé. J'explique ce qui convient à votre mur, cour ou projet ONG — les prix fermes viennent de l'équipe par e-mail/WhatsApp."
+    },
+    {
+      "keys": [
+        "whatsapp",
+        "numéro de",
+        "numero de",
+        "your number",
+        "phone number",
+        "votre numéro",
+        "votre numero",
+        "téléphone",
+        "telephone"
+      ],
+      "en": "Phone (calls, NDASI and CMREC): +237 6 51 32 25 91 · WhatsApp (messages): +237 6 51 32 25 91 · https://wa.me/237651322591 · Email info@ndasi.com",
+      "fr": "Téléphone (appels, NDASI et CMREC) : +237 6 51 32 25 91 · WhatsApp (messages) : +237 6 51 32 25 91 · https://wa.me/237651322591 · E-mail info@ndasi.com"
+    }
+  ],
+  "media": [
+    {
+      "keys": [
+        "catalog",
+        "catalogue",
+        "products",
+        "produits",
+        "product",
+        "produit",
+        "price list",
+        "liste"
+      ],
+      "title_en": "Full product catalog",
+      "title_fr": "Catalogue produits complet",
+      "subtitle_en": "Blocks, pavers, SEB — photos & sizes",
+      "subtitle_fr": "Blocs, pavés, BTS — photos & formats",
+      "url_en": "https://ndasi.com/products.html",
+      "url_fr": "https://ndasi.com/products-fr.html",
+      "image": "https://ndasi.com/Hollow-Block-150-mm.jpg"
+    },
+    {
+      "keys": [
+        "production",
+        "factory",
+        "usine",
+        "machine",
+        "plant",
+        "process",
+        "processus"
+      ],
+      "title_en": "Ndasi production plant",
+      "title_fr": "Usine de production Ndasi",
+      "subtitle_en": "How we make calibrated blocks in Yaoundé",
+      "subtitle_fr": "Fabrication de blocs calibrés à Yaoundé",
+      "url_en": "https://ndasi.com/production.html",
+      "url_fr": "https://ndasi.com/production-fr.html",
+      "image": "https://ndasi.com/semi-automatic_concrete_block_making_machine_process.jpeg"
+    },
+    {
+      "keys": [
+        "contact",
+        "visit",
+        "visite",
+        "map",
+        "adresse",
+        "address",
+        "mvan"
+      ],
+      "title_en": "Visit / contact Ndasi",
+      "title_fr": "Visite / contact Ndasi",
+      "subtitle_en": "Mvan, Yaoundé — book via WhatsApp or email",
+      "subtitle_fr": "Mvan, Yaoundé — RDV WhatsApp ou e-mail",
+      "url_en": "https://ndasi.com/contact.html",
+      "url_fr": "https://ndasi.com/contact-fr.html",
+      "image": "https://ndasi.com/NDASI_Logo_MASTER.PNG"
+    },
+    {
+      "keys": [
+        "cmrec",
+        "caméra",
+        "camera",
+        "cctv",
+        "surveillance",
+        "vidéosurveillance",
+        "videosurveillance",
+        "louer",
+        "louez",
+        "location",
+        "rental",
+        "to rent",
+        "for rent",
+        "hire",
+        "wifi",
+        "routeur",
+        "router",
+        "4g",
+        "solaire",
+        "solar",
+        "sécurité chantier",
+        "securite chantier",
+        "site security",
+        "kit chantier",
+        "site kit",
+        "pack événement",
+        "pack evenement",
+        "event pack",
+        "microsd",
+        "carte sd",
+        "sd card",
+        "essentiel",
+        "vol de",
+        "theft",
+        "gardien",
+        "security"
+      ],
+      "title_en": "CMREC – Site Security (rental)",
+      "title_fr": "CMREC – Sécurité chantier (location)",
+      "subtitle_en": "Solar WiFi cameras & 4G router, rental only",
+      "subtitle_fr": "Caméras solaires WiFi & routeur 4G, location uniquement",
+      "url_en": "https://cmrec.ndasi.com/?lang=en",
+      "url_fr": "https://cmrec.ndasi.com/?lang=fr",
+      "image": "https://cmrec.ndasi.com/img/og-cmrec.jpg"
+    }
+  ],
+  "pages": {
+    "en": {
+      "products": "https://ndasi.com/products.html",
+      "cseb": "https://ndasi.com/cseb-blocks.html",
+      "production": "https://ndasi.com/production.html",
+      "contact": "https://ndasi.com/contact.html",
+      "home": "https://ndasi.com/",
+      "cmrec": "https://cmrec.ndasi.com/?lang=en"
+    },
+    "fr": {
+      "products": "https://ndasi.com/products-fr.html",
+      "cseb": "https://ndasi.com/cseb-blocks.html",
+      "production": "https://ndasi.com/production-fr.html",
+      "contact": "https://ndasi.com/contact-fr.html",
+      "home": "https://ndasi.com/index-fr.html",
+      "cmrec": "https://cmrec.ndasi.com/?lang=fr"
+    }
+  }
+}

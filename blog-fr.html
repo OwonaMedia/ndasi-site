@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog | Ndasi - Perspectives sur la Construction au Cameroun</title>
+    <meta name="description" content="Découvrez notre blog avec des insights sur l'industrie de la construction camerounaise, les matériaux de construction durables et les innovations technologiques en Afrique.">
+    <meta name="keywords" content="blog construction Cameroun, matériaux de construction Afrique, architecture durable, insights Ndasi, technologie construction">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- slide-menu styles: style.css (AUDIT FIX) -->
+</head>
+<body>
+
+    <!-- LANGUAGE SWITCHER -->
+    <div class="language-switcher">
+        <a href="blog.php" class="lang-btn" title="English">EN</a>
+        <a href="blog.php" class="lang-btn active" title="Français">FR</a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header>
+        <a href="index-fr.html" class="logo">
+            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo">
+        </a>
+        <!-- Hamburger Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" onclick="toggleSlideMenu()" aria-label="Basculer le menu de navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <!-- Slide Menu Overlay -->
+    <div class="slide-menu-overlay" id="slideMenuOverlay" onclick="toggleSlideMenu()"></div>
+    <!-- Slide Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <!-- Navigation Links -->
+        <nav class="menu-nav-links">
+            <a href="about-fr.html" onclick="toggleSlideMenu()">À Propos</a>
+            <a href="production-fr.html" onclick="toggleSlideMenu()">Production</a>
+            <a href="products-fr.html" onclick="toggleSlideMenu()">Produits</a>
+            <a href="services-fr.html" onclick="toggleSlideMenu()">Services</a>
+            <a href="future-fr.html" onclick="toggleSlideMenu()">Innovation</a>
+            <a href="blog-fr.php" onclick="toggleSlideMenu()" class="active">Blog</a>
+            <a href="https://cmrec.ndasi.com/?lang=fr" onclick="toggleSlideMenu()">Sécurité chantier</a>
+            <a href="contact-fr.html" onclick="toggleSlideMenu()">Contact</a>
+        </nav>
+        <!-- Language Switcher -->
+        <div class="menu-language-switcher">
+            <a href="blog.php" class="lang-btn" title="English">EN</a>
+            <a href="blog-fr.php" class="lang-btn active" title="Français">FR</a>
+        </div>
+    </div>
+
+    <section class="page-hero" style="height: 50vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 205px; position: relative;">
+        <div style="max-width: 900px; position: relative; z-index: 1;">
+            <h1 class="page-headline" style="font-size: 3.5rem; margin-bottom: 20px;">Blog Ndasi</h1>
+            <p style="font-size: 1.4rem; color: var(--text-secondary); margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                Perspectives sur l'industrie de la construction camerounaise, les pratiques de construction durable et les innovations technologiques qui façonnent l'avenir de l'Afrique.
+            </p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                <div class="category-filter active" data-category="all">Tous les Articles</div>
+                <div class="category-filter" data-category="construction">Construction</div>
+                <div class="category-filter" data-category="technology">Technologie</div>
+                <div class="category-filter" data-category="society">Société</div>
+                <div class="category-filter" data-category="sustainability">Durabilité</div>
+            </div>
+        </div>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(240,248,255,0.9) 100%);"></div>
+    </section>
+
+    <section style="padding: 80px 20px;">
+        <div class="inner-container" style="max-width: 1200px; margin: 0 auto;">
+
+            <!-- Featured Article -->
+            <div class="featured-article" style="margin-bottom: 60px;">
+                <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: var(--text-primary);">Article en Vedette</h2>
+                <div class="featured-card" style="background: white; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; gap: 0; min-height: 400px;">
+                    <div style="padding: 40px; display: flex; flex-direction: column; justify-content: center;">
+                        <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                            <span class="category-tag" style="background: var(--accent-color); color: white; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">CONSTRUCTION</span>
+                            <span class="date-tag" style="color: var(--text-secondary); font-size: 0.9rem;"><i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>Bientôt Disponible</span>
+                        </div>
+                        <h3 style="font-size: 2rem; margin-bottom: 15px; color: var(--text-primary); line-height: 1.2;">
+                            L'Avenir de la Construction Durable au Cameroun
+                        </h3>
+                        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 25px;">
+                            Explorer comment les matériaux de construction traditionnels répondent aux exigences modernes de durabilité dans le secteur de la construction camerounais en pleine croissance.
+                        </p>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">SO</div>
+                                <div>
+                                    <div style="font-weight: 600; color: var(--text-primary);">Salomon F. Owona</div>
+                                    <div style="font-size: 0.8rem; color: var(--text-secondary);">Entrepreneur & Vibe-Coder</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+                        <div style="text-align: center; color: var(--text-secondary);">
+                            <i class="fas fa-newspaper" style="font-size: 4rem; margin-bottom: 20px; opacity: 0.5;"></i>
+                            <p style="font-size: 1.2rem; font-weight: 500;">Article Bientôt Disponible</p>
+                            <p style="font-size: 0.9rem;">Génération de contenu automatisée en cours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Posts Grid -->
+            <div class="blog-grid" id="blogGrid">
+                <!-- Sample Blog Cards - Will be replaced by automated content -->
+                <div class="blog-card" data-category="technology">
+                    <div class="blog-image" style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; border-radius: 12px 12px 0 0;">
+                        <i class="fas fa-robot" style="font-size: 3rem; color: white; opacity: 0.8;"></i>
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <span class="category-tag technology" style="background: #667eea; color: white; padding: 4px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 600;">TECHNOLOGIE</span>
+                            <span class="date" style="color: var(--text-secondary); font-size: 0.8rem;"><i class="fas fa-clock" style="margin-right: 5px;"></i>Bientôt Disponible</span>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--text-primary); line-height: 1.3;">
+                            Planification de Construction Alimentée par l'IA au Cameroun
+                        </h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
+                            Comment l'intelligence artificielle révolutionne la gestion de projet et l'estimation des coûts dans l'industrie de la construction camerounaise.
+                        </p>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 0.8rem;">SO</div>
+                            <span style="font-size: 0.8rem; color: var(--text-secondary);">Salomon F. Owona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-card" data-category="society">
+                    <div class="blog-image" style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; border-radius: 12px 12px 0 0;">
+                        <i class="fas fa-users" style="font-size: 3rem; color: white; opacity: 0.8;"></i>
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <span class="category-tag society" style="background: #f5576c; color: white; padding: 4px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 600;">SOCIÉTÉ</span>
+                            <span class="date" style="color: var(--text-secondary); font-size: 0.8rem;"><i class="fas fa-clock" style="margin-right: 5px;"></i>Bientôt Disponible</span>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--text-primary); line-height: 1.3;">
+                            Entrepreneuriat Jeune dans le Secteur de la Construction Camerounais
+                        </h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
+                            Explorer comment les jeunes Camerounais stimulent l'innovation et créent des opportunités dans les industries traditionnelles.
+                        </p>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 0.8rem;">SO</div>
+                            <span style="font-size: 0.8rem; color: var(--text-secondary);">Salomon F. Owona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="sustainable-building-materials-from-traditional-to-fr.html" class="blog-card-link">
+                    <div class="blog-card" data-category="sustainability">
+                        <div class="blog-image" style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; border-radius: 12px 12px 0 0;">
+                            <img src="https://image.pollinations.ai/prompt/Professional%20blog%20header%20image%20for%20Cameroon%20topic%3A%20Sustainable%20Building%20Materials%3A%20From%20Traditional%20to%20Modern.%0AModern%2C%20high%20quality%2C%20African%20context%2C%20construction%2Fbuilding%20theme%2C%0A1920x600%20resolution%2C%20professional%2C%20clean%20design%2C%20inspiring%2C%20modern%20architecture?width=400&height=200&model=flux" alt="Matériaux Durables" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px 12px 0 0;">
+                        </div>
+                        <div style="padding: 25px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                                <span class="category-tag sustainability" style="background: #00f2fe; color: white; padding: 4px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 600;">DURABILITÉ</span>
+                                <span class="date" style="color: var(--text-secondary); font-size: 0.8rem;"><i class="fas fa-calendar-alt" style="margin-right: 5px;"></i>3 Jan 2026</span>
+                            </div>
+                            <h4 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--text-primary); line-height: 1.3;">
+                                Matériaux de Construction Durables : De Traditionnel à Moderne
+                            </h4>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
+                                Explorer les alternatives écologiques aux matériaux de construction conventionnels au Cameroun, de la terre et du bambou traditionnels aux innovations durables modernes.
+                            </p>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 0.8rem;">SO</div>
+                                <span style="font-size: 0.8rem; color: var(--text-secondary);">Salomon F. Owona</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="blog-card" data-category="construction">
+                    <div class="blog-image" style="height: 200px; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); display: flex; align-items: center; justify-content: center; border-radius: 12px 12px 0 0;">
+                        <i class="fas fa-tools" style="font-size: 3rem; color: white; opacity: 0.8;"></i>
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <span class="category-tag construction" style="background: #43e97b; color: white; padding: 4px 8px; border-radius: 12px; font-size: 0.7rem; font-weight: 600;">CONSTRUCTION</span>
+                            <span class="date" style="color: var(--text-secondary); font-size: 0.8rem;"><i class="fas fa-clock" style="margin-right: 5px;"></i>Bientôt Disponible</span>
+                        </div>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px; color: var(--text-primary); line-height: 1.3;">
+                            L'Essor de la Construction Préfabriquée dans le Cameroun Urbain
+                        </h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
+                            Comment les systèmes de construction préfabriqués répondent à la pénurie de logements et améliorent la qualité de construction dans les villes camerounaises.
+                        </p>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: var(--accent-color); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 0.8rem;">SO</div>
+                            <span style="font-size: 0.8rem; color: var(--text-secondary);">Salomon F. Owona</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div style="text-align: center; margin-top: 60px; padding: 40px; background: var(--bg-light); border-radius: 16px;">
+                <h3 style="font-size: 2rem; margin-bottom: 15px; color: var(--text-primary);">Restez Informé</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 25px; max-width: 500px; margin-left: auto; margin-right: auto;">
+                    Recevez une notification lorsque de nouveaux articles sont publiés sur l'industrie de la construction camerounaise et les pratiques de construction durable.
+                </p>
+                <div style="display: inline-flex; gap: 10px; max-width: 400px; margin: 0 auto;">
+                    <input type="email" placeholder="Votre adresse e-mail" style="flex: 1; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 0.9rem;">
+                    <button class="btn btn-primary" style="padding: 12px 24px; white-space: nowrap;">S'abonner</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy-fr.html">Politique de Confidentialité</a>
+                <a href="terms-fr.html">Conditions d'Utilisation</a>
+                <a href="refunds-fr.html">Ventes et Remboursements</a>
+                <a href="legal-fr.html">Mentions Légales</a>
+            </div>
+            <div class="footer-social" aria-label="Réseaux sociaux">
+                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi sur Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
+                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi sur Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+            </div>
+
+            <p>Copyright © 2023 Ndasi Owona.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Slide Menu Toggle Function
+        function toggleSlideMenu() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
+            const slideMenu = document.getElementById('slideMenu');
+            const body = document.body;
+            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
+            const open = !slideMenu.classList.contains('active');
+            hamburgerBtn.classList.toggle('active', open);
+            slideMenuOverlay.classList.toggle('active', open);
+            slideMenu.classList.toggle('active', open);
+            body.classList.toggle('nav-open', open);
+            body.style.overflow = open ? 'hidden' : '';
+            // Hard guarantee: some WebViews ignored .slide-menu.active { transform }
+            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
+            slideMenuOverlay.style.opacity = open ? '1' : '0';
+            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
+            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
+            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const slideMenu = document.getElementById('slideMenu');
+                if (slideMenu.classList.contains('active')) {
+                    toggleSlideMenu();
+                }
+            }
+        });
+
+        // Category filtering functionality
+        document.querySelectorAll('.category-filter').forEach(filter => {
+            filter.addEventListener('click', function() {
+                // Update active filter
+                document.querySelectorAll('.category-filter').forEach(f => f.classList.remove('active'));
+                this.classList.add('active');
+
+                const category = this.getAttribute('data-category');
+                const blogCards = document.querySelectorAll('.blog-card');
+
+                blogCards.forEach(card => {
+                    if (category === 'all' || card.getAttribute('data-category') === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <style>
+        .category-filter {
+            padding: 8px 16px;
+            background: white;
+            border: 2px solid var(--border-color);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .category-filter:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .category-filter.active {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            color: white;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .blog-card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .blog-card-link:hover .blog-card {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            cursor: pointer;
+        }
+
+        .category-tag {
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .featured-card {
+                grid-template-columns: 1fr !important;
+            }
+
+            .category-filter {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+
+</body>
+</html>

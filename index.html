@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ndasi | Premium Cement Blocks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- slide-menu styles: style.css (AUDIT FIX) -->
+    <!-- NDASI_SEO -->
+    <meta name="description" content="Ndasi manufactures calibrated hollow blocks, interlocking pavers and SEB/CSEB in Yaoundé, Cameroon for residential and NGO builds.">
+    <link rel="canonical" href="https://ndasi.com/">
+    <link rel="alternate" hreflang="en" href="https://ndasi.com/">
+    <link rel="alternate" hreflang="fr" href="https://ndasi.com/index-fr.html">
+    <link rel="alternate" hreflang="x-default" href="https://ndasi.com/">
+    <link rel="alternate" type="text/markdown" href="https://ndasi.com/about.md">
+    <link rel="describedby" href="https://ndasi.com/llms.txt">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ndasi">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:title" content="Ndasi | Premium Cement Blocks">
+    <meta property="og:description" content="Ndasi manufactures calibrated hollow blocks, interlocking pavers and SEB/CSEB in Yaoundé, Cameroon for residential and NGO builds.">
+    <meta property="og:url" content="https://ndasi.com/index.html">
+    <meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ndasi | Premium Cement Blocks">
+    <meta name="twitter:description" content="Ndasi manufactures calibrated hollow blocks, interlocking pavers and SEB/CSEB in Yaoundé, Cameroon for residential and NGO builds.">
+    <meta name="twitter:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","LocalBusiness"],"@id":"https://ndasi.com/#organization","name":"Ndasi","alternateName":"NDASI","url":"https://ndasi.com/","logo":"https://ndasi.com/NDASI_Logo_MASTER.PNG","image":"https://ndasi.com/NDASI_Logo_MASTER.PNG","description":"Premium cement blocks, interlocking pavers and stabilised earth blocks (SEB/CSEB) manufactured in Yaoundé, Cameroon.","email":"info@ndasi.com","telephone":"+237-6-51-32-25-91","address":{"@type":"PostalAddress","streetAddress":"Ndasi Factory Complex, Mvan / Entrée Complexe Beac","addressLocality":"Yaoundé","addressCountry":"CM"},"areaServed":{"@type":"Country","name":"Cameroon"},"sameAs":["https://www.facebook.com/ndasi.inc/","https://www.instagram.com/ndasi_com/","https://salomonowona.com"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"info@ndasi.com","telephone":"+237-6-51-32-25-91","availableLanguage":["English","French"]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is Ndasi located?","acceptedAnswer":{"@type":"Answer","text":"Ndasi manufactures construction materials at its factory complex in Mvan / Entrée Complexe Beac, Yaoundé, Cameroon. Contact info@ndasi.com, phone +237 6 51 32 25 91 or WhatsApp +237 6 51 32 25 91 for visits and quotes."}},{"@type":"Question","name":"What products does Ndasi make?","acceptedAnswer":{"@type":"Answer","text":"Ndasi produces calibrated hollow cement blocks, interlocking concrete pavers, and stabilised earth blocks (SEB/CSEB) for residential, institutional and NGO builds across Cameroon."}},{"@type":"Question","name":"What are SEB or CSEB blocks?","acceptedAnswer":{"@type":"Answer","text":"Stabilised Earth Blocks (SEB/CSEB) combine local soil with a small binder share, compressed hydraulically. They offer useful thermal mass for cooler interiors in tropical Cameroon compared with plain hollow blocks."}}]}</script>
+    <!-- /NDASI_SEO -->
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo">
+        </a>
+        <!-- Hamburger Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" onclick="toggleSlideMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="slideMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <!-- Slide Menu Overlay -->
+    <div class="slide-menu-overlay" id="slideMenuOverlay" onclick="toggleSlideMenu()"></div>
+    <!-- Slide Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <!-- Navigation Links -->
+        <nav class="menu-nav-links">
+            <a href="about.html" onclick="toggleSlideMenu()">About</a>
+            <a href="production.html" onclick="toggleSlideMenu()">Production</a>
+            <a href="products.html" onclick="toggleSlideMenu()">Products</a>
+            <a href="https://ndasi.com/shop/en/" onclick="toggleSlideMenu()">Shop</a>
+            <a href="services.html" onclick="toggleSlideMenu()">Services</a>
+            <a href="future.html" onclick="toggleSlideMenu()">Innovation</a>
+            <a href="blog.php" onclick="toggleSlideMenu()">Blog</a>
+            <a href="https://cmrec.ndasi.com/?lang=en" onclick="toggleSlideMenu()">Site Security</a>
+            <a href="contact.html" onclick="toggleSlideMenu()">Contact</a>
+        </nav>
+        <!-- Language Switcher -->
+        <div class="menu-language-switcher">
+            <a href="index.html" class="lang-btn active" title="English">EN</a>
+            <a href="index-fr.html" class="lang-btn" title="Français">FR</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="height: 90vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 205px;">
+        <div style="max-width: 900px;">
+            <h1 class="page-headline">Defining Structural Integrity in Cameroon.</h1>
+            <p style="font-size: 1.5rem; color: var(--text-secondary); margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+                Ndasi sets the new standard for construction materials. From high-compression cement blocks to thermally efficient stabilised earth blocks (SEB), we provide the foundation for Yaoundé's skyline. Engineered for resilience, designed for architects, built for generations.
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <a href="products.html" class="btn btn-primary">View Technical Catalog</a>
+                <a href="contact.html" class="btn btn-secondary">Request Engineering Consultation</a>
+            </div>
+        </div>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at center, #ffffff 0%, #f5f5f7 100%);"></div>
+        <img src="pexels-pixabay-159358.jpg" style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; z-index: -1; border-radius: 0;" alt="Construction Background">
+    </section>
+
+
+    <!-- PRODUCTS SHOWCASE - AUSGEWÄHLTE HIGHLIGHTS -->
+    <section style="padding: 80px 20px; background: var(--bg-light);">
+        <div class="inner-container">
+            <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px; color: var(--text-primary);">Featured Products</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">
+                Discover our most popular construction materials. <a href="products.html" style="color: var(--accent-color); font-weight: 600;">View full catalog →</a>
+            </p>
+
+            <div class="official-tariff" style="background:#fff;border:1px solid #d2d2d7;border-radius:16px;padding:24px 28px;margin:0 auto 40px;max-width:800px;">
+              <h3 style="margin:0 0 12px;">Official prices (delivery included in Yaoundé)</h3>
+              <ul style="margin:0 0 12px 1.2em;">
+                <li>Wall blocks: <strong>375 FCFA</strong></li>
+                <li>Foundation blocks: <strong>450 FCFA</strong></li>
+                <li>Decking blocks: <strong>550 FCFA</strong></li>
+                <li>CSEB: <strong>300 FCFA</strong></li>
+                <li>Interlocking pavers: <strong>12,000 FCFA / m²</strong></li>
+              </ul>
+              <p style="margin:0 0 12px;">Outside Yaoundé: delivery fees calculated after the order.</p>
+              <p style="margin:0;"><a href="https://ndasi.com/shop/en/" style="font-weight:600;color:var(--accent-color,#0071e3);">Order in the shop →</a></p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- HOLLOW BLOCKS - Ausgewähltes Produkt -->
+                <div class="card" style="text-align: center;">
+                    <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">BESTSELLER</span>
+                    <img src="400x150x200.jpg" alt="400x150x200 Hollow Block" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>400×150×200 mm Hollow Block</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">Most popular for residential construction</p>
+                    <a href="products.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">View Details</a>
+                </div>
+
+                <!-- PAVERS - Ausgewähltes Produkt -->
+                <div class="card" style="text-align: center;">
+                    <span style="background: #4cd964; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">PREMIUM</span>
+                    <img src="pavers_all.jpg" alt="Pavers Collection" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>Interlocking Concrete Pavers</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 8px;">Perfect for driveways and patios</p>
+                    <p style="font-weight:700;margin-bottom:15px;">12,000 FCFA / m² — delivery included in Yaoundé</p>
+                    <a href="products.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">View Details</a>
+                </div>
+
+                <!-- SEB - Ausgewähltes Produkt -->
+                <div class="card" style="text-align: center;">
+                    <span style="background: #ff9500; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">ECO</span>
+                    <img src="mud-interlocking-wall-bricks-500x500.webp" alt="Mud Interlocking Bricks" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>Stabilised Earth Blocks (SEB)</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">Sustainable, carbon-negative building</p>
+                    <a href="products.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">View Details</a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="products.html" class="btn btn-secondary" style="font-size: 1.1rem; padding: 12px 24px;">
+                    <i class="fas fa-cubes" style="margin-right: 8px;"></i>Explore All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUE PROPOSITION (New Section) -->
+    <section style="padding: 80px 20px; background: white;">
+        <div class="bento-grid">
+            <div class="card" style="text-align: center; padding: 30px;">
+                <i class="fas fa-cube" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 15px;"></i>
+                <h3>Dimensional Accuracy</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
+                    Our hydraulic molds ensure tolerance levels within +/- 1mm. This precision saves mortar costs by up to 30% compared to hand-cast alternatives, ensuring perfectly plumb walls.
+                </p>
+            </div>
+            <div class="card" style="text-align: center; padding: 30px;">
+                <i class="fas fa-tachometer-alt" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 15px;"></i>
+                <h3>High Compression Strength</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
+                    Tested rigorously for compressive strengths exceeding 5MPa. Our blocks meet and exceed Cameroonian norms for load-bearing walls, ensuring structural safety for multi-story buildings.
+                </p>
+            </div>
+            <div class="card" style="text-align: center; padding: 30px;">
+                <i class="fas fa-leaf" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 15px;"></i>
+                <h3>Sustainable SEB Technology</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 10px;">
+                    Pioneering Stabilised Earth Blocks that reduce carbon footprint by utilizing local soil. Offering superior thermal insulation to keep interiors cool naturally.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTION SHOWCASE -->
+    <section style="padding: 80px 20px; background: var(--bg-light);">
+        <div class="inner-container">
+            <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px; color: var(--text-primary);">Our Manufacturing Excellence</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">
+                Advanced production technology meets traditional craftsmanship. <a href="production.html" style="color: var(--accent-color); font-weight: 600;">View our complete facility →</a>
+            </p>
+
+            <div class="bento-grid">
+                <!-- Production Machine -->
+                <div class="card" style="text-align: center;">
+                    <img src="CEMENT%20BRICK%20MASCHINE.jpg" alt="Cement Brick Manufacturing Machine" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>Automated Production Line</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">State-of-the-art hydraulic machinery ensuring precision and consistency in every block.</p>
+                    <a href="production.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px; margin-top: 10px;">See Equipment</a>
+                </div>
+
+                <!-- SEB Technology -->
+                <div class="card" style="text-align: center;">
+                    <img src="Stabilised Earth Blocks (SEB) MASCHINE.JPG" alt="SEB Production Technology" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>Sustainable SEB Technology</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Eco-friendly compressed earth block production using local materials and minimal energy.</p>
+                    <a href="production.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px; margin-top: 10px;">Learn More</a>
+                </div>
+
+                <!-- Quality Control -->
+                <div class="card" style="text-align: center;">
+                    <img src="High_quality_Bess_concrete_blocks.jpeg" alt="Quality Concrete Blocks" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
+                    <h4>Quality Assurance</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Rigorous testing and quality control ensure every product meets international standards.</p>
+                    <a href="production.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px; margin-top: 10px;">View Process</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEASER SECTIONS -->
+    <div class="bg-gray">
+        <section class="inner-container">
+            <div class="split-layout">
+                <div>
+                    <img src="concrete_block_manufacturing_daily_capacity.webp" alt="Production Capacity Overview" style="box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+                </div>
+                <div class="content-block">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Precision in Every Mix.</h2>
+                    <p>We don't just mix materials; we engineer chemistry. Our production facility utilizes automated dosing systems to maintain the optimal water-cement ratio, a critical factor often overlooked in manual production.</p>
+                    <p>By strictly controlling aggregate gradation and using vibration-assisted hydraulic pressing, we eliminate honeycombing and voids, resulting in blocks with maximum density and durability.</p>
+                    <a href="production.html" style="color: var(--accent-color); font-weight: 600; display: inline-flex; align-items: center; margin-top: 10px;">
+                        Explore our manufacturing process <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- GOOGLE MAPS SECTION -->
+    <section style="padding: 60px 20px; background: white;">
+        <div class="inner-container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 20px; color: var(--text-primary);">Find Us in Yaoundé</h2>
+            <p style="text-align: center; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 40px;">Our production facility and headquarters are located in the heart of Cameroon</p>
+
+            <div style="max-width: 1000px; margin: 0 auto; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <div style="position: relative;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.9999999999995!2d11.5223351!3d3.8233526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KoMjMsCgxMcKwMzM1MQ!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <!-- Ndasi Logo Marker Overlay -->
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10; pointer-events: none;">
+                        <div style="background: white; border-radius: 50%; padding: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); border: 3px solid var(--accent-color);">
+                            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Location" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                        </div>
+                        <div style="position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-top: 8px solid white;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 15px;">
+                    <i class="fas fa-map-marker-alt" style="color: var(--accent-color); margin-right: 8px;"></i>
+                    <strong>Ndasi Construction Materials</strong><br>
+                    Yaoundé, Cameroon
+                </p>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=3.8233526,11.5223351" target="_blank" class="btn btn-secondary" style="font-size: 0.9rem;">
+                    <i class="fas fa-directions" style="margin-right: 8px;"></i>Get Directions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="refunds.html">Sales and Refunds</a>
+                <a href="legal.html">Legal</a>
+            </div>
+            <div class="footer-social" aria-label="Social media">
+                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
+                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+            </div>
+
+            <p>Copyright © 2023 Ndasi Owona.</p>
+        </div>
+    </footer>
+
+    <!-- Social Media Chat Widgets -->
+    <a class="whatsapp-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span class="whatsapp-tooltip">Chat with us on WhatsApp</span>
+    </a>
+
+    <!-- NDASI_SEO_FAQ -->
+    <section class="seo-faq" aria-labelledby="seo-faq-heading">
+        <div class="inner-container" style="max-width: 900px; margin: 0 auto; padding: 60px 20px;">
+            <h2 id="seo-faq-heading" style="margin-bottom: 24px;">Common questions</h2>
+            <div class="seo-faq-item" style="margin-bottom: 22px;">
+                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Where is Ndasi located?</h3>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi manufactures construction materials at its factory complex in Mvan / Entrée Complexe Beac, Yaoundé, Cameroon. Contact info@ndasi.com, phone +237 6 51 32 25 91 or WhatsApp +237 6 51 32 25 91 for visits and quotes.</p>
+            </div>
+            <div class="seo-faq-item" style="margin-bottom: 22px;">
+                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">What products does Ndasi make?</h3>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi produces calibrated hollow cement blocks, interlocking concrete pavers, and stabilised earth blocks (SEB/CSEB) for residential, institutional and NGO builds across Cameroon.</p>
+            </div>
+            <div class="seo-faq-item" style="margin-bottom: 22px;">
+                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">What are SEB or CSEB blocks?</h3>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Stabilised Earth Blocks (SEB/CSEB) combine local soil with a small binder share, compressed hydraulically. They offer useful thermal mass for cooler interiors in tropical Cameroon compared with plain hollow blocks.</p>
+            </div>
+        </div>
+    </section>
+<!-- /NDASI_SEO_FAQ -->
+
+<a class="facebook-float" href="https://m.me/272264419298083?ref=lang_en" target="_blank" rel="noopener noreferrer" aria-label="Message on Messenger">
+        <i class="fab fa-facebook-messenger" aria-hidden="true"></i>
+        <span class="facebook-tooltip">Message us on Facebook</span>
+    </a>
+
+    <script>
+        // Slide Menu Toggle Function
+        function toggleSlideMenu() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
+            const slideMenu = document.getElementById('slideMenu');
+            const body = document.body;
+            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
+            const open = !slideMenu.classList.contains('active');
+            hamburgerBtn.classList.toggle('active', open);
+            slideMenuOverlay.classList.toggle('active', open);
+            slideMenu.classList.toggle('active', open);
+            body.classList.toggle('nav-open', open);
+            body.style.overflow = open ? 'hidden' : '';
+            // Hard guarantee: some WebViews ignored .slide-menu.active { transform }
+            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
+            slideMenuOverlay.style.opacity = open ? '1' : '0';
+            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
+            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
+            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const slideMenu = document.getElementById('slideMenu');
+                if (slideMenu.classList.contains('active')) {
+                    toggleSlideMenu();
+                }
+            }
+        });
+
+        function openWhatsApp() {
+            // Replace with your actual WhatsApp number (remove spaces, + sign, etc.)
+            // Format: country code + number (e.g., 237651322591 for Cameroon)
+            var phoneNumber = "237651322591"; // TODO: Replace with actual WhatsApp number
+            var message = "Hello! I'm interested in your construction materials.";
+            var whatsappUrl = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+            window.open(whatsappUrl, '_blank');
+        }
+
+        function openFacebook() {
+            // Direct Facebook Messenger link for Ndasi
+            // Using m.me link for direct Messenger chat
+            var facebookMessengerUrl = "https://m.me/272264419298083?ref=lang_en";
+            window.open(facebookMessengerUrl, '_blank');
+        }
+
+        // Review functionality with PHP API persistence
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load reviews on page load
+            loadReviews();
+
+            // Star rating functionality
+            const stars = document.querySelectorAll('.star-rating .star');
+            let selectedRating = 0;
+
+            stars.forEach(star => {
+                star.addEventListener('click', function() {
+                    selectedRating = parseInt(this.getAttribute('data-rating'));
+                    updateStars(selectedRating);
+                });
+            });
+
+            function updateStars(rating) {
+                stars.forEach((star, index) => {
+                    if (index < rating) {
+                        star.classList.add('active');
+                    } else {
+                        star.classList.remove('active');
+                    }
+                });
+            }
+
+            // Review form submission
+            const reviewForm = document.getElementById('review-form');
+            const reviewStatus = document.getElementById('review-status');
+
+            reviewForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const name = document.getElementById('reviewer-name').value.trim() || 'Anonymous Customer';
+                const reviewText = document.getElementById('review-text').value.trim();
+
+                if (!reviewText) {
+                    showStatus('Please write a review before submitting.', 'error');
+                    return;
+                }
+
+                if (selectedRating === 0) {
+                    showStatus('Please select a rating.', 'error');
+                    return;
+                }
+
+                try {
+                    console.log('Saving review...');
+                    const response = await fetch('reviews.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            name: name,
+                            rating: selectedRating,
+                            review_text: reviewText,
+                            language: 'en'
+                        })
+                    });
+
+                    const result = await response.json();
+
+                    if (result.success) {
+                        console.log('Review saved successfully');
+                        showStatus(result.message || 'Thank you! Your review will appear after approval.', 'success');
+
+                        // Reset form
+                        reviewForm.reset();
+                        selectedRating = 0;
+                        updateStars(0);
+
+                        // Reload reviews to show the new one
+                        await loadReviews();
+                    } else {
+                        console.error('Error saving review:', result.error);
+                        showStatus('Error saving review. Please try again.', 'error');
+                    }
+
+                } catch (error) {
+                    console.error('Error:', error);
+                    showStatus('Error saving review. Please try again.', 'error');
+                }
+            });
+
+            async function loadReviews() {
+                try {
+                    console.log('Loading reviews...');
+                    const response = await fetch('reviews.php');
+                    const result = await response.json();
+
+                    if (result.success && result.reviews) {
+                        console.log('Loaded', result.reviews.length, 'reviews from database');
+
+                        const reviewsGrid = document.querySelector('.reviews-grid');
+                        reviewsGrid.innerHTML = ''; // Clear existing reviews
+
+                        if (result.reviews.length === 0) {
+                            showEmptyReviews();
+                            return;
+                        }
+
+                        // Display reviews (duplication handled by CSS animation)
+                        // Create enough copies for smooth infinite scroll
+                        const minCards = 10; // Minimum cards for smooth scrolling
+                        const repetitions = Math.max(1, Math.ceil(minCards / result.reviews.length));
+
+                        for (let i = 0; i < repetitions; i++) {
+                            result.reviews.forEach(review => {
+                                const reviewCard = createReviewCard(review);
+                                reviewsGrid.appendChild(reviewCard);
+                            });
+                        }
+
+                        console.log('Reviews displayed successfully');
+                    } else {
+                        console.error('Error loading reviews:', result.error);
+                        showFallbackReviews();
+                    }
+
+                } catch (error) {
+                    console.error('Error loading reviews:', error);
+                    showFallbackReviews();
+                }
+            }
+
+            function escapeHtml(str) {
+                return String(str ?? '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;');
+            }
+
+            function showEmptyReviews() {
+                const reviewsGrid = document.querySelector('.reviews-grid');
+                reviewsGrid.innerHTML = '';
+                const emptyCard = document.createElement('div');
+                emptyCard.className = 'review-card';
+                emptyCard.innerHTML = `
+                    <div class="review-info">
+                        <h4>No reviews yet</h4>
+                        <p class="review-company">Be the first to share your experience</p>
+                    </div>
+                    <p class="review-text">Approved customer reviews will appear here. Use the form above to submit yours.</p>
+                `;
+                reviewsGrid.appendChild(emptyCard);
+            }
+
+            function showFallbackReviews() {
+                showEmptyReviews();
+            }
+
+            function createReviewCard(review) {
+                const reviewCard = document.createElement('div');
+                reviewCard.className = 'review-card';
+
+                const rating = Math.min(5, Math.max(1, parseInt(review.rating, 10) || 1));
+                const starsDisplay = '★'.repeat(rating) + '☆'.repeat(5 - rating);
+                const safeName = escapeHtml(review.name);
+                const safeText = escapeHtml(review.review_text);
+                const avatarSeed = encodeURIComponent(String(review.name || 'guest').toLowerCase().replace(/\s+/g, '-'));
+
+                const reviewDate = new Date(review.created_at);
+                const now = new Date();
+                const diffTime = Math.abs(now - reviewDate);
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+                let dateText;
+                if (diffDays === 1) {
+                    dateText = '1 day ago';
+                } else if (diffDays < 7) {
+                    dateText = `${diffDays} days ago`;
+                } else if (diffDays < 30) {
+                    const weeks = Math.floor(diffDays / 7);
+                    dateText = `${weeks} week${weeks > 1 ? 's' : ''} ago`;
+                } else {
+                    dateText = reviewDate.toLocaleDateString();
+                }
+
+                reviewCard.innerHTML = `
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=${avatarSeed}" alt="${safeName}">
+                        </div>
+                        <div class="review-info">
+                            <h4>${safeName}</h4>
+                            <p class="review-company">Verified Customer</p>
+                            <div class="stars">${starsDisplay}</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"${safeText}"</p>
+                    <div class="review-date">${escapeHtml(dateText)}</div>
+                `;
+
+                return reviewCard;
+            }
+
+            function showStatus(message, type) {
+                reviewStatus.textContent = message;
+                reviewStatus.style.display = 'block';
+                reviewStatus.style.backgroundColor = type === 'success' ? '#d4edda' : '#f8d7da';
+                reviewStatus.style.color = type === 'success' ? '#155724' : '#721c24';
+                reviewStatus.style.border = `1px solid ${type === 'success' ? '#c3e6cb' : '#f5c6cb'}`;
+
+                setTimeout(() => {
+                    reviewStatus.style.display = 'none';
+                }, 5000);
+            }
+        });
+
+        // Add fadeIn animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Newsletter Subscription
+        function initNewsletterForm() {
+            const form = document.getElementById('subscriptionFormEN');
+            if (!form) {
+                console.error('Newsletter form not found');
+                return;
+            }
+
+            form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const submitBtn = form.querySelector('button[type="submit"]');
+                const submitText = form.querySelector('#submitTextEN');
+                const originalText = submitText.textContent;
+
+                // Disable button and show loading
+                submitBtn.disabled = true;
+                submitText.textContent = 'Subscribing...';
+
+                const email = document.getElementById('emailEN').value;
+                const language = document.getElementById('languageEN').value;
+                const newsletter = document.getElementById('newsletterEN').checked;
+                const notifications = document.getElementById('notificationsEN').checked;
+
+                const messageDiv = document.getElementById('messageEN');
+                messageDiv.style.display = 'none';
+
+                try {
+                    const response = await fetch('/newsletter-subscribe.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded',
+                        },
+                        body: new URLSearchParams({
+                            email: email,
+                            language: language,
+                            newsletter: newsletter,
+                            notifications: notifications
+                        })
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    const data = await response.json();
+
+                    messageDiv.style.display = 'block';
+                    messageDiv.textContent = data.message;
+                    messageDiv.style.backgroundColor = data.success ? '#d4edda' : '#f8d7da';
+                    messageDiv.style.color = data.success ? '#155724' : '#721c24';
+                    messageDiv.style.border = `1px solid ${data.success ? '#c3e6cb' : '#f5c6cb'}`;
+
+                    if (data.success) {
+                        document.getElementById('subscriptionFormEN').reset();
+                        // Add success animation
+                        messageDiv.style.animation = 'fadeIn 0.5s ease-in';
+                    }
+
+                } catch (error) {
+                    console.error('Newsletter subscription error:', error);
+                    messageDiv.style.display = 'block';
+                    messageDiv.textContent = 'Network error. Please check your connection and try again.';
+                    messageDiv.style.backgroundColor = '#f8d7da';
+                    messageDiv.style.color = '#721c24';
+                    messageDiv.style.border = '1px solid #f5c6cb';
+                } finally {
+                    // Re-enable button
+                    submitBtn.disabled = false;
+                    submitText.textContent = originalText;
+                }
+            });
+        }
+
+        // Initialize when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initNewsletterForm);
+        } else {
+            initNewsletterForm();
+        }
+    </script>
+
+    <!-- CUSTOMER REVIEWS -->
+    <section style="padding: 80px 20px; background: var(--bg-light);">
+        <div class="inner-container">
+            <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px; color: var(--text-primary);">What Our Customers Say</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">
+                Trusted by construction professionals across Cameroon
+            </p>
+
+            <div class="reviews-container">
+                <div class="reviews-grid">
+                    <!-- Reviews will be dynamically loaded here -->
+            </div>
+
+            <!-- Review Submission Form -->
+            <div style="text-align: center; margin-top: 60px;">
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--text-primary);">Share Your Experience</h3>
+                <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 30px;">
+                    Help other customers by sharing your experience with Ndasi products
+                </p>
+
+                <form id="review-form" style="max-width: 600px; margin: 0 auto; text-align: left;">
+                    <div style="margin-bottom: 20px;">
+                        <label for="reviewer-name" style="display: block; margin-bottom: 5px; font-weight: 500;">Name (optional)</label>
+                        <input type="text" id="reviewer-name" placeholder="Your name or company" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 5px; font-weight: 500;">Rating</label>
+                        <div class="star-rating" style="font-size: 1.5rem;">
+                            <span class="star" data-rating="1">☆</span>
+                            <span class="star" data-rating="2">☆</span>
+                            <span class="star" data-rating="3">☆</span>
+                            <span class="star" data-rating="4">☆</span>
+                            <span class="star" data-rating="5">☆</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label for="review-text" style="display: block; margin-bottom: 5px; font-weight: 500;">Your Review</label>
+                        <textarea id="review-text" placeholder="Share your experience with Ndasi products..." rows="4" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 1rem; resize: vertical;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 14px;">
+                        Submit Review
+                    </button>
+                </form>
+
+                <div id="review-status" style="margin-top: 20px; padding: 10px; border-radius: 8px; display: none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section style="padding: 80px 20px; background: var(--bg-light);">
+        <div class="inner-container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px; color: var(--text-primary);">Subscribe to NDASI Updates</h2>
+                <p style="text-align: center; font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">Get the latest insights on construction, technology, and innovation delivered to your inbox</p>
+
+                <div style="max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+                    <form id="subscriptionFormEN" style="text-align: left;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 30px;">
+                            <div>
+                                <label for="emailEN" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-primary);">Email Address *</label>
+                                <input type="email" id="emailEN" name="email" required placeholder="your@email.com" style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 16px; background: white; transition: border-color 0.3s ease;">
+                            </div>
+                            <div>
+                                <label for="languageEN" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--text-primary);">Preferred Language</label>
+                                <select id="languageEN" name="language" style="width: 100%; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 16px; background: white; transition: border-color 0.3s ease;">
+                                    <option value="en">English</option>
+                                    <option value="fr">Français</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 40px;">
+                            <label style="display: block; margin-bottom: 20px; font-weight: 500; color: var(--text-primary);">What would you like to receive?</label>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                                <div style="display: flex; align-items: center; padding: 20px; border: 1px solid var(--border-color); border-radius: 8px; background: #f8f9fa; transition: all 0.3s ease; cursor: pointer;" onclick="document.getElementById('newsletterEN').click()">
+                                    <input type="checkbox" id="newsletterEN" name="newsletter" checked style="margin-right: 15px; width: 20px; height: 20px; accent-color: var(--accent-color);">
+                                    <div>
+                                        <label for="newsletterEN" style="margin: 0; font-weight: 600; color: var(--text-primary); cursor: pointer;">Newsletter</label>
+                                        <p style="margin: 6px 0 0 0; font-size: 0.9rem; color: var(--text-secondary);">Monthly updates & insights</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: center; padding: 20px; border: 1px solid var(--border-color); border-radius: 8px; background: #f8f9fa; transition: all 0.3s ease; cursor: pointer;" onclick="document.getElementById('notificationsEN').click()">
+                                    <input type="checkbox" id="notificationsEN" name="notifications" checked style="margin-right: 15px; width: 20px; height: 20px; accent-color: var(--accent-color);">
+                                    <div>
+                                        <label for="notificationsEN" style="margin: 0; font-weight: 600; color: var(--text-primary); cursor: pointer;">Blog Notifications</label>
+                                        <p style="margin: 6px 0 0 0; font-size: 0.9rem; color: var(--text-secondary);">New articles instantly</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center;">
+                            <button type="submit" style="background: var(--accent-color); color: white; padding: 16px 40px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                                <span id="submitTextEN">Subscribe Now</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="messageEN" style="margin-top: 20px; padding: 12px; border-radius: 8px; display: none; text-align: center; font-weight: 500;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+</body>
+</html>

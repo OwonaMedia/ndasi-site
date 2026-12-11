@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Production Process | Ndasi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- slide-menu styles: style.css (AUDIT FIX) -->
+    <style>
+        /* Hamburger Menu Styles */
+        .hamburger-btn {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 44px;
+            height: 44px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1001;
+            position: relative;
+        }
+        .hamburger-btn span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--text-primary, #1d1d1f);
+            margin: 3px 0;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+        .hamburger-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+        /* Slide-out Menu Overlay */
+        .slide-menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+        .slide-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        /* Slide-out Menu */
+        .slide-menu {
+            position: fixed;
+            top: 0;
+            right: -320px;
+            width: 300px;
+            max-width: 85vw;
+            height: 100%;
+            background: white;
+            box-shadow: -5px 0 25px rgba(0,0,0,0.15);
+            z-index: 1000;
+            transition: right 0.3s ease;
+            overflow-y: auto;
+            padding: 80px 30px 30px;
+        }
+        .slide-menu.active {
+            right: 0;
+        }
+        .slide-menu .menu-nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+        .slide-menu .menu-nav-links a {
+            display: block;
+            padding: 15px 0;
+            color: var(--text-primary, #1d1d1f);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            border-bottom: 1px solid var(--border-color, #e5e5e5);
+            transition: all 0.3s ease;
+        }
+        .slide-menu .menu-nav-links a:hover {
+            color: var(--accent-color, #0071e3);
+            padding-left: 10px;
+        }
+        .slide-menu .menu-nav-links a:last-child {
+            border-bottom: none;
+        }
+        .slide-menu .menu-language-switcher {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border-color, #e5e5e5);
+        }
+        .slide-menu .menu-language-switcher .lang-btn {
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-secondary, #86868b);
+            background: var(--bg-light, #f5f5f7);
+            transition: all 0.3s ease;
+        }
+        .slide-menu .menu-language-switcher .lang-btn.active {
+            background: var(--accent-color, #0071e3);
+            color: white;
+        }
+        .slide-menu .menu-language-switcher .lang-btn:hover {
+            background: var(--accent-color, #0071e3);
+            color: white;
+        }
+        /* Header adjustments */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        /* Hide old navigation elements */
+        header > .nav-links,
+        .language-switcher,
+        .mobile-menu-btn,
+        .mobile-nav-overlay,
+        .mobile-nav-menu,
+        .nav-container {
+            display: none !important;
+        }
+    </style>
+    <!-- NDASI_SEO -->
+    <meta name="description" content="How Ndasi makes calibrated cement and earth blocks in Yaoundé: hydraulic molds, curing and plant QA.">
+    <link rel="canonical" href="https://ndasi.com/production.html">
+    <link rel="alternate" hreflang="en" href="https://ndasi.com/production.html">
+    <link rel="alternate" hreflang="fr" href="https://ndasi.com/production-fr.html">
+    <link rel="alternate" hreflang="x-default" href="https://ndasi.com/production.html">
+    <link rel="describedby" href="https://ndasi.com/llms.txt">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ndasi">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:title" content="Production Process | Ndasi">
+    <meta property="og:description" content="How Ndasi makes calibrated cement and earth blocks in Yaoundé: hydraulic molds, curing and plant QA.">
+    <meta property="og:url" content="https://ndasi.com/production.html">
+    <meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Production Process | Ndasi">
+    <meta name="twitter:description" content="How Ndasi makes calibrated cement and earth blocks in Yaoundé: hydraulic molds, curing and plant QA.">
+    <meta name="twitter:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","LocalBusiness"],"@id":"https://ndasi.com/#organization","name":"Ndasi","alternateName":"NDASI","url":"https://ndasi.com/","logo":"https://ndasi.com/NDASI_Logo_MASTER.PNG","image":"https://ndasi.com/NDASI_Logo_MASTER.PNG","description":"Premium cement blocks, interlocking pavers and stabilised earth blocks (SEB/CSEB) manufactured in Yaoundé, Cameroon.","email":"info@ndasi.com","telephone":"+237-6-51-32-25-91","address":{"@type":"PostalAddress","streetAddress":"Ndasi Factory Complex, Mvan / Entrée Complexe Beac","addressLocality":"Yaoundé","addressCountry":"CM"},"areaServed":{"@type":"Country","name":"Cameroon"},"sameAs":["https://www.facebook.com/ndasi.inc/","https://www.instagram.com/ndasi_com/","https://salomonowona.com"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"info@ndasi.com","telephone":"+237-6-51-32-25-91","availableLanguage":["English","French"]}]}</script>
+    <!-- /NDASI_SEO -->
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo">
+        </a>
+        <!-- Hamburger Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" onclick="toggleSlideMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="slideMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+    <!-- Slide Menu Overlay -->
+    <div class="slide-menu-overlay" id="slideMenuOverlay" onclick="toggleSlideMenu()"></div>
+    <!-- Slide Menu -->
+    <div class="slide-menu" id="slideMenu">
+        <!-- Navigation Links -->
+        <nav class="menu-nav-links">
+            <a href="about.html" onclick="toggleSlideMenu()">About</a>
+            <a href="production.html" onclick="toggleSlideMenu()">Production</a>
+            <a href="products.html" onclick="toggleSlideMenu()">Products</a>
+            <a href="services.html" onclick="toggleSlideMenu()">Services</a>
+            <a href="future.html" onclick="toggleSlideMenu()">Innovation</a>
+            <a href="blog.php" onclick="toggleSlideMenu()">Blog</a>
+            <a href="https://cmrec.ndasi.com/?lang=en" onclick="toggleSlideMenu()">Site Security</a>
+            <a href="contact.html" onclick="toggleSlideMenu()">Contact</a>
+        </nav>
+        <!-- Language Switcher -->
+        <div class="menu-language-switcher">
+            <a href="production.html" class="lang-btn active" title="English">EN</a>
+            <a href="production-fr.html" class="lang-btn" title="Français">FR</a>
+        </div>
+    </div>
+
+    <section class="page-hero" style="height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 205px; position: relative;">
+        <div style="max-width: 900px; position: relative; z-index: 1;">
+            <h1 class="page-headline">Precision Manufacturing.</h1>
+            <p style="font-size: 1.25rem; color: var(--text-secondary); margin-top: 15px;">Where material science meets industrial engineering. Our process is designed to eliminate variables and ensure consistency.</p>
+        </div>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: radial-gradient(circle at center, #ffffff 0%, #f5f5f7 100%);"></div>
+        <img src="pexels-ron-lach-8829864.jpg" style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; z-index: -1; border-radius: 0;" alt="Production Background">
+    </section>
+
+    <!-- PRODUCTION MACHINERY SHOWCASE -->
+    <section style="padding: 80px 20px; background: white;">
+        <div class="inner-container">
+            <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px; color: var(--text-primary);">Our Production Equipment</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 60px;">
+                State-of-the-art machinery ensuring precision, consistency, and industrial-scale production capacity.
+            </p>
+
+            <!-- CONCRETE BLOCK PRODUCTION LINE -->
+            <div style="margin-bottom: 80px;">
+                <h3 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: var(--accent-color);">
+                    <i class="fas fa-cogs" style="margin-right: 15px;"></i>Concrete Block Manufacturing
+                </h3>
+                <div class="bento-grid">
+                    <div class="card" style="text-align: center;">
+                        <img src="CEMENT%20BRICK%20MASCHINE.jpg" alt="Cement Brick Manufacturing Machine" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Cement Brick Production Machine</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Our primary cement brick manufacturing machine utilizes hydraulic compression technology to produce high-density concrete blocks.
+                            The semi-automatic system ensures consistent quality and precise dimensional accuracy for every block produced.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Capacity:</strong> 2,000-3,000 blocks/day<br>
+                            <strong>Pressure:</strong> 15-20 tons hydraulic<br>
+                            <strong>Automation:</strong> Semi-automatic operation
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="semi-automatic_concrete_block_machine_pallet_moving_system.webp" alt="Semi-Automatic Concrete Block Machine Pallet System" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Pallet Moving & Handling System</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Advanced pallet transportation system for efficient movement of freshly molded blocks to curing areas.
+                            This automated handling minimizes manual labor and ensures blocks are moved without damage during the critical initial curing phase.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Efficiency:</strong> 40% labor reduction<br>
+                            <strong>Compatibility:</strong> Standard pallets<br>
+                            <strong>Safety:</strong> Damage prevention
+                        </div>
+        </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="semi-automatic_concrete_block_making_machine_process.jpeg" alt="Semi-Automatic Concrete Block Making Process" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Block Formation Process</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            The complete semi-automatic block formation process showing the hydraulic press in action.
+                            This machinery combines vibration technology with hydraulic pressure to achieve maximum compaction and eliminate air pockets.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Process:</strong> Vibration + Hydraulic<br>
+                            <strong>Compaction:</strong> 95% density<br>
+                            <strong>Quality:</strong> Consistent results
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEB PRODUCTION LINE -->
+            <div style="margin-bottom: 80px;">
+                <h3 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: var(--accent-color);">
+                    <i class="fas fa-leaf" style="margin-right: 15px;"></i>Stabilised Earth Blocks (SEB) Production
+                </h3>
+                <div class="bento-grid">
+                    <div class="card" style="text-align: center;">
+                        <img src="Stabilised Earth Blocks (SEB) MASCHINE.JPG" alt="SEB Production Machine" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>SEB Hydraulic Press Machine</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Specialized hydraulic press designed for compressed earth block production.
+                            This machine applies controlled pressure to stabilize earth mixtures, creating durable building blocks from local soil resources.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Material:</strong> Local soil + 8-10% cement<br>
+                            <strong>Pressure:</strong> 10-15 tons<br>
+                            <strong>Eco-Footprint:</strong> Carbon negative
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="Stabilised Earth Blocks (SEB) MOULDS.JPG" alt="SEB Production Moulds" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>SEB Production Moulds</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Precision-engineered moulds for consistent SEB block dimensions.
+                            These specialized forms ensure uniform block sizes and interlocking capabilities, critical for dry-stacking construction methods.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Precision:</strong> ±1mm tolerance<br>
+                            <strong>Design:</strong> Interlocking features<br>
+                            <strong>Durability:</strong> Reinforced steel
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="Stabilised Earth Blocks (SEB) MOULDS2.JPG" alt="SEB Mould System Details" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Advanced Mould Technology</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Close-up view of our advanced mould system showing the intricate design features.
+                            The moulds incorporate specialized geometry for enhanced structural stability and thermal performance in finished blocks.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Features:</strong> Thermal breaks<br>
+                            <strong>Stability:</strong> Structural optimization<br>
+                            <strong>Innovation:</strong> Patent-pending design
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RAW MATERIALS & FINISHED PRODUCTS -->
+            <div style="margin-bottom: 80px;">
+                <h3 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px; color: var(--accent-color);">
+                    <i class="fas fa-flask" style="margin-right: 15px;"></i>Materials & Quality Control
+                </h3>
+                <div class="bento-grid">
+                    <div class="card" style="text-align: center;">
+                        <img src="Stabilised Earth Blocks (SEB) RAW MATERIALS.JPG" alt="SEB Raw Materials" style="width: 100%; height: 220px; object-fit: cover; object-position: center; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>SEB Raw Material Preparation</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Local soil preparation for SEB production. Our material scientists analyze soil composition to determine optimal clay content (15-30%) and particle size distribution for maximum stabilization and strength.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Soil Analysis:</strong> Clay content testing<br>
+                            <strong>Stabilizer:</strong> Portland cement (8-10%)<br>
+                            <strong>Source:</strong> Local quarries
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="Stabilised Earth Blocks (SEB) BRICKS.JPG" alt="Finished SEB Bricks" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Finished SEB Products</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            High-quality finished Stabilised Earth Blocks ready for construction.
+                            These blocks demonstrate the perfect balance of compressive strength, thermal mass, and environmental sustainability achieved through our production process.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Strength:</strong> 3.5-5 MPa<br>
+                            <strong>Thermal Mass:</strong> Superior<br>
+                            <strong>Certification:</strong> CE marking
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center;">
+                        <img src="High_quality_Bess_concrete_blocks.jpeg" alt="High Quality Concrete Blocks" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+                        <h4>Premium Concrete Block Quality</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">
+                            Exhibition of our highest quality concrete blocks showcasing dimensional accuracy, surface finish, and structural integrity.
+                            These blocks meet international standards and exceed local building code requirements.
+                        </p>
+                        <div style="background: var(--bg-secondary); padding: 12px; border-radius: 8px; font-size: 0.85rem;">
+                            <strong>Standards:</strong> EN 771-3 compliant<br>
+                            <strong>Accuracy:</strong> ±1mm tolerance<br>
+                            <strong>Finish:</strong> Precision molded
+                        </div>
+                    </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-gray">
+        <section class="inner-container">
+            <div class="split-layout">
+                <div class="content-block">
+                    <h2>Quality Assurance Protocols</h2>
+                    <p>Our Quality Control (QC) team conducts daily tests. We randomly sample 5 blocks from every batch for compression testing using calibrated hydraulic jack machines. Blocks must withstand a minimum of 5MPa to pass our standards, exceeding the general market requirement of 3.5MPa.</p>
+                    <p>Furthermore, we check for dimensional accuracy. Consistent block size reduces mortar consumption by up to 25% for masons, offering long-term cost savings to our clients.</p>
+                </div>
+                <img src="Quality%20Assurance%20Protocols.jpg" alt="Quality Assurance Protocols" style="box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+                <a href="refunds.html">Sales and Refunds</a>
+                <a href="legal.html">Legal</a>
+            </div>
+            <div class="footer-social" aria-label="Social media">
+                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
+                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+            </div>
+
+            <p>Copyright © 2023 Ndasi Owona.</p>
+        </div>
+    </footer>
+
+    <!-- Chat widgets -->
+    <a class="facebook-float" href="https://m.me/272264419298083?ref=lang_en" target="_blank" rel="noopener noreferrer" aria-label="Message on Messenger">
+        <i class="fab fa-facebook-messenger" aria-hidden="true"></i>
+        <span class="facebook-tooltip">Message us on Facebook</span>
+    </a>
+
+    <a class="whatsapp-float" href="https://wa.me/237651322591?text=Hello%21%20I%20would%20like%20to%20ask%20about%20your%20production%20process." target="_blank" rel="noopener noreferrer" aria-label="Ask about production on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span class="whatsapp-tooltip">Ask about our production process</span>
+    </a>
+
+    <script>
+        // Slide Menu Toggle Function
+        function toggleSlideMenu() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
+            const slideMenu = document.getElementById('slideMenu');
+            const body = document.body;
+            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
+            const open = !slideMenu.classList.contains('active');
+            hamburgerBtn.classList.toggle('active', open);
+            slideMenuOverlay.classList.toggle('active', open);
+            slideMenu.classList.toggle('active', open);
+            body.classList.toggle('nav-open', open);
+            body.style.overflow = open ? 'hidden' : '';
+            // Hard guarantee: some WebViews ignored .slide-menu.active { transform }
+            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
+            slideMenuOverlay.style.opacity = open ? '1' : '0';
+            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
+            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
+            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        // Close menu on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const slideMenu = document.getElementById('slideMenu');
+                if (slideMenu.classList.contains('active')) {
+                    toggleSlideMenu();
+                }
+            }
+        });
+        function openFacebook() {
+            // Facebook Messenger link for Ndasi
+            var facebookUrl = "https://m.me/272264419298083?ref=lang_en";
+            window.open(facebookUrl, '_blank');
+        }
+
+        function openWhatsApp() {
+            // Replace with your actual WhatsApp number (remove spaces, + sign, etc.)
+            // Format: country code + number (e.g., 237XXXXXXXXX for Cameroon)
+            var phoneNumber = "237651322591"; // TODO: Replace with actual WhatsApp number
+            var message = "Hello! I'm interested in learning more about your production process and equipment.";
+            var whatsappUrl = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Initialize all product images to be clickable
+        document.addEventListener('DOMContentLoaded', function() {
+            const productImages = document.querySelectorAll('.card img');
+
+            productImages.forEach(img => {
+                img.style.cursor = 'pointer';
+                img.addEventListener('click', function() {
+                    openLightbox(this.src, this.alt);
+                });
+            });
+        });
+
+        // Lightbox functionality
+        function openLightbox(imgSrc, altText) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-image');
+
+            lightboxImg.src = imgSrc;
+            lightboxImg.alt = altText;
+            lightbox.style.display = 'flex';
+
+            // Prevent body scroll when lightbox is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+
+            // Restore body scroll
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox when pressing Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+
+    <style>
+        /* Lightbox Styles */
+        .lightbox-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90vw;
+            max-height: 90vh;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.2s ease;
+        }
+
+        .lightbox-close:hover {
+            background: #0056b3;
+            transform: scale(1.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Make product images clearly clickable */
+        .card img {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox-overlay" onclick="closeLightbox()">
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="">
+            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        </div>
+    </div>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+</body>
+</html>

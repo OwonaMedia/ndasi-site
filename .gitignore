@@ -1,0 +1,29 @@
+# Zugangsdaten / Geheimnisse – nie versionieren
+ndasi_config.contabo.php
+ndasi_messenger_config.php
+
+# Personenbezogene Daten / Laufzeitdaten
+newsletter_subscribers.json
+messenger_sessions/
+*_log.txt
+email_log.txt
+
+# Einmalige Wartungsskripte mit eingebetteten Zugangsdaten (nur live vorhanden)
+run-blog-generator.sh
+add-featured-blog.php
+create-dynamic-blog.php
+create-modern-blog.php
+debug-posts.php
+fix-blog-author-images.php
+fix-blog-cards.php
+fix-blog-clicks.php
+fix-blog-images.php
+fix-excerpts.php
+generate-articles.php
+generate-posts.php
+regenerate-posts.php
+restore-blog.php
+test-db.php
+trigger-blog.php
+update-blog-design.php
+update-blog-index.php

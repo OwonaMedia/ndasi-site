@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Test - Ndasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo" style="height: 40px; width: auto;"></a>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <a href="about.html">About</a>
+                <a href="production.html">Production</a>
+                <a href="products.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="future.html">Innovation</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="language-switcher">
+        <a href="index.html" class="lang-btn active">EN</a>
+        <a href="index-fr.html" class="lang-btn">FR</a>
+    </div>
+
+    <section class="page-hero">
+        <div class="inner-container">
+            <h1>Header Test Page</h1>
+            <p>If you can see the navigation bar at the top, the header is working!</p>
+            <a href="index.html" class="btn">Back to Home</a>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+        
+        // Force header visibility
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            if (header) {
+                header.style.display = 'flex';
+                header.style.visibility = 'visible';
+                header.style.opacity = '1';
+            }
+        });
+    </script>
+</body>
+</html>

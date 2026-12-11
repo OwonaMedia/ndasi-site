@@ -1,0 +1,48 @@
+# Ndasi — crawl policy for search + AI answer engines
+User-agent: *
+Allow: /
+Disallow: /messenger_sessions/
+Disallow: /ndasi_config.php
+Disallow: /ndasi_config.contabo.php
+Disallow: /ndasi_messenger_config.php
+Disallow: /ndasi_db.php
+Disallow: /ndasi_auth_gate.php
+Disallow: /ndasi_layout.php
+Disallow: /ndasi_seo.php
+Disallow: /messenger_session.php
+Disallow: /messenger_bot.php
+Disallow: /dashboard.php
+Disallow: /api/
+
+# Explicit allow for major search / AI retrieval crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ndasi.com/sitemap.xml

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Test - Ndasi</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .test-card {
+            background: var(--bg-primary);
+            border-radius: var(--border-radius-lg);
+            padding: var(--spacing-8);
+            box-shadow: var(--shadow-md);
+            margin: var(--spacing-4) 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo"><img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo" style="height: 40px; width: auto;"></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="production.html">Production</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>CSS Test Page</h1>
+                <p>If you can see styled elements below, CSS is working!</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px;">
+        <div class="container">
+            <div class="bento-grid">
+                <div class="card">
+                    <img src="CEMENT BRICK MASCHINE.jpg" alt="Test Image" style="width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px; cursor: pointer;" onclick="openLightbox('CEMENT BRICK MASCHINE.jpg')">
+                    <h4>Test Card 1</h4>
+                    <p>This card should be styled with the modern CSS framework.</p>
+                </div>
+                <div class="card">
+                    <h4>Test Card 2</h4>
+                    <p>Another test card to verify CSS styling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox-overlay" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">×</button>
+            <img id="lightbox-image" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        function openLightbox(src) {
+            document.getElementById('lightbox-image').src = src;
+            document.getElementById('lightbox').classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+
+        // Close lightbox when clicking outside
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Boutique — NDASI</title>
+<meta name="description" content="Boutique NDASI : briques en vente (livraison incluse à Yaoundé). Guides CSEB / BTC bientôt en français et en anglais."/>
+<link rel="canonical" href="https://ndasi.com/downloads.html"/>
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/downloads.html"/>
+<link rel="alternate" hreflang="en" href="https://ndasi.com/downloads.html#en"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+  main.soon{max-width:800px;margin:0 auto;padding:120px 20px 80px}
+  .lang-toggle{display:flex;gap:6px;margin-bottom:20px}
+  .lang-toggle button{border:1px solid var(--border-color,#d2d2d7);background:#fff;border-radius:20px;padding:6px 12px;cursor:pointer;font-weight:500;color:var(--text-secondary,#86868b)}
+  .lang-toggle button.active{background:var(--accent-color,#0071e3);color:#fff;border-color:transparent}
+  .panel[hidden]{display:none}
+  .price-note{margin-top:24px;color:var(--text-secondary,#86868b)}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <a href="index-fr.html" class="logo" id="logo-link"><img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="about.html" id="nav-about">À propos</a>
+      <a href="products.html" id="nav-products">Produits</a>
+      <a href="cseb-blocks.html">CSEB</a>
+      <a href="shop/" class="active" id="nav-shop">Boutique</a>
+      <a href="contact-fr.html" id="nav-contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="soon">
+  <div class="lang-toggle" role="navigation" aria-label="Language">
+    <button type="button" class="active" data-lang="fr" onclick="setLang('fr')">FR</button>
+    <button type="button" data-lang="en" onclick="setLang('en')">EN</button>
+  </div>
+  <div class="panel" id="panel-fr">
+    <p class="badge" style="display:inline-block;background:#f5f5f7;border-radius:999px;padding:6px 12px;color:#86868b;margin-bottom:12px">Boutique ouverte</p>
+    <h1 class="page-headline">Boutique NDASI</h1>
+    <p style="font-size:1.15rem;color:#86868b;max-width:40rem">Les briques sont en vente au tarif officiel, livraison incluse dans la ville de Yaoundé. Hors Yaoundé, les frais de livraison sont calculés après commande. Paiement par Mobile Money (MTN / Orange Money via NotchPay, en FCFA) ou par carte bancaire (Stripe).</p>
+    <ul style="margin:16px 0 0 1.2em;color:#1d1d1f">
+      <li>Briques pour murs (Wall blocks) : <strong>375 FCFA</strong></li>
+      <li>Briques de fondation (Foundation blocks) : <strong>450 FCFA</strong></li>
+      <li>Briques pour dalle (Decking blocks) : <strong>550 FCFA</strong></li>
+      <li>Briques CSEB (Compressed Stabilized Earth Blocks) : <strong>300 FCFA</strong></li>
+      <li>Pavés autobloquants : <strong>12 000 FCFA / m²</strong> — livraison incluse à Yaoundé</li>
+    </ul>
+    <p style="margin-top:16px;color:#86868b">Les guides et livres numériques sur les BTC / CSEB arrivent bientôt, en <strong>français</strong> et en <strong>anglais</strong>, à 1 958 FCFA le titre.</p>
+    <p style="margin-top:28px">
+      <a class="btn" href="shop/" style="display:inline-block;background:#0071e3;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Commander briques et pavés</a>
+      <a href="contact-fr.html" style="margin-left:16px;color:#0071e3;font-weight:600">Nous écrire</a>
+    </p>
+  </div>
+  <div class="panel" id="panel-en" hidden>
+    <p class="badge" style="display:inline-block;background:#f5f5f7;border-radius:999px;padding:6px 12px;color:#86868b;margin-bottom:12px">Shop open</p>
+    <h1 class="page-headline">NDASI shop</h1>
+    <p style="font-size:1.15rem;color:#86868b;max-width:40rem">Bricks are on sale at the official tariff, with delivery included in the city of Yaoundé. Outside Yaoundé, delivery fees are calculated after the order. Pay with Mobile Money (MTN / Orange Money via NotchPay, in FCFA) or by credit card (Stripe).</p>
+    <ul style="margin:16px 0 0 1.2em;color:#1d1d1f">
+      <li>Wall blocks (Briques pour murs): <strong>375 FCFA</strong></li>
+      <li>Foundation blocks (Briques de fondation): <strong>450 FCFA</strong></li>
+      <li>Decking blocks (Briques pour dalle): <strong>550 FCFA</strong></li>
+      <li>CSEB (Compressed Stabilized Earth Blocks): <strong>300 FCFA</strong></li>
+      <li>Interlocking pavers: <strong>12,000 FCFA / m²</strong> — delivery included in Yaoundé</li>
+    </ul>
+    <p style="margin-top:16px;color:#86868b">CSEB / BTC guides and e-books are coming soon, in <strong>French</strong> and <strong>English</strong>, at 1,958 FCFA each.</p>
+    <p style="margin-top:28px">
+      <a class="btn" href="shop/en/" style="display:inline-block;background:#0071e3;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Order bricks and pavers</a>
+      <a href="contact.html" style="margin-left:16px;color:#0071e3;font-weight:600">Contact us</a>
+    </p>
+  </div>
+</main>
+<script>
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('panel-fr').hidden = lang !== 'fr';
+  document.getElementById('panel-en').hidden = lang !== 'en';
+  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active', b.getAttribute('data-lang')===lang);});
+  document.getElementById('logo-link').href = lang==='fr' ? 'index-fr.html' : 'index.html';
+  document.getElementById('nav-about').href = lang==='fr' ? 'about-fr.html' : 'about.html';
+  document.getElementById('nav-about').textContent = lang==='fr' ? 'À propos' : 'About';
+  document.getElementById('nav-products').textContent = lang==='fr' ? 'Produits' : 'Products';
+  document.getElementById('nav-shop').textContent = lang==='fr' ? 'Boutique' : 'Shop';
+  document.getElementById('nav-shop').href = lang==='fr' ? 'shop/' : 'shop/en/';
+  document.getElementById('nav-contact').href = lang==='fr' ? 'contact-fr.html' : 'contact.html';
+  document.getElementById('nav-contact').textContent = 'Contact';
+  if(lang==='en') history.replaceState(null,'','#en'); else if(location.hash) history.replaceState(null,'',location.pathname);
+}
+if(location.hash==='#en' || new URLSearchParams(location.search).get('lang')==='en') setLang('en');
+</script>
+</body>
+</html>
