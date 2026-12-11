@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/product-explorer.css">
     <!-- slide-menu styles: style.css (AUDIT FIX) -->
     <!-- NDASI_SEO -->
     <meta name="description" content="Ndasi fabrique des blocs creux calibrés, pavés autobloquants et BTS/SEB à Yaoundé, Cameroun, pour projets résidentiels et ONG.">
@@ -114,35 +115,7 @@
               <p style="margin:0;"><a href="https://ndasi.com/shop/" style="font-weight:600;color:var(--accent-color,#0071e3);">Commander dans la boutique →</a></p>
             </div>
 
-            <div class="bento-grid">
-                <!-- BLOCS CREUX - Produit vedette -->
-                <div class="card" style="text-align: center;">
-                    <span style="background: var(--accent-color); color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">BESTSELLER</span>
-                    <img src="400x150x200.jpg" alt="400x150x200 Hollow Block" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-                    <h4>400×150×200 mm Bloc Creux</h4>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">Le plus populaire pour la construction résidentielle</p>
-                    <a href="products-fr.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">Voir les Détails</a>
-                </div>
-
-                <!-- PAVÉS - Produit premium -->
-                <div class="card" style="text-align: center;">
-                    <span style="background: #4cd964; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">PREMIUM</span>
-                    <img src="pavers_all.jpg" alt="Pavers Collection" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-                    <h4>Pavés Auto-bloquants</h4>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 8px;">Parfaits pour les allées et patios</p>
-                    <p style="font-weight:700;margin-bottom:15px;">12 000 FCFA / m² — livraison incluse à Yaoundé</p>
-                    <a href="products-fr.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">Voir les Détails</a>
-                </div>
-
-                <!-- SEB BLOCKS - Innovation -->
-                <div class="card" style="text-align: center;">
-                    <span style="background: #ff9500; color: white; padding: 4px 12px; border-radius: 12px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">INNOVATION</span>
-                    <img src="mud-interlocking-wall-bricks-500x500.webp" alt="SEB Technology" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px;">
-                    <h4>Blocs SEB Écologiques</h4>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 15px;">Technologie durable avec isolation thermique naturelle</p>
-                    <a href="future-fr.html" class="btn btn-primary" style="font-size: 0.9rem; padding: 8px 16px;">En Savoir Plus</a>
-                </div>
-            </div>
+            <div class="px-explorer" data-px-explorer data-categories="hollow,pavers,seb"></div>
         </div>
     </section>
 
@@ -724,5 +697,7 @@
     </section>
 
 <script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+<script src="assets/products.js"></script>
+<script src="assets/product-explorer.js"></script>
 </body>
 </html>
