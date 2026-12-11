@@ -62,9 +62,16 @@ if (document.querySelector('.chip') && document.querySelector('.prod')) {
   }));
 }
 
-/* ── wall calculator — nur Startseite ── */
+/* ── wall calculator — nur Startseite (Texte je nach Seitensprache EN/FR) ── */
 if (document.getElementById('calcProduct')) {
-  const PRODUCTS = {
+  const FR = (document.documentElement.lang || '').toLowerCase().indexOf('fr') === 0;
+  const PRODUCTS = FR ? {
+    hollow150:{label:'Bloc creux 400×150×200', price:375, perM2:12.5},
+    hollow120:{label:'Bloc creux 400×120×200', price:375, perM2:12.5},
+    decking500:{label:'Bloc de plancher 500×150×200', price:550, perM2:10},
+    foundation:{label:'Bloc de fondation', price:450, perM2:12.5},
+    cseb:{label:'Bloc de terre CSEB 300×150×100', price:300, perM2:33.34}
+  } : {
     hollow150:{label:'Hollow block 400×150×200', price:375, perM2:12.5},
     hollow120:{label:'Hollow block 400×120×200', price:375, perM2:12.5},
     decking500:{label:'Decking block 500×150×200', price:550, perM2:10},
@@ -72,7 +79,10 @@ if (document.getElementById('calcProduct')) {
     cseb:{label:'CSEB earth block 300×150×100', price:300, perM2:33.34}
   };
   const $ = id => document.getElementById(id);
-  const fmt = n => n.toLocaleString('en-US');
+  const fmt = n => n.toLocaleString(FR ? 'fr-FR' : 'en-US');
+  const fmtArea = n => FR
+    ? n.toLocaleString('fr-FR', {minimumFractionDigits:1, maximumFractionDigits:1})
+    : n.toFixed(1);
   function calc(){
     const p = PRODUCTS[$('calcProduct').value];
     const L = Math.max(0, parseFloat($('calcLen').value) || 0);
@@ -82,11 +92,13 @@ if (document.getElementById('calcProduct')) {
     const net = L * H * (1 - open/100);
     const blocks = Math.ceil(net * p.perM2 * (1 + waste/100));
     const cost = blocks * p.price;
-    $('outArea').textContent = net.toFixed(1) + ' m²';
-    $('outBlocks').textContent = fmt(blocks) + ' blocks';
+    $('outArea').textContent = fmtArea(net) + ' m²';
+    $('outBlocks').textContent = fmt(blocks) + (FR ? ' blocs' : ' blocks');
     $('outType').textContent = p.label;
     $('outCost').textContent = fmt(cost);
-    const msg = `Hello NDASI! I used your block calculator: approx. ${fmt(blocks)} × ${p.label} for a ${net.toFixed(1)} m² wall (est. ${fmt(cost)} FCFA). Please send me a confirmed quote.`;
+    const msg = FR
+      ? `Bonjour NDASI ! J'ai utilisé votre calculateur de blocs : environ ${fmt(blocks)} × ${p.label} pour un mur de ${fmtArea(net)} m² (estimation : ${fmt(cost)} FCFA). Merci de m'envoyer un devis confirmé.`
+      : `Hello NDASI! I used your block calculator: approx. ${fmt(blocks)} × ${p.label} for a ${net.toFixed(1)} m² wall (est. ${fmt(cost)} FCFA). Please send me a confirmed quote.`;
     $('calcWa').href = 'https://wa.me/237651322591?text=' + encodeURIComponent(msg);
   }
   ['calcProduct','calcLen','calcHgt','calcOpen','calcWaste'].forEach(id => $(id).addEventListener('input', calc));
