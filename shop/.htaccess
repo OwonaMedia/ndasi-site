@@ -1,0 +1,14 @@
+# Extensionless paths used by om-api success/cancel redirects.
+# Safe to ship before go-live; does not enable checkout.
+Options -MultiViews
+RewriteEngine On
+RewriteBase /shop/
+RewriteRule ^caisse/?$ caisse.html [L]
+RewriteRule ^merci/?$ merci.html [L]
+RewriteRule ^cgv/?$ cgv.html [L]
+RewriteRule ^retractation/?$ retractation.html [L]
+RewriteRule ^en/checkout/?$ en/checkout.html [L]
+RewriteRule ^en/thanks/?$ en/thanks.html [L]
+RewriteRule ^en/terms/?$ en/terms.html [L]
+RewriteRule ^en/withdrawal/?$ en/withdrawal.html [L]
+RewriteRule ^en/?$ en/index.html [L]

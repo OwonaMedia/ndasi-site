@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Checkout — NDASI</title>
+<meta name="robots" content="noindex,nofollow"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="icon" href="https://ndasi.com/NDASI_Logo_MASTER.PNG"/>
+<link rel="stylesheet" href="../shop.css"/>
+<script>window.NDASI_SHOP={shopId:"ndasi",shopLive:true,apiBase:"https://owona.de",language:"en",xafRate:655,checkoutUrl:"./checkout.html",catalogUrl:"./index.html",products:[
+  {id:"ndasi-brick-wall",name:"Briques pour murs (Wall blocks)",name_en:"Wall blocks (Briques pour murs)",unit_amount:57,xaf_unit_amount:375,type:"physical",available:true,max_quantity:20000},
+  {id:"ndasi-brick-foundation",name:"Briques de fondation (Foundation blocks)",name_en:"Foundation blocks (Briques de fondation)",unit_amount:69,xaf_unit_amount:450,type:"physical",available:true,max_quantity:20000},
+  {id:"ndasi-brick-decking",name:"Briques pour dalle (Decking blocks)",name_en:"Decking blocks (Briques pour dalle)",unit_amount:84,xaf_unit_amount:550,type:"physical",available:true,max_quantity:20000},
+  {id:"ndasi-brick-cseb",name:"Briques CSEB (Compressed Stabilized Earth Blocks)",name_en:"CSEB (Compressed Stabilized Earth Blocks)",unit_amount:46,xaf_unit_amount:300,type:"physical",available:true,max_quantity:20000},
+  {id:"ndasi-paver",name:"Pavés autobloquants (Interlocking pavers)",name_en:"Interlocking pavers (Pavés autobloquants)",unit_amount:1829,xaf_unit_amount:12000,type:"physical",available:true,max_quantity:2000,quantity_unit:"m²"},
+  {id:"ndasi-cseb-guide-en",name:"Guide: CSEB (Compressed Stabilised Earth Blocks)",unit_amount:299,language:"en",type:"ebook",available:false},
+  {id:"ndasi-interlocking-en",name:"The Art of Interlocking Earth-Block Construction",unit_amount:299,language:"en",type:"ebook",available:false},
+  {id:"ndasi-art-of-earth-en",name:"The Art of Earth",unit_amount:299,language:"en",type:"ebook",available:false}
+]};</script>
+<script src="../shop.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="https://ndasi.com/index.html"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI"/></a>
+    <div style="display:flex;align-items:center;gap:16px">
+      <nav>
+        <a href="https://ndasi.com/index.html">Home</a>
+        <a href="https://ndasi.com/cseb-blocks.html">CSEB</a>
+        <a class="active" href="./index.html">Shop</a>
+        <a href="https://ndasi.com/contact.html">Contact</a>
+      </nav>
+      <div class="langs"><a class="" href="../caisse.html">FR</a><a class="active" href="./checkout.html">EN</a></div>
+    </div>
+  </div>
+</header>
+<main>
+<p class="badge">Checkout</p>
+<h1>Checkout</h1>
+<p class="lead">Pay with Mobile Money (MTN / Orange Money via NotchPay, in FCFA) or by credit card (Stripe). Delivery is included in Yaoundé; outside Yaoundé, fees are calculated after the order.</p>
+<p id="checkout-closed" class="lead">The checkout is not open yet. No payment is taken.</p>
+<p id="checkout-note" class="shop-note"></p>
+<div id="checkout-summary"></div>
+<form id="checkout-form" class="shop-form" novalidate hidden>
+  <div class="shop-form-row">
+    <div><label for="firstName">First name</label><input id="firstName" name="firstName" type="text" autocomplete="given-name" required></div>
+    <div><label for="lastName">Last name</label><input id="lastName" name="lastName" type="text" autocomplete="family-name" required></div>
+  </div>
+    <div><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" value="1" required></div>
+  <div><label for="email">Email (order confirmation)</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+  <div><label for="phone">Phone (delivery and Mobile Money)</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div id="shipping-fields">
+    <div><label for="address">Delivery address</label><textarea id="address" name="address" rows="2" required></textarea></div>
+    <div class="shop-form-row">
+      <div><label for="city">City</label><input id="city" name="city" type="text" autocomplete="address-level2" required></div>
+      <div><label for="region">District / region</label><input id="region" name="region" type="text"></div>
+    </div>
+    <div><label for="delivery_zone">Delivery zone</label>
+      <select id="delivery_zone" name="delivery_zone" required>
+        <option value="">Choose…</option>
+        <option value="yaounde">Yaoundé (delivery included)</option>
+        <option value="outside">Outside Yaoundé (fees calculated after the order)</option>
+      </select>
+    </div>
+  </div>
+  <fieldset class="shop-pay">
+    <legend>Payment method</legend>
+    <label class="shop-pay-opt"><input type="radio" name="pay" id="pay-stripe" value="stripe" checked> Credit or debit card via Stripe</label>
+    <label class="shop-pay-opt"><input type="radio" name="pay" value="momo" id="pay-momo"> MTN / Orange Money via NotchPay (FCFA)</label>
+    <p id="stripe-min-note" hidden></p>
+    <div id="momo-extra" hidden>
+      <label for="channel">Network</label>
+      <select id="channel" name="channel">
+        <option value="cm.mobile">MTN or Orange</option>
+        <option value="cm.mtn">MTN Mobile Money</option>
+        <option value="cm.orange">Orange Money</option>
+      </select>
+    </div>
+  </fieldset>
+  <div class="shop-checks">
+    <label><input type="checkbox" name="agb" required> I have read and accept the <a href="https://ndasi.com/terms.html" target="_blank" rel="noopener">terms</a> published on ndasi.com.</label>
+    <label><input type="checkbox" name="privacy" required> I have read the <a href="https://ndasi.com/privacy.html" target="_blank" rel="noopener">privacy notice</a>.</label>
+    <label><input type="checkbox" name="widerruf" required> I have read the <a href="https://ndasi.com/refunds.html" target="_blank" rel="noopener">refund policy</a>. Outside Yaoundé, delivery fees are calculated after the order.</label>
+  </div>
+  <p class="shop-err" data-error></p>
+  <button class="btn" type="submit">Pay now</button>
+</form>
+</main>
+<footer>
+  <div class="wrap">
+    <div>© NDASI · Salomon Firmin Owona</div>
+    <div>
+      <a href="./terms.html">Terms</a> ·
+      <a href="./withdrawal.html">Withdrawal</a> ·
+      <a href="https://ndasi.com/privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
+</body></html>
