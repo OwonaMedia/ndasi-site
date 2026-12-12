@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construction Quote Generator — Items, Margin & Discount, A4 Print | NDASI</title>
+<meta name="description" content="Build a clean construction quotation with items, categories, margin and discount — saved locally, printable as A4 with signature area.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-quote.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-quote.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-quote-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-quote.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Construction Quote Generator — Items, Margin & Discount, A4 Print | NDASI">
+<meta property="og:description" content="Build a clean construction quotation with items, categories, margin and discount — saved locally, printable as A4 with signature area.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-quote.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quote Generator", "url": "https://ndasi.com/construction-tools-quote.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Quote Generator", "item": "https://ndasi.com/construction-tools-quote.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "In which order are margin and discount applied?", "acceptedAnswer": {"@type": "Answer", "text": "Always in this order: item sum (basis) → plus margin % → minus discount. A fixed discount larger than the subtotal is capped at the subtotal, so the total never goes below zero — and the tool says so."}}, {"@type": "Question", "name": "Where is my quote saved?", "acceptedAnswer": {"@type": "Answer", "text": "Only in your own browser (localStorage) — nothing is sent anywhere. Use the JSON export to file or share a quote, and the import to continue working on it."}}, {"@type": "Question", "name": "Does the WhatsApp message contain my customer’s data?", "acceptedAnswer": {"@type": "Answer", "text": "No. The short message contains only the quote number, the number of items and the total — never the customer’s name, address or phone number."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-quote-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="quote"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Quote Generator</div><h1>Quote <em>Generator</em></h1><p class="lede">Turn your calculator results into one clean quotation: items, categories, margin and discount — saved in your browser, printable as A4.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><h4 style="margin-bottom:14px">Your company</h4><div class="field"><label for="coName">Company name</label><input type="number" id="coName" value="NDASI Construction Materials"></div><div class="field"><label for="coAddr">Address</label><input type="number" id="coAddr" value="Mvan, Yaoundé, Cameroon"></div><div class="field"><label for="coPhone">Phone</label><input type="number" id="coPhone" value="+237 651 322 591"></div><div class="field"><label for="coEmail">E-mail</label><input type="number" id="coEmail" value="info@ndasi.com"></div><h4 style="margin:20px 0 14px">Customer</h4><div class="field"><label for="cuName">Customer name</label><input type="number" id="cuName" value=""></div><div class="field"><label for="cuAddr">Customer address</label><input type="number" id="cuAddr" value=""></div><div class="field"><label for="cuPhone">Customer phone</label><input type="number" id="cuPhone" value=""></div><h4 style="margin:20px 0 14px">Quote</h4><div class="field"><label for="qNumber">Quote number</label><input type="number" id="qNumber" value="QT-2026-001"></div><div class="field"><label for="qDate">Date</label><input type="date" id="qDate"></div><div class="field"><label for="qValidity">Validity (days)</label><input type="number" id="qValidity" value="30" min="0" step="1"></div><h4 style="margin:20px 0 14px">Items</h4><div id="itemsWrap"></div><button type="button" class="btn btn-light add-row-btn" id="addItem">+ Add an item</button><div class="field"><label for="inMargin">Margin (%)</label><input type="range" id="rgMargin" min="0" max="50" step="0.5" value="10"><input type="number" id="inMargin" step="0.5" value="10"></div><div class="field"><label for="discType">Discount type</label><select id="discType"><option value="pct" selected>Percent (%)</option><option value="fixed">Fixed amount (FCFA)</option></select></div><div class="field"><label for="inDiscount">Discount</label><input type="number" id="inDiscount" value="0" step="0.5"></div><div class="btn-row"><button type="button" class="btn btn-light" id="exportBtn">Export (JSON)</button><label class="btn btn-light" for="importFile" style="cursor:pointer">Import (JSON)</label><input type="file" id="importFile" accept="application/json" style="display:none"></div></div><div class="panel"><h3>Summary</h3><div class="out-row"><span>Basis (sum of items)</span><b id="outBasis">–</b></div><div class="out-row"><span>Margin</span><b id="outMargin">–</b></div><div class="out-row"><span>Subtotal</span><b id="outSubtotal">–</b></div><div class="out-row"><span>Discount</span><b id="outDiscount">–</b></div><div class="warn-line" id="capNote">Discount capped at the subtotal — the total never goes below zero.</div><h3 style="margin-top:22px">By category</h3><div id="outCats" class="cost-break"></div><p class="tool-note" id="outValid"></p><div class="out-total"><span>Quote total</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Send the summary via WhatsApp</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Fixed order: basis → margin → discount; every step is rounded to whole FCFA.</li><li>A fixed discount larger than the subtotal is capped (minimum total 0), and the tool says so.</li><li>The quote is saved only in your browser (localStorage); export/import as JSON.</li><li>The WhatsApp short message contains no customer data: number, item count and total only.</li><li>All prices are your own values — no market data is built in.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>A clean <em>quotation</em> in minutes</h2><p>Take the results of the other calculators — cement bags, roofing sheets, steel bars — as quote items, sort them by category (material, labour, transport, other), add your margin and then any discount, in this fixed, transparent order.</p><p>The printed document is a proper A4 sheet with company header, customer block, item table, totals and a signature area. Nothing leaves your browser: saving is local, and the JSON export is for filing or passing the file on.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>In which order are margin and discount applied?</summary><p>Always in this order: item sum (basis) → plus margin % → minus discount. A fixed discount larger than the subtotal is capped at the subtotal, so the total never goes below zero — and the tool says so.</p></details><details class="faq"><summary>Where is my quote saved?</summary><p>Only in your own browser (localStorage) — nothing is sent anywhere. Use the JSON export to file or share a quote, and the import to continue working on it.</p></details><details class="faq"><summary>Does the WhatsApp message contain my customer’s data?</summary><p>No. The short message contains only the quote number, the number of items and the total — never the customer’s name, address or phone number.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-time.html">Time & Labour</a><a href="construction-tools-concrete.html">Concrete & Mortar</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: This generator uses your own prices — no market data is built in. Optional NDASI price inserts come from the NDASI price list (ndasi.com, 2026) and the NDASI price data file (prices checked on 12 Dec 2026). Reference values, actual prices may vary.</div></div><div class="print-sheet"><div class="q-head" id="pqHead"></div><div id="pqCustomer"></div><table class="q-table" id="pqTable"></table><div class="q-totals" id="pqTotals"></div><div class="q-sign"><div>Company signature</div><div>Customer signature</div></div><div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div></div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-quote.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Générateur de devis de construction — positions, marge et remise, impression A4 | NDASI</title>
+<meta name="description" content="Construisez un devis de construction propre : positions, catégories, marge et remise — enregistré localement, imprimable en A4 avec zone de signature.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-quote-fr.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-quote-fr.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-quote.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-quote-fr.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Générateur de devis de construction — positions, marge et remise, impression A4 | NDASI">
+<meta property="og:description" content="Construisez un devis de construction propre : positions, catégories, marge et remise — enregistré localement, imprimable en A4 avec zone de signature.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-quote-fr.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Générateur de devis", "url": "https://ndasi.com/construction-tools-quote-fr.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ndasi.com/index-fr.html"}, {"@type": "ListItem", "position": 2, "name": "Outils de construction", "item": "https://ndasi.com/construction-tools-fr.html"}, {"@type": "ListItem", "position": 3, "name": "Devis", "item": "https://ndasi.com/construction-tools-quote-fr.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dans quel ordre marge et remise sont-elles appliquées ?", "acceptedAnswer": {"@type": "Answer", "text": "Toujours dans cet ordre : somme des positions (base) → plus marge % → moins remise. Une remise fixe supérieure au sous-total est plafonnée au sous-total, donc le total ne passe jamais sous zéro — et l’outil l’indique."}}, {"@type": "Question", "name": "Où mon devis est-il enregistré ?", "acceptedAnswer": {"@type": "Answer", "text": "Uniquement dans votre propre navigateur (localStorage) — rien n’est envoyé nulle part. Utilisez l’export JSON pour archiver ou partager un devis, et l’import pour le reprendre."}}, {"@type": "Question", "name": "Le message WhatsApp contient-il les données de mon client ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le message court contient seulement le numéro du devis, le nombre de positions et le total — jamais le nom, l’adresse ou le téléphone du client."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="https://ndasi.com/construction-tools-quote.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index-fr.html#prices">Prix</a>
+      <a href="index-fr.html#calculator">Calculateur</a>
+      <a href="index-fr.html#products">Produits</a>
+      <a href="construction-tools-fr.html">Outils</a>
+      <a href="index-fr.html#production">Production</a>
+      <a href="index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="quote"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index-fr.html">Accueil</a><span>›</span><a href="construction-tools-fr.html">Outils de construction</a><span>›</span>Devis</div><h1>Générateur de <em>devis</em></h1><p class="lede">Transformez vos résultats de calcul en un devis propre : positions, catégories, marge et remise — enregistré dans votre navigateur, imprimable en A4.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Vos données</h3><h4 style="margin-bottom:14px">Votre entreprise</h4><div class="field"><label for="coName">Nom de l’entreprise</label><input type="number" id="coName" value="NDASI Construction Materials"></div><div class="field"><label for="coAddr">Adresse</label><input type="number" id="coAddr" value="Mvan, Yaoundé, Cameroun"></div><div class="field"><label for="coPhone">Téléphone</label><input type="number" id="coPhone" value="+237 651 322 591"></div><div class="field"><label for="coEmail">E-mail</label><input type="number" id="coEmail" value="info@ndasi.com"></div><h4 style="margin:20px 0 14px">Client</h4><div class="field"><label for="cuName">Nom du client</label><input type="number" id="cuName" value=""></div><div class="field"><label for="cuAddr">Adresse du client</label><input type="number" id="cuAddr" value=""></div><div class="field"><label for="cuPhone">Téléphone du client</label><input type="number" id="cuPhone" value=""></div><h4 style="margin:20px 0 14px">Devis</h4><div class="field"><label for="qNumber">Numéro du devis</label><input type="number" id="qNumber" value="DEV-2026-001"></div><div class="field"><label for="qDate">Date</label><input type="date" id="qDate"></div><div class="field"><label for="qValidity">Validité (jours)</label><input type="number" id="qValidity" value="30" min="0" step="1"></div><h4 style="margin:20px 0 14px">Positions</h4><div id="itemsWrap"></div><button type="button" class="btn btn-light add-row-btn" id="addItem">+ Ajouter une position</button><div class="field"><label for="inMargin">Marge (%)</label><input type="range" id="rgMargin" min="0" max="50" step="0.5" value="10"><input type="number" id="inMargin" step="0.5" value="10"></div><div class="field"><label for="discType">Type de remise</label><select id="discType"><option value="pct" selected>Pourcentage (%)</option><option value="fixed">Montant fixe (FCFA)</option></select></div><div class="field"><label for="inDiscount">Remise</label><input type="number" id="inDiscount" value="0" step="0.5"></div><div class="btn-row"><button type="button" class="btn btn-light" id="exportBtn">Exporter (JSON)</button><label class="btn btn-light" for="importFile" style="cursor:pointer">Importer (JSON)</label><input type="file" id="importFile" accept="application/json" style="display:none"></div></div><div class="panel"><h3>Résumé</h3><div class="out-row"><span>Base (somme des positions)</span><b id="outBasis">–</b></div><div class="out-row"><span>Marge</span><b id="outMargin">–</b></div><div class="out-row"><span>Sous-total</span><b id="outSubtotal">–</b></div><div class="out-row"><span>Remise</span><b id="outDiscount">–</b></div><div class="warn-line" id="capNote">Remise plafonnée au sous-total — le total ne passe pas sous zéro.</div><h3 style="margin-top:22px">Par catégorie</h3><div id="outCats" class="cost-break"></div><p class="tool-note" id="outValid"></p><div class="out-total"><span>Total du devis</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Envoyer le résumé par WhatsApp</a><button type="button" class="btn btn-light" data-print>Imprimer / enregistrer en PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Mode expert</span></label><p class="expert-warn">⚠ Mode expert : vous modifiez des valeurs standard/de référence enregistrées sous votre propre responsabilité. Les valeurs modifiées sont marquées dans le résultat.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Réinitialiser aux valeurs standard</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Hypothèses utilisées</summary><div class="assump-body"><ul><li>Ordre fixe : base → marge → remise ; chaque étape est arrondie au FCFA entier.</li><li>Une remise fixe supérieure au sous-total est plafonnée (total minimal 0), et l’outil l’indique.</li><li>Le devis est enregistré uniquement dans votre navigateur (localStorage) ; export/import en JSON.</li><li>Le message WhatsApp court ne contient aucune donnée client : numéro, nombre de positions et total seulement.</li><li>Tous les prix sont vos propres valeurs — aucune donnée de marché n’est intégrée.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Un devis <em>propre</em>, en quelques minutes</h2><p>Reprenez les résultats des autres calculateurs — sacs de ciment, tôles, barres d’acier — comme positions de devis, classez-les par catégorie (matériau, main-d’œuvre, transport, autre), ajoutez votre marge puis une remise éventuelle, dans cet ordre fixe et transparent.</p><p>Le document imprimé est un vrai A4 avec en-tête d’entreprise, bloc client, tableau des positions, totaux et zone de signature. Rien ne quitte votre navigateur : l’enregistrement est local, l’export JSON sert à archiver ou transmettre le fichier.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Questions fréquentes</h2><details class="faq"><summary>Dans quel ordre marge et remise sont-elles appliquées ?</summary><p>Toujours dans cet ordre : somme des positions (base) → plus marge % → moins remise. Une remise fixe supérieure au sous-total est plafonnée au sous-total, donc le total ne passe jamais sous zéro — et l’outil l’indique.</p></details><details class="faq"><summary>Où mon devis est-il enregistré ?</summary><p>Uniquement dans votre propre navigateur (localStorage) — rien n’est envoyé nulle part. Utilisez l’export JSON pour archiver ou partager un devis, et l’import pour le reprendre.</p></details><details class="faq"><summary>Le message WhatsApp contient-il les données de mon client ?</summary><p>Non. Le message court contient seulement le numéro du devis, le nombre de positions et le total — jamais le nom, l’adresse ou le téléphone du client.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-time-fr.html">Temps & main-d’œuvre</a><a href="construction-tools-concrete-fr.html">Béton & mortier</a><a href="construction-tools-fr.html">Tous les outils</a></div></div><div class="wrap"><div class="sources-fineprint">Sources : Ce générateur utilise vos propres prix — aucune donnée de marché n’est intégrée. Les insertions de prix NDASI optionnelles viennent de la liste de prix NDASI (ndasi.com, 2026) et du fichier de prix NDASI (prix vérifiés le 12 décembre 2026). Valeurs de référence, les prix réels peuvent varier.</div></div><div class="print-sheet"><div class="q-head" id="pqHead"></div><div id="pqCustomer"></div><table class="q-table" id="pqTable"></table><div class="q-totals" id="pqTotals"></div><div class="q-sign"><div>Signature de l’entreprise</div><div>Signature du client</div></div><div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Estimation sans engagement.</div></div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-quote.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="#products">Blocs creux</a></li>
+          <li><a href="#products">Fondation &amp; plancher</a></li>
+          <li><a href="#products">Pavés autobloquants</a></li>
+          <li><a href="#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#prices">Prix officiels</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20mat%C3%A9riaux%20de%20construction." target="_blank" rel="noopener" aria-label="Discuter avec NDASI sur WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

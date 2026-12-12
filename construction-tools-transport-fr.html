@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculateur transport & camion — voyages et coût de livraison en FCFA | NDASI</title>
+<meta name="description" content="Calculez les voyages de camion et le coût de livraison pour sable, gravier, ciment et blocs au Cameroun, au poids ou au volume — selon le facteur limitant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-transport-fr.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-transport-fr.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-transport.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-transport-fr.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculateur transport & camion — voyages et coût de livraison en FCFA | NDASI">
+<meta property="og:description" content="Calculez les voyages de camion et le coût de livraison pour sable, gravier, ciment et blocs au Cameroun, au poids ou au volume — selon le facteur limitant.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-transport-fr.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur transport & camion", "url": "https://ndasi.com/construction-tools-transport-fr.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ndasi.com/index-fr.html"}, {"@type": "ListItem", "position": 2, "name": "Outils de construction", "item": "https://ndasi.com/construction-tools-fr.html"}, {"@type": "ListItem", "position": 3, "name": "Transport", "item": "https://ndasi.com/construction-tools-transport-fr.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi aucun prix par voyage par défaut ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucun tarif de transport seul (sans matériau) n’est publié au Cameroun — les revendeurs annoncent des totaux par chargement, matériau inclus. Ces totaux recherchés sont affichés comme ligne d’information ; le prix par voyage reste votre valeur négociée."}}, {"@type": "Question", "name": "Qu’est-ce qui limite les voyages — le poids ou le volume ?", "acceptedAnswer": {"@type": "Answer", "text": "Ce qui se remplit en premier. Le sable est souvent limité par le volume dans un camion de 20 t (12,5 m³ de sable demandent déjà 2 voyages), le ciment par le poids. L’outil calcule les deux et utilise le facteur limitant ; l’utilisation montre lequel."}}, {"@type": "Question", "name": "Les volumes des camions sont-ils officiels ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — les volumes de chargement (camion 20 t : 12 m³, 6-roues : 7 m³, paquebot : 15 m³) et le tonnage du 6-roues (10 t) sont des hypothèses marquées issues de la pratique des revendeurs ; tous sont modifiables en mode expert."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="https://ndasi.com/construction-tools-transport.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index-fr.html#prices">Prix</a>
+      <a href="index-fr.html#calculator">Calculateur</a>
+      <a href="index-fr.html#products">Produits</a>
+      <a href="construction-tools-fr.html">Outils</a>
+      <a href="index-fr.html#production">Production</a>
+      <a href="index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="transport"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index-fr.html">Accueil</a><span>›</span><a href="construction-tools-fr.html">Outils de construction</a><span>›</span>Transport</div><h1>Calculateur <em>transport &amp; camion</em></h1><p class="lede">Voyages de camion et coût de livraison pour sable, gravier, ciment et blocs — selon le facteur limitant, poids ou volume.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Vos données</h3><div class="field"><label for="modeSel">Quantité donnée en</label><select id="modeSel"><option value="weight" selected>Poids (t)</option><option value="volume">Volume (m³)</option><option value="bags">Sacs de ciment (50 kg)</option></select></div><div class="field"><label for="inQty">Quantité <span id="qtyUnit">t</span></label><input type="range" id="rgQty" min="0" max="100" step="0.5" value="20"><input type="number" id="inQty" step="0.5" value="20"></div><div class="field"><label for="matSel">Matériau</label><select id="matSel"><option value="sand" selected>Sable</option><option value="gravel">Gravier</option><option value="cement">Ciment</option><option value="earth">Terre / déblais</option><option value="own">Propre matériau (sans densité)</option></select></div><div class="field"><label for="truckSel">Camion</label><select id="truckSel"><option value="truck20t" selected>Camion 20 t (10 roues)</option><option value="truck6roues">6-roues (≈10 t)</option><option value="paquebot">Paquebot (25 t)</option></select></div><div class="field"><label for="inTripPrice">Votre prix par voyage (FCFA)</label><input type="number" id="inTripPrice" value=""></div><div class="check-field"><input type="checkbox" id="fuelOn"><label for="fuelOn">Ajouter le carburant (aller-retour)</label></div><div id="fuelWrap" style="display:none"><div class="field"><label for="inDistance">Distance simple (km)</label><input type="range" id="rgDistance" min="0" max="200" step="1" value="15"><input type="number" id="inDistance" step="1" value="15"></div><div class="field"><label for="inCons">Consommation (l/100 km)</label><input type="range" id="rgCons" min="0" max="80" step="1" value="35"><input type="number" id="inCons" step="1" value="35"></div></div></div><div class="panel"><h3>Résultats</h3><div class="warn-line" id="capHint">Capacité du camion à 0 : aucun voyage calculable.</div><div class="warn-line" id="densNote">Sans densité, un seul côté (poids ou volume) peut être calculé.</div><div class="warn-line" id="earthNote">Densité de la terre 1 400 kg/m³ = hypothèse (aucune valeur publiée ; aucun prix de transport de terre trouvé).</div><div class="out-row"><span>Poids</span><b id="outWeight">–</b></div><div class="out-row"><span>Volume</span><b id="outVolume">–</b></div><div class="out-row"><span>Voyages</span><b id="outTrips">–</b></div><div class="out-row"><span>Utilisation (facteur limitant)</span><b id="outUtil">–</b></div><div class="out-row"><span>Coût des voyages</span><b id="outCost">–</b></div><div class="out-row"><span>Carburant</span><b id="outFuel">–</b></div><p class="tool-note" id="infoLine"></p><div class="out-total"><span>Total transport</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Demander un devis à NDASI</a><button type="button" class="btn btn-light" data-print>Imprimer / enregistrer en PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Mode expert</span></label><p class="expert-warn">⚠ Mode expert : vous modifiez des valeurs standard/de référence enregistrées sous votre propre responsabilité. Les valeurs modifiées sont marquées dans le résultat.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Réinitialiser aux valeurs standard</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Hypothèses utilisées</summary><div class="assump-body"><ul><li>Densités : sable 1 600, gravier 1 500, ciment en vrac 1 440 kg/m³ (valeurs techniques) ; terre 1 400 kg/m³ (hypothèse marquée).</li><li>Capacités : 20 t / 12 m³, 6-roues 10 t / 7 m³, paquebot 25 t / 15 m³ — les volumes et le tonnage du 6-roues sont des hypothèses (mode expert).</li><li>Les voyages suivent le facteur limitant (poids ou volume) ; l’utilisation affichée est le rapport limitant.</li><li>Prix du gasoil 828 FCFA/l (structure officielle CSPH depuis le 03.02.2024) pour la ligne carburant optionnelle.</li><li>Aucun tarif de transport seul publié — les totaux de référence Yaoundé (matériau inclus) sont une information, jamais un défaut.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Combien de voyages pour <em>vos matériaux</em> ?</h2><p>20 tonnes de sable ne font pas un voyage : à 1 600 kg/m³, ce sont 12,5 m³ — plus que le volume d’un camion de 20 t, donc deux voyages. Ce calculateur compare toujours poids et volume et facture les voyages sur le facteur limitant.</p><p>Le prix par voyage reste votre valeur négociée : aucun tarif de transport seul n’est publié au Cameroun. Les totaux recherchés à Yaoundé (matériau + transport) sont affichés comme repères, jamais comme prix par défaut.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Questions fréquentes</h2><details class="faq"><summary>Pourquoi aucun prix par voyage par défaut ?</summary><p>Aucun tarif de transport seul (sans matériau) n’est publié au Cameroun — les revendeurs annoncent des totaux par chargement, matériau inclus. Ces totaux recherchés sont affichés comme ligne d’information ; le prix par voyage reste votre valeur négociée.</p></details><details class="faq"><summary>Qu’est-ce qui limite les voyages — le poids ou le volume ?</summary><p>Ce qui se remplit en premier. Le sable est souvent limité par le volume dans un camion de 20 t (12,5 m³ de sable demandent déjà 2 voyages), le ciment par le poids. L’outil calcule les deux et utilise le facteur limitant ; l’utilisation montre lequel.</p></details><details class="faq"><summary>Les volumes des camions sont-ils officiels ?</summary><p>Non — les volumes de chargement (camion 20 t : 12 m³, 6-roues : 7 m³, paquebot : 15 m³) et le tonnage du 6-roues (10 t) sont des hypothèses marquées issues de la pratique des revendeurs ; tous sont modifiables en mode expert.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-paving-fr.html">Pavés</a><a href="construction-tools-foundation-fr.html">Fondations & fouilles</a><a href="construction-tools-fr.html">Tous les outils</a></div></div><div class="wrap"><div class="sources-fineprint">Sources : Capacités des camions et prix de référence par voyage (matériau inclus) — ETS Innovations et NOVACORP, Yaoundé (offres Facebook, avr.–déc. 2026) ; prix du gasoil — structure officielle CSPH (infospratiques.cm/prix-carburant-cameroun/, depuis le 3 févr. 2024) ; densités — valeurs techniques de référence ; volumes des camions et capacité du 6-roues (hypothèses). Aucun tarif de transport seul par voyage n’est publié au Cameroun — les prix par voyage sont vos propres valeurs. Prix vérifiés le 12 décembre 2026 — valeurs de référence, les prix réels peuvent varier.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Calculateur transport & camion</h1>
+<h2>Données</h2><p id="prInputs"></p>
+<h2>Résultats</h2><div id="prResults"></div>
+<h2>Hypothèses</h2><p>Densités techniques ; volumes des camions = hypothèses.</p>
+<h2>Base de prix et sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Estimation sans engagement.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-transport.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="#products">Blocs creux</a></li>
+          <li><a href="#products">Fondation &amp; plancher</a></li>
+          <li><a href="#products">Pavés autobloquants</a></li>
+          <li><a href="#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#prices">Prix officiels</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20mat%C3%A9riaux%20de%20construction." target="_blank" rel="noopener" aria-label="Discuter avec NDASI sur WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

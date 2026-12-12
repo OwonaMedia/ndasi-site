@@ -2,8 +2,8 @@
  "meta": {
   "researchDate": "2026-12-12",
   "currency": "XAF",
-  "version": 3,
-  "note": "Derived from prices-multi-source.json (final multi-source file, 71 entries). Up to 3 comparable sources per material/region; calculators use the cheapest comparable price by default and show every source; estimates are marked and do not count as sources. User prices always win. Maintained via repo PR."
+  "version": 4,
+  "note": "Derived from prices-multi-source.json (71 entries) + prices-draft.json sections (climate, labor, solar, generator, transport). Up to 3 comparable sources per material; calculators use the cheapest comparable price by default and show every source; estimates and non-comparable references are marked."
  },
  "regions": [
   "yaounde",
@@ -347,6 +347,553 @@
      ]
     }
    }
+  },
+  "steelBar12m": {
+   "unit": "FCFA / 12 m bar",
+   "byDiameter": {
+    "6": {
+     "sources": [
+      {
+       "name": "Mincommerce-Homologation 21.10.2023 via Cameroon Steel White Paper (EcoMatin)",
+       "price": 1532,
+       "class": "homologation",
+       "date": "21.10.2023",
+       "url": "https://www.cameroon-steel.com/fr/bibliotheque/market-outlook/prices/"
+      },
+      {
+       "name": "Sahara Wire (Markt Yaoundé)",
+       "price": 1600,
+       "class": "market",
+       "date": "ca. Nov. 2026",
+       "url": "https://saharawire.com/article/cameroon-s-construction-materials-prices-skyrocket"
+      },
+      {
+       "name": "China Shop CM (Online-Shop)",
+       "price": 1690,
+       "class": "vendor_online",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.chinashop.cm/products"
+      }
+     ]
+    },
+    "8": {
+     "sources": [
+      {
+       "name": "Sahara Wire (Markt Yaoundé)",
+       "price": 2950,
+       "class": "market",
+       "date": "ca. Nov. 2026",
+       "url": "https://saharawire.com/article/cameroon-s-construction-materials-prices-skyrocket"
+      },
+      {
+       "name": "Mincommerce-Homologation 21.10.2023 via Cameroon Steel White Paper (EcoMatin)",
+       "price": 3070,
+       "class": "homologation",
+       "date": "21.10.2023",
+       "url": "https://www.cameroon-steel.com/fr/bibliotheque/market-outlook/prices/"
+      },
+      {
+       "name": "BCST Buildings (Preisliste 2024)",
+       "price": 3300,
+       "class": "market",
+       "date": "2024",
+       "url": "https://www.bcst-buildings.com/blog/prix-des-materiaux-de-construction-au-cameroun-2024"
+      }
+     ]
+    },
+    "10": {
+     "sources": [
+      {
+       "name": "Sahara Wire (Markt Yaoundé)",
+       "price": 4520,
+       "class": "market",
+       "date": "ca. Nov. 2026",
+       "url": "https://saharawire.com/article/cameroon-s-construction-materials-prices-skyrocket"
+      },
+      {
+       "name": "Mincommerce-Homologation 21.10.2023 via Cameroon Steel White Paper (EcoMatin)",
+       "price": 4700,
+       "class": "homologation",
+       "date": "21.10.2023",
+       "url": "https://www.cameroon-steel.com/fr/bibliotheque/market-outlook/prices/"
+      },
+      {
+       "name": "BCST Buildings (Preisliste 2024)",
+       "price": 5000,
+       "class": "market",
+       "date": "2024",
+       "url": "https://www.bcst-buildings.com/blog/prix-des-materiaux-de-construction-au-cameroun-2024"
+      }
+     ]
+    },
+    "12": {
+     "sources": [
+      {
+       "name": "Mincommerce-Homologation 21.10.2023 via Cameroon Steel White Paper (EcoMatin)",
+       "price": 6400,
+       "class": "homologation",
+       "date": "21.10.2023",
+       "url": "https://www.cameroon-steel.com/fr/bibliotheque/market-outlook/prices/"
+      },
+      {
+       "name": "Sahara Wire (Markt Yaoundé)",
+       "price": 6450,
+       "class": "market",
+       "date": "ca. Nov. 2026",
+       "url": "https://saharawire.com/article/cameroon-s-construction-materials-prices-skyrocket"
+      },
+      {
+       "name": "China Shop CM (Online-Shop)",
+       "price": 6790,
+       "class": "vendor_online",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.chinashop.cm/products"
+      }
+     ]
+    },
+    "14": {
+     "sources": [
+      {
+       "name": "Infos Pratiques Cameroun (Marktspanne)",
+       "price": 7500,
+       "class": "market",
+       "date": "Apr./Mai 2026",
+       "url": "https://infospratiques.cm/prix-fer-beton-cameroun/"
+      },
+      {
+       "name": "Devis Immeuble R+3 à Kribi (Scribd)",
+       "price": 8500,
+       "class": "market",
+       "date": "undatiert (älterer Devis); Abruf 12.12.2026",
+       "url": "https://fr.scribd.com/document/684028199/DEVIS-r-3-KRIBI"
+      }
+     ]
+    },
+    "16": {
+     "sources": [
+      {
+       "name": "Infos Pratiques Cameroun (Marktspanne)",
+       "price": 10000,
+       "class": "market",
+       "date": "Apr./Mai 2026",
+       "url": "https://infospratiques.cm/prix-fer-beton-cameroun/"
+      },
+      {
+       "name": "Nopalaba / Kribi BTP (Online-Listing)",
+       "price": 11500,
+       "class": "vendor_online",
+       "date": "Abruf 12.12.2026",
+       "url": "https://nopalaba.com/cm/fr/categories/bricolage-et-construction?page=6"
+      },
+      {
+       "name": "BCST Buildings (Preisliste 2024)",
+       "price": 12500,
+       "class": "market",
+       "date": "2024",
+       "url": "https://www.bcst-buildings.com/blog/prix-des-materiaux-de-construction-au-cameroun-2024"
+      }
+     ]
+    },
+    "20": {
+     "sources": [
+      {
+       "name": "Infos Pratiques Cameroun (Marktspanne)",
+       "price": 15000,
+       "class": "market",
+       "date": "Apr./Mai 2026",
+       "url": "https://infospratiques.cm/prix-fer-beton-cameroun/"
+      },
+      {
+       "name": "BCST Buildings (Preisliste 2024)",
+       "price": 18500,
+       "class": "market",
+       "date": "2024",
+       "url": "https://www.bcst-buildings.com/blog/prix-des-materiaux-de-construction-au-cameroun-2024"
+      }
+     ]
+    },
+    "25": {
+     "sources": [
+      {
+       "name": "Infos Pratiques Cameroun (Marktspanne)",
+       "price": 24000,
+       "class": "market",
+       "date": "Apr./Mai 2026",
+       "url": "https://infospratiques.cm/prix-fer-beton-cameroun/"
+      }
+     ]
+    }
+   },
+   "note": "Cheapest comparable source per diameter is the default. Ø25 has only one researched source (Infos Pratiques range)."
+  },
+  "steelPerTonneBulk": {
+   "default": 500000,
+   "range": [
+    450000,
+    550000
+   ],
+   "class": "market",
+   "sources": [
+    {
+     "name": "Infos Pratiques Cameroun (Großmenge)",
+     "price": 450000,
+     "class": "market",
+     "date": "2025/2026",
+     "url": "https://infospratiques.cm/prix-fer-beton-cameroun/"
+    },
+    {
+     "name": "Mincommerce-Homologation 2023, implizit aus Stabpreisen abgeleitet (Cameroon Steel White Paper)",
+     "price": 575000,
+     "class": "homologation",
+     "date": "21.10.2023",
+     "url": "https://www.cameroon-steel.com/fr/bibliotheque/market-outlook/prices/"
+    }
+   ],
+   "note": "Comparison only — NOT used for the bar calculation (sources are not comparable: bulk market rate vs. homologation-implied retail rate). Widerspruch dokumentiert: homologierte Stabpreise 2023 implizieren 575.000–648.000 FCFA/t (Detailhandel)."
+  },
+  "roofingOndulee": {
+   "options": [
+    {
+     "id": "alu030_3m",
+     "sheetLengthM": 3,
+     "labelEn": "Corrugated aluminium ≈ 0.30 mm, 3 m sheet (Yaoundé/Douala)",
+     "labelFr": "Tôle ondulée aluminium ≈ 0,30 mm, plaque de 3 m (Yaoundé/Douala)",
+     "sources": [
+      {
+       "name": "Facebook-Angebot Yaoundé-Odza (Händler)",
+       "price": 4500,
+       "class": "market",
+       "date": "27.10.2026",
+       "url": "https://www.facebook.com/groups/1382202416574399/permalink/1690834082377896/"
+      },
+      {
+       "name": "UTAC (Hersteller/Händler, Yaoundé/Douala/Bafoussam)",
+       "price": 5400,
+       "class": "vendor_online",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.utactole.com/"
+      }
+     ]
+    },
+    {
+     "id": "alu035_3m",
+     "sheetLengthM": 3,
+     "labelEn": "Corrugated aluminium 0.35 mm, 3 m sheet (Yaoundé)",
+     "labelFr": "Tôle ondulée aluminium 0,35 mm, plaque de 3 m (Yaoundé)",
+     "sources": [
+      {
+       "name": "FindGlocal, Händler 'Vente des tôles gros et détails', Yaoundé-Mokolo",
+       "price": 5800,
+       "class": "market",
+       "date": "Einträge 2024–2025, letzter 19.12.2025",
+       "url": "https://www.findglocal.com/CM/Yaound%C3%A9/105202858825715/Vente-des-t%C3%B4le-gros-et-d%C3%A9tails"
+      }
+     ]
+    },
+    {
+     "id": "sheet2m",
+     "sheetLengthM": 2,
+     "labelEn": "Corrugated sheet, 2 m (Douala)",
+     "labelFr": "Tôle ondulée, plaque de 2 m (Douala)",
+     "sources": [
+      {
+       "name": "Pilote Construction SARL, Douala (Facebook)",
+       "price": 4500,
+       "class": "market",
+       "date": "17.01.2026",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037g2rMWmRGnNjfRRy6uvEoBKYjxw3vuduGyDVfG754nnUFYBz6GFVRKNmYS8J4tncl&id=61574914854098"
+      }
+     ]
+    }
+   ],
+   "nonComparable": [
+    {
+     "name": "China Shop CM (Online-Shop)",
+     "price": 5000,
+     "class": "vendor_online",
+     "date": "Abruf 12.12.2026",
+     "url": "https://www.chinashop.cm/products"
+    },
+    {
+     "name": "Tôles et Accessoires Constructions (Online-Shop)",
+     "price": 3000,
+     "class": "vendor_online",
+     "date": "Abruf 12.12.2026",
+     "url": "https://www.tole-accessoires.com/boutique/toles/ondulees/aluminium-laquee-importe-ondulees/toles-ondulees-laquees-importee-vert/?v=707354872d4e"
+    }
+   ],
+   "note": "Non-comparable listings (specification unclear) are shown on the page for reference only and never used as a default."
+  },
+  "roofingBac": {
+   "options": [
+    {
+     "id": "dla_nat035",
+     "pricePerM": 3000,
+     "labelEn": "Bac aluminium, natural 0.35 mm — Douala (per running metre)",
+     "labelFr": "Bac aluminium naturel 0,35 mm — Douala (au mètre linéaire)",
+     "sources": [
+      {
+       "name": "Pilote Construction SARL, Douala (Facebook)",
+       "price": 3000,
+       "class": "market",
+       "date": "17.01.2026",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037g2rMWmRGnNjfRRy6uvEoBKYjxw3vuduGyDVfG754nnUFYBz6GFVRKNmYS8J4tncl&id=61574914854098"
+      }
+     ]
+    },
+    {
+     "id": "dla_pre035",
+     "pricePerM": 3500,
+     "labelEn": "Bac aluminium, prepainted 0.35 mm — Douala (per running metre)",
+     "labelFr": "Bac aluminium prélaqué 0,35 mm — Douala (au mètre linéaire)",
+     "sources": [
+      {
+       "name": "Pilote Construction SARL, Douala (Facebook)",
+       "price": 3500,
+       "class": "market",
+       "date": "17.01.2026",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037g2rMWmRGnNjfRRy6uvEoBKYjxw3vuduGyDVfG754nnUFYBz6GFVRKNmYS8J4tncl&id=61574914854098"
+      }
+     ]
+    },
+    {
+     "id": "yao_nat050",
+     "pricePerM": 4200,
+     "labelEn": "Bac aluminium, natural 0.50 mm — Yaoundé (per running metre)",
+     "labelFr": "Bac aluminium naturel 0,50 mm — Yaoundé (au mètre linéaire)",
+     "sources": [
+      {
+       "name": "Facebook-Angebot Yaoundé-Odza (Händler)",
+       "price": 4200,
+       "class": "market",
+       "date": "27.10.2026",
+       "url": "https://www.facebook.com/groups/1382202416574399/permalink/1690834082377896/"
+      }
+     ]
+    },
+    {
+     "id": "dla_nat050",
+     "pricePerM": 4800,
+     "labelEn": "Bac aluminium, natural 0.50 mm — Douala (per running metre)",
+     "labelFr": "Bac aluminium naturel 0,50 mm — Douala (au mètre linéaire)",
+     "sources": [
+      {
+       "name": "Pilote Construction SARL, Douala (Facebook)",
+       "price": 4800,
+       "class": "market",
+       "date": "17.01.2026",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid037g2rMWmRGnNjfRRy6uvEoBKYjxw3vuduGyDVfG754nnUFYBz6GFVRKNmYS8J4tncl&id=61574914854098"
+      }
+     ]
+    }
+   ],
+   "nonComparable": [
+    {
+     "name": "UTAC (Yaoundé/Douala/Bafoussam)",
+     "price": 2700,
+     "class": "vendor_online",
+     "date": "Abruf 12.12.2026",
+     "url": "https://www.utactole.com/"
+    },
+    {
+     "name": "Bojos Market (Online-Shop)",
+     "price": 2700,
+     "class": "vendor_online",
+     "date": "Abruf 12.12.2026",
+     "url": "https://www.bojosmarket.com/product/tole-bac-alu-socatral-couleur-verte-ep-035-mm/"
+    },
+    {
+     "name": "China Shop CM (Online-Shop)",
+     "price": 8500,
+     "class": "vendor_online",
+     "date": "Abruf 12.12.2026",
+     "url": "https://www.chinashop.cm/products"
+    }
+   ],
+   "note": "Bac prices are per running metre of sheet length. Listings with an unclear unit are reference only."
+  },
+  "paintPerLiter": {
+   "sources": [
+    {
+     "name": "Estimate derived from pot prices (Multiflex interior 30 kg = 29,000 FCFA; Seigneurie Pantex 800 exterior 30 kg = 68,000 FCFA) — no verified per-litre market price found",
+     "price": 1750,
+     "class": "estimate",
+     "date": "2026-12-12",
+     "url": "https://hubafrica.co/blog/prix-peinture-seigneurie-cameroun/"
+    }
+   ],
+   "nonComparable": [
+    {
+     "name": "CYPE / prix-construction.info Cameroun (Kalkulationsdatenbank)",
+     "price": 15104,
+     "class": "market",
+     "date": "Abruf 12.12.2026",
+     "url": "http://www.cameroun.prix-construction.info/renovation/_bc3/FPE010_0_0_3_0_0_0_1_0_0_0_1_0.bc3"
+    },
+    {
+     "name": "Phase-2-Schätzung aus Topfpreisen abgeleitet",
+     "price": 1750,
+     "class": "estimate",
+     "date": "Phase 2, 12.12.2026",
+     "url": "https://hubafrica.co/blog/prix-peinture-seigneurie-cameroun/"
+    }
+   ],
+   "note": "The per-litre default is a marked estimate. The CYPE costing-database value (15,104 FCFA) rests on a different basis and is shown for reference only."
+  },
+  "paintPot": {
+   "interior30kg": {
+    "sources": [
+     {
+      "name": "Multiflex Officiel (Hersteller, Facebook)",
+      "price": 29000,
+      "class": "market",
+      "date": "11.10.2025",
+      "url": "https://www.facebook.com/CimentColleMultiflex/posts/pfbid0BEYwcSQfXBrjuXu32widnxUbc8riVQnzj2KeHgeQmCpkxJhTjMVJzfgM9zYMWLGal"
+     }
+    ]
+   },
+   "exterior30kg": {
+    "sources": [
+     {
+      "name": "Hub Africa (Sekundärquelle, Händler Siobati)",
+      "price": 68000,
+      "class": "market",
+      "date": "Artikel ca. 2024; Abruf 12.12.2026",
+      "url": "https://hubafrica.co/blog/prix-peinture-seigneurie-cameroun/"
+     },
+     {
+      "name": "China Shop CM (Online-Shop)",
+      "price": 99420,
+      "class": "vendor_online",
+      "date": "Abruf 12.12.2026",
+      "url": "https://www.chinashop.cm/products"
+     }
+    ]
+   }
+  },
+  "paversMaterial": {
+   "sources": [
+    {
+     "name": "Facebook-Angebot 'Millionnaire Takam' (Yaoundé-Mimboman / Douala-Yassa)",
+     "price": 4500,
+     "class": "market",
+     "date": "08.11.2026",
+     "url": "https://www.facebook.com/millionnaire.takam.5/posts/pfbid04YrZDjTdyDGdodxtvUpzyZfoHH33zSMLNuewFf2uYp87E9tmtEyzHVqXjv1mqHjSl"
+    },
+    {
+     "name": "EVA Services (Kommentar-Auskunft)",
+     "price": 6500,
+     "class": "market",
+     "date": "01.03.2026",
+     "url": "https://www.facebook.com/reel/1222050093344418/"
+    }
+   ],
+   "note": "Researched for Yaoundé/Douala. MIPROMALO road pavers 8 cm (official list) cost 10,500 FCFA/m² — a different, heavier product, shown for reference only."
+  },
+  "paversInstalled": {
+   "default": 10750,
+   "range": [
+    8500,
+    13000
+   ],
+   "class": "market",
+   "sources": [
+    {
+     "name": "EVA Services (Komplettpaket-Angebot)",
+     "price": 8500,
+     "class": "market",
+     "date": "01.03.2026 (Promo 'eine Woche')",
+     "url": "https://www.facebook.com/reel/1222050093344418/"
+    },
+    {
+     "name": "Clovis Takop (Unternehmer-Video)",
+     "price": 13000,
+     "class": "market",
+     "date": "31.03.2026",
+     "url": "https://www.facebook.com/reel/2694912160888073/"
+    }
+   ],
+   "note": "Comparison value only (market complete-offer average of the researched range 8,500–13,000 FCFA/m²)."
+  },
+  "tilesFloor": {
+   "byFormat": {
+    "30x30": {
+     "labelEn": "Floor tiles 30 × 30 (Douala)",
+     "labelFr": "Carrelage sol 30 × 30 (Douala)",
+     "sources": [
+      {
+       "name": "Établissement Dodicom, Douala-Logbaba (FindGlocal, Destockage-Liste)",
+       "price": 4500,
+       "class": "market",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.findglocal.com/CM/Douala/103842989413752/%C3%89tablissement-Dodicom"
+      }
+     ]
+    },
+    "60x60": {
+     "labelEn": "Floor tiles 60 × 60 (Douala)",
+     "labelFr": "Carrelage sol 60 × 60 (Douala)",
+     "sources": [
+      {
+       "name": "Maison de Gros, Douala Terminus Saint-Michel (Globuya)",
+       "price": 7300,
+       "class": "market",
+       "date": "Einträge u. a. 20.03.2026; Abruf 12.12.2026",
+       "url": "https://www.globuya.com/CM/Douala/297084456822940/Maison-de-Gros"
+      },
+      {
+       "name": "Établissement Dodicom, Douala-Logbaba (FindGlocal, Destockage-Liste)",
+       "price": 9500,
+       "class": "market",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.findglocal.com/CM/Douala/103842989413752/%C3%89tablissement-Dodicom"
+      }
+     ]
+    }
+   }
+  },
+  "tilesWall": {
+   "byFormat": {
+    "20x30": {
+     "labelEn": "Wall tiles 20 × 30 (Douala)",
+     "labelFr": "Faïence 20 × 30 (Douala)",
+     "sources": [
+      {
+       "name": "Maison de Gros, Douala Terminus Saint-Michel (Globuya)",
+       "price": 3500,
+       "class": "market",
+       "date": "Einträge u. a. 20.03.2026; Abruf 12.12.2026",
+       "url": "https://www.globuya.com/CM/Douala/297084456822940/Maison-de-Gros"
+      },
+      {
+       "name": "Établissement Dodicom, Douala-Logbaba (FindGlocal, Destockage-Liste)",
+       "price": 3800,
+       "class": "market",
+       "date": "Abruf 12.12.2026",
+       "url": "https://www.findglocal.com/CM/Douala/103842989413752/%C3%89tablissement-Dodicom"
+      }
+     ]
+    }
+   }
+  },
+  "tileAdhesiveBag": {
+   "sources": [
+    {
+     "name": "China Shop CM — DECOR-COLLE, 20 kg bag",
+     "price": 4300,
+     "class": "vendor_online",
+     "date": "2026-12-12",
+     "url": "https://www.chinashop.cm/products"
+    },
+    {
+     "name": "China Shop CM — Ciment Colle, 25 kg bag",
+     "price": 6900,
+     "class": "vendor_online",
+     "date": "2026-12-12",
+     "url": "https://www.chinashop.cm/products"
+    }
+   ],
+   "note": "Prices are per bag and differ by bag size — set the bag-size field to the product you actually buy."
   }
  },
  "ndasiProducts": {
@@ -3895,5 +4442,386 @@
     "note": "Keine Händlerpreise für Dachbleche in den Südwest-/Süd-Regionen gefunden; alle Belege Yaoundé/Douala/Bafoussam bzw. Online-Shops."
    }
   ]
+ },
+ "climate": {
+  "_rainfallNote": "KEINE IDF-Regenintensitäten (Bemessung) für CM auffindbar → Regenwasser-Tool darf nur Ertrag (Jahres-/Monatsmengen) rechnen, keine Entwässerungs-Bemessung. Ertrag: Liter = Dachfläche m² × Niederschlag mm × Abflussbeiwert.",
+  "ghiKwhM2Year": {
+   "douala": {
+    "class": "technical",
+    "default": 1683,
+    "reliability": "mittel-hoch",
+    "source": "Global Solar Atlas (World Bank/Solargis) via Sekundärzitat",
+    "sourceUrl": "https://globalsolaratlas.info"
+   },
+   "garoua_contrast": {
+    "class": "technical",
+    "default": 2127,
+    "reliability": "mittel-hoch",
+    "source": "Global Solar Atlas via Sekundärzitat",
+    "sourceUrl": "https://globalsolaratlas.info"
+   },
+   "yaounde": {
+    "default": null,
+    "note": "LÜCKE – punktgenau nicht abgerufen; PSH-Wert ist der Anker"
+   }
+  },
+  "peakSunHours": {
+   "douala": {
+    "bestMonth": 5.09,
+    "class": "technical",
+    "default": 4.19,
+    "reliability": "mittel",
+    "source": "PVGIS-ERA5 2005–2020 via BlueGreenOE",
+    "sourceUrl": "https://www.bluegreenoe.com/blog/solar-street-lights-cameroon/",
+    "unit": "h/Tag",
+    "worstMonth": 3.29
+   },
+   "limbe_buea_kribi": {
+    "class": "estimate",
+    "default": 4.19,
+    "note": "Proxy Douala (Küstenregion), im Tool kennzeichnen",
+    "reliability": "niedrig"
+   },
+   "yaounde": {
+    "bestMonth": 5.17,
+    "class": "technical",
+    "default": 4.51,
+    "reliability": "mittel",
+    "source": "PVGIS-ERA5 2005–2020 via BlueGreenOE",
+    "sourceUrl": "https://www.bluegreenoe.com/blog/solar-street-lights-cameroon/",
+    "unit": "h/Tag",
+    "worstMonth": 3.97
+   }
+  },
+  "rainfallMmPerYear": {
+   "buea": {
+    "class": "estimate",
+    "default": null,
+    "note": "LÜCKE – kein belastbarer Einzelwert (Hanglage ~1.000 m). NICHT mit Limbe gleichsetzen; Proxy nur mit Kennzeichnung.",
+    "reliability": "niedrig"
+   },
+   "douala": {
+    "class": "technical",
+    "default": 3603,
+    "reliability": "hoch",
+    "source": "WMO via BlueGreenAtlas (Korridor 3.150–3.900)",
+    "sourceUrl": "https://bluegreenatlas.com/climate/cameroon_climate.html"
+   },
+   "garoua_contrast": {
+    "class": "technical",
+    "default": 997,
+    "reliability": "hoch",
+    "source": "NOAA via BlueGreenAtlas",
+    "sourceUrl": "https://bluegreenatlas.com/climate/cameroon_climate.html"
+   },
+   "kribi": {
+    "class": "technical",
+    "default": 3142,
+    "reliability": "mittel",
+    "source": "Weather-and-Climate",
+    "sourceUrl": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine-in-Cameroon"
+   },
+   "limbe": {
+    "class": "technical",
+    "default": 4032,
+    "reliability": "mittel",
+    "source": "Weather-and-Climate (eine Quelle)",
+    "sourceUrl": "https://weather-and-climate.com/average-monthly-Rainfall-Temperature-Sunshine-in-Cameroon"
+   },
+   "yaounde": {
+    "class": "technical",
+    "default": 1541,
+    "reliability": "hoch",
+    "source": "WMO-Normalwerte via BlueGreenAtlas (Korridor 1.540–1.680)",
+    "sourceUrl": "https://bluegreenatlas.com/climate/cameroon_climate.html"
+   }
+  }
+ },
+ "labor": {
+  "_note": "Keine offizielle BTP-Lohntabelle online auffindbar. SMIG ist nur gesetzlicher Anker. Alle Tagessätze = Marktbeobachtung (Jobbörsen Nov./Dez. 2026), als änderbare Defaults führen.",
+  "foremanMonthly": {
+   "class": "estimate",
+   "default": 200000,
+   "label": "Vorarbeiter / Chef de chantier",
+   "note": "Nur Aggregat-Quelle; Einzelinserat Odza 80.000–100.000 widerspricht – Widerspruch dokumentiert. KEIN Tagessatz belegt.",
+   "range": [
+    150000,
+    250000
+   ],
+   "reliability": "mittel-niedrig",
+   "source": "Job Cameroun, Salaires moyens 2026",
+   "sourceUrl": "https://www.job-cameroun.com/blog/salaires-moyens-cameroun-2026",
+   "unit": "FCFA/Monat",
+   "userEditable": true
+  },
+  "helperDay": {
+   "class": "market",
+   "default": 3500,
+   "label": "Helfer (manœuvre)",
+   "range": [
+    3000,
+    4000
+   ],
+   "regions": [
+    "yaounde",
+    "douala"
+   ],
+   "reliability": "mittel",
+   "source": "Job Cameroun / Kamerjob, Inserats-Konvergenz Nov.–Dez. 2026",
+   "sourceUrl": "https://www.job-cameroun.com/offre/6067-besoin-technicien-btp-9-decembre-2026",
+   "unit": "FCFA/Tag",
+   "userEditable": true
+  },
+  "masonDay": {
+   "class": "market",
+   "default": 7000,
+   "label": "Maurer (maçon)",
+   "range": [
+    5000,
+    8000
+   ],
+   "regions": [
+    "yaounde",
+    "douala"
+   ],
+   "reliability": "mittel",
+   "source": "Hancover BTP Referenzsatz + Job-Cameroun-Inserate",
+   "sourceUrl": "https://hancover-btp.netlify.app/",
+   "unit": "FCFA/Tag",
+   "userEditable": true
+  },
+  "pieceRates": {
+   "blockLaying": {
+    "class": "market",
+    "default": 75,
+    "range": [
+     50,
+     100
+    ],
+    "reliability": "niedrig-mittel",
+    "source": "Job Cameroun Inserate (Soa 50; Douala 100)",
+    "unit": "FCFA/Parpaing",
+    "userEditable": true
+   },
+   "formwork": {
+    "class": "market",
+    "default": 600,
+    "reliability": "niedrig",
+    "source": "Job Cameroun 09.12.2026",
+    "unit": "FCFA/m²",
+    "userEditable": true
+   },
+   "plastering": {
+    "class": "market",
+    "default": 700,
+    "reliability": "niedrig",
+    "source": "Job Cameroun 09.12.2026",
+    "unit": "FCFA/m²",
+    "userEditable": true
+   }
+  },
+  "smigMonthly": {
+   "class": "official",
+   "default": 60000,
+   "reliability": "hoch",
+   "source": "Décret n°2023/00338/PM du 21.03.2023",
+   "sourceUrl": "https://blessfuh.com/minimum-wage-in-cameroon/",
+   "unit": "FCFA/Monat",
+   "userEditable": false
+  }
+ },
+ "solar": {
+  "_note": "Komponentenpreise = Markt 2026 (Douala/Yaoundé), stark streuend, zwingend editierbar. Quelle: Kidenzo Markterhebung (17.10.2026), Gegenproben Glotelho/Cameroun Energy.",
+  "batteryGel200Ah12V": {
+   "class": "market",
+   "default": 165000,
+   "range": [
+    135000,
+    195000
+   ],
+   "reliability": "mittel",
+   "source": "Kidenzo",
+   "unit": "FCFA/Stück (2,4 kWh brutto)",
+   "userEditable": true
+  },
+  "batteryLiFePO4_5kWh": {
+   "class": "market",
+   "default": 1200000,
+   "range": [
+    950000,
+    1450000
+   ],
+   "reliability": "mittel",
+   "source": "Kidenzo",
+   "unit": "FCFA/Stück (48 V 100 Ah)",
+   "userEditable": true
+  },
+  "designDefaults": {
+   "_note": "DoD/Wirkungsgrade = technische Standard-Annahmen (Master-Prompt §13: Wirkungsgrade, Entladetiefe, Systemverluste berücksichtigen) – im Tool als Annahmen ausweisen und editierbar machen.",
+   "dodGel": 0.5,
+   "dodLiFePO4": 0.85,
+   "systemEfficiency": 0.75
+  },
+  "inverterHybrid3kVA": {
+   "class": "market",
+   "default": 220000,
+   "range": [
+    220000,
+    null
+   ],
+   "reliability": "mittel",
+   "source": "Kidenzo",
+   "unit": "FCFA/Stück (ab)",
+   "userEditable": true
+  },
+  "inverterHybrid5kVA": {
+   "class": "market",
+   "default": 565000,
+   "range": [
+    480000,
+    650000
+   ],
+   "reliability": "mittel",
+   "source": "Kidenzo",
+   "unit": "FCFA/Stück",
+   "userEditable": true
+  },
+  "panelPerWp": {
+   "class": "estimate",
+   "default": 175,
+   "note": "Abgeleitet aus Modul 450–550 Wp = 70.000–105.000 FCFA/Stück",
+   "range": [
+    130,
+    230
+   ],
+   "reliability": "mittel",
+   "source": "Kidenzo",
+   "sourceUrl": "https://www.kidenzo.store/energie-solaire/prix-panneau-solaire-au-cameroun-en",
+   "unit": "FCFA/Wp",
+   "userEditable": true
+  }
+ },
+ "generator": {
+  "_note": "Nur Orientierung (Master-Prompt Tool 13). Verbrauch l/h je kVA NICHT belegt (Lücke) – keine Zahl erfinden.",
+  "dieselLargePerKva": {
+   "class": "estimate",
+   "default": 160000,
+   "range": [
+    110000,
+    210000
+   ],
+   "reliability": "niedrig",
+   "source": "Abgeleitet aus Glotelho (6,2 kVA = 649.750; 50 kVA = 7.527.300) + Perkins-Händlerliste Douala – NICHT linear belastbar, nur mit Spanne zeigen",
+   "unit": "FCFA/kVA (Diesel, markenabhängig)",
+   "userEditable": true
+  },
+  "petrolSmallPerKva": {
+   "class": "estimate",
+   "default": 80000,
+   "range": [
+    70000,
+    90000
+   ],
+   "reliability": "niedrig-mittel",
+   "source": "Abgeleitet aus Shop-Listungen Light Cameroun / Glotelho (1,8 kVA = 96.000; 2,8 kVA ≈ 193.600–205.000)",
+   "sourceUrl": "https://lightcameroun.com/14-gros-electro-menager?order=product.date_add.asc&q=Cat%C3%A9gories-Groupe+%C3%A9lectrog%C3%A8ne",
+   "unit": "FCFA/kVA (1,8–2,8 kVA Benzin)",
+   "userEditable": true
+  }
+ },
+ "transport": {
+  "_note": "KEINE reine Fahrt-Pauschale (ohne Material) auffindbar. Händler nennen Gesamtpreise je Zone/Fuhre inkl. Transport. Alle Werte = änderbare Schätz-Defaults auf Marktbasis, vor Ort bestätigen. Regenzeit-Aufschlag (Sanaga-Zugang) historisch belegt.",
+  "earthTransport": {
+   "default": null,
+   "note": "LÜCKE – kein Preis für Erde/Aushub gefunden; Händler verkaufen Erde teils gar nicht. Im Tool nur als Freifeld."
+  },
+  "fuel": {
+   "gasoil": {
+    "class": "official",
+    "default": 828,
+    "reliability": "hoch",
+    "source": "CSPH-Preisstruktur, seit 03.02.2024; durch Strukturen Sept./Okt. 2026 bestätigt",
+    "sourceUrl": "https://infospratiques.cm/prix-carburant-cameroun/",
+    "unit": "FCFA/l",
+    "userEditable": true
+   },
+   "super": {
+    "class": "official",
+    "default": 840,
+    "reliability": "hoch",
+    "source": "CSPH-Preisstruktur, seit 03.02.2024",
+    "sourceUrl": "https://infospratiques.cm/prix-carburant-cameroun/",
+    "unit": "FCFA/l",
+    "userEditable": true
+   }
+  },
+  "perTripYaounde": {
+   "paquebot": {
+    "class": "market",
+    "default": 315000,
+    "range": [
+     250000,
+     380000
+    ],
+    "reliability": "niedrig-mittel",
+    "source": "NOVACORP-Flyer (01.12.2026); Materialanteil nicht eindeutig trennbar",
+    "sourceUrl": "https://www.facebook.com/groups/159614706382758/permalink/1466563825687833/",
+    "unit": "FCFA/Fuhre (Sanaga-Sand, gesamt)",
+    "userEditable": true
+   },
+   "truck20tGravel": {
+    "class": "market",
+    "default": 220000,
+    "range": [
+     170000,
+     270000
+    ],
+    "reliability": "niedrig",
+    "source": "ETS Innovations (Apr./Aug. 2026, starke Zonenstreuung)",
+    "unit": "FCFA/Fuhre 20 t (Kies gesamt inkl. Transport)",
+    "userEditable": true
+   },
+   "truck20tSandCarriere": {
+    "class": "market",
+    "default": 155000,
+    "reliability": "niedrig",
+    "source": "ETS Innovations (Apr. 2026)",
+    "unit": "FCFA/Fuhre 20 t (gesamt)",
+    "userEditable": true
+   },
+   "truck6roues": {
+    "class": "market",
+    "default": 110000,
+    "reliability": "niedrig",
+    "source": "ETS Innovations (Yaoundé, Aug. 2026)",
+    "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ornQd1HiNWFVCZwEchtFh5gNbezurx6wELYs6zEakcn1yGoNHVMmYJoNVtbRsSdLl&id=100063705227568",
+    "unit": "FCFA/Fuhre (Sanaga-Sand, gesamt)",
+    "userEditable": true
+   }
+  },
+  "truckCapacities": {
+   "paquebot": {
+    "class": "technical",
+    "reliability": "mittel-niedrig",
+    "source": "NOVACORP",
+    "tonnes": [
+     25,
+     25
+    ]
+   },
+   "truck10roues": {
+    "class": "technical",
+    "reliability": "mittel-niedrig",
+    "source": "ETS Innovations / NOVACORP",
+    "tonnes": [
+     20,
+     25
+    ]
+   },
+   "truck6roues": {
+    "note": "Tonnage nicht explizit belegt",
+    "tonnes": null
+   }
+  }
  }
 }

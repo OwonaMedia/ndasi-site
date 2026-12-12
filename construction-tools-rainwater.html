@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rainwater Calculator — Roof Yield & Tank Size for Cameroon | NDASI</title>
+<meta name="description" content="Calculate how much rain your roof collects per year in Cameroon and the storage tank size that fits your consumption.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-rainwater.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-rainwater.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-rainwater-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-rainwater.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rainwater Calculator — Roof Yield & Tank Size for Cameroon | NDASI">
+<meta property="og:description" content="Calculate how much rain your roof collects per year in Cameroon and the storage tank size that fits your consumption.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-rainwater.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rainwater Calculator", "url": "https://ndasi.com/construction-tools-rainwater.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Rainwater", "item": "https://ndasi.com/construction-tools-rainwater.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the calculator not size my gutters and downpipes?", "acceptedAnswer": {"@type": "Answer", "text": "Drainage sizing needs rainfall intensities (IDF curves). Our research found no verified IDF data for Cameroon, so this tool honestly limits itself to annual yield and storage size instead of inventing intensities."}}, {"@type": "Question", "name": "Why does Buea use the Limbe rainfall?", "acceptedAnswer": {"@type": "Answer", "text": "No reliable single rainfall value for Buea (slope location, about 1,000 m) was found. Buea therefore uses the Limbe value (4,032 mm) as a clearly marked proxy — or enter your own local value."}}, {"@type": "Question", "name": "How is the tank size derived?", "acceptedAnswer": {"@type": "Answer", "text": "Storage = your daily consumption × the dry days you want to bridge, rounded up to 0.5 m³ steps. It is a proposal from your own numbers, not a norm."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-rainwater-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="rainwater"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Rainwater</div><h1>Rainwater <em>Calculator</em></h1><p class="lede">How much water your roof collects every year — and the tank size that fits your consumption.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><div class="field"><label for="inArea">Roof area (m²)</label><input type="range" id="rgArea" min="0" max="500" step="1" value="100"><input type="number" id="inArea" step="1" value="100"></div><div class="field"><label for="regionSel">Region</label><select id="regionSel"><option value="yaounde" selected>Yaoundé</option><option value="douala">Douala</option><option value="limbe">Limbe</option><option value="buea">Buea (Limbe proxy)</option><option value="kribi">Kribi</option><option value="own">Own value</option></select></div><div id="ownRainWrap" style="display:none"><div class="field"><label for="inRain">Annual rainfall (mm)</label><input type="number" id="inRain" value="1500" step="10"></div></div><div class="field"><label for="surfaceSel">Roof surface</label><select id="surfaceSel"><option value="metal" selected>Metal (sheet)</option><option value="tile">Tiles</option><option value="flat">Flat concrete</option></select></div><div class="field"><label for="inCons">Water consumption (l/day)</label><input type="range" id="rgCons" min="0" max="2000" step="10" value="200"><input type="number" id="inCons" step="10" value="200"></div><div class="field"><label for="inDays">Dry days to bridge</label><input type="range" id="rgDays" min="0" max="90" step="1" value="30"><input type="number" id="inDays" step="1" value="30"></div></div><div class="panel"><h3>Results</h3><div class="warn-line" id="proxyNote">Buea: the Limbe value is used as a marked proxy (no reliable Buea-specific value).</div><div class="warn-line" id="rainZero">Rainfall 0: the yield is zero — check your value.</div><div class="out-row"><span>Rainwater per year</span><b id="outYield">–</b></div><div class="out-row"><span>Average per month</span><b id="outMonthly">–</b></div><div class="out-row"><span>Suggested storage</span><b id="outStorage">–</b></div><p class="tool-note" id="rainUsed"></p><div class="bar-chart" id="monthChart"></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div><p class="tool-note">Yield and storage only — no gutter/downpipe sizing (no verified IDF data for Cameroon).</p></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Runoff coefficients: metal 0.90, tiles 0.85, flat concrete roof 0.70 (technical assumptions, editable in expert mode).</li><li>The monthly chart spreads the annual yield evenly (an average) — real rainfall is seasonal; this is a marked approximation.</li><li>Storage rounded up in 0.5 m³ steps.</li><li>No gutter/downpipe costs: no verified prices were found — nothing is invented.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Harvesting rainwater <em>in Cameroon</em></h2><p>With 1,541 mm of rain per year in Yaoundé and 3,603 mm in Douala, a 100 m² roof collects between 130,000 and 360,000 litres a year depending on the region and the roof surface. This calculator turns your roof, your region’s rainfall and the runoff coefficient into an annual and average monthly yield.</p><p>The suggested tank follows your consumption: litres per day × dry days to bridge. What the tool does not do — sizing gutters and downpipes — needs rainfall intensities that no verified source provides for Cameroon.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Why does the calculator not size my gutters and downpipes?</summary><p>Drainage sizing needs rainfall intensities (IDF curves). Our research found no verified IDF data for Cameroon, so this tool honestly limits itself to annual yield and storage size instead of inventing intensities.</p></details><details class="faq"><summary>Why does Buea use the Limbe rainfall?</summary><p>No reliable single rainfall value for Buea (slope location, about 1,000 m) was found. Buea therefore uses the Limbe value (4,032 mm) as a clearly marked proxy — or enter your own local value.</p></details><details class="faq"><summary>How is the tank size derived?</summary><p>Storage = your daily consumption × the dry days you want to bridge, rounded up to 0.5 m³ steps. It is a proposal from your own numbers, not a norm.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-roof.html">Roofing</a><a href="construction-tools-septic.html">Septic Tank</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Annual rainfall — WMO climate normals via BlueGreenAtlas (bluegreenatlas.com, retrieved 12 Dec 2026): Yaoundé 1,541 mm, Douala 3,603 mm; Limbe 4,032 mm and Kribi 3,142 mm — Weather-and-Climate (weather-and-climate.com, retrieved 12 Dec 2026); Buea uses the Limbe value as a marked proxy; runoff coefficients (assumptions). No verified rainfall-intensity (IDF) data for Cameroon — no drainage sizing. Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Rainwater Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Coefficients: metal 0.90, tiles 0.85, flat 0.70 (assumptions).</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-rainwater.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

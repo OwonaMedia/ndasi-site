@@ -202,5 +202,125 @@
     });
   };
 
+  /* ---------- Expert mode (Firmin, 12 Dec 2026) ----------
+     Per-tool toggle. When ON, the tool's stored technical constants become
+     editable fields; changed values are marked, listed in the assumptions
+     block and on the print sheet (standard vs. used), and a reset button
+     restores the stored reference values. When OFF, behaviour is unchanged.
+     A tool registers its constants with ND.initExpert(defs, onChange), where
+     defs = [{key, label, unit, step, get}] and get() returns the CURRENT
+     stored standard value. Tools read overrides via ND.expertVal(key). */
+  ND.expert = { on: false, defs: [], values: {}, onChange: null };
+  ND.expertVal = function (key) {
+    return (ND.expert.on && Object.prototype.hasOwnProperty.call(ND.expert.values, key))
+      ? ND.expert.values[key] : null;
+  };
+  function expertFmt(v) {
+    if (v == null || isNaN(v)) return '–';
+    return Math.abs(v - Math.round(v)) < 1e-9 ? ND.fmtInt(Math.round(v)) : ND.fmtNum(v, 4);
+  }
+  ND.expertChanged = function () {
+    var out = [];
+    ND.expert.defs.forEach(function (d) {
+      if (Object.prototype.hasOwnProperty.call(ND.expert.values, d.key)) {
+        var std = d.get();
+        if (Math.abs(ND.expert.values[d.key] - std) > 1e-12) out.push({ def: d, std: std, val: ND.expert.values[d.key] });
+      }
+    });
+    return out;
+  };
+  ND.initExpert = function (defs, onChange) {
+    ND.expert.defs = defs || [];
+    ND.expert.onChange = onChange || function () {};
+    var box = document.getElementById('expertBox');
+    if (!box) return;
+    var fr = ND.lang === 'fr';
+    var toggle = document.getElementById('expertToggle');
+    var fieldsEl = document.getElementById('expertFields');
+    var actionsEl = document.getElementById('expertActions');
+    var changedEl = document.getElementById('expertChanged');
+    var assumpItem = document.getElementById('expertAssumpItem');
+    var badgeTxt = fr ? 'Valeur expert' : 'Expert value';
+    function refreshMeta() {
+      var changed = ND.expertChanged();
+      var lines = changed.map(function (c) {
+        return c.def.label + ': ' + (fr ? 'standard' : 'standard') + ' ' + expertFmt(c.std) +
+          ' → ' + (fr ? 'utilisé' : 'used') + ' ' + expertFmt(c.val) + (c.def.unit ? ' ' + c.def.unit : '');
+      });
+      if (changedEl) {
+        changedEl.innerHTML = changed.length
+          ? '<b>' + (fr ? 'Valeurs modifiées :' : 'Changed values:') + '</b><br>' + lines.map(function (l) { return '• ' + l; }).join('<br>')
+          : '';
+        changedEl.style.display = changed.length ? '' : 'none';
+      }
+      if (assumpItem) {
+        assumpItem.style.display = changed.length ? '' : 'none';
+        assumpItem.textContent = changed.length
+          ? (fr ? 'Mode expert actif — valeurs modifiées : ' : 'Expert mode active — changed values: ') + lines.join(' · ')
+          : '';
+      }
+      var pr = document.getElementById('prExpert');
+      if (pr) {
+        pr.innerHTML = changed.length
+          ? '<h2>' + (fr ? 'Mode expert — valeurs modifiées' : 'Expert mode — changed values') + '</h2><p>' +
+            lines.join('<br>') + '</p>'
+          : '';
+      }
+    }
+    function renderFields() {
+      fieldsEl.innerHTML = '';
+      ND.expert.defs.forEach(function (d) {
+        var wrap = document.createElement('div');
+        wrap.className = 'field expert-field';
+        var cur = Object.prototype.hasOwnProperty.call(ND.expert.values, d.key) ? ND.expert.values[d.key] : d.get();
+        wrap.innerHTML = '<label>' + d.label + (d.unit ? ' (' + d.unit + ')' : '') +
+          ' <span class="expert-badge" style="display:none">' + badgeTxt + '</span></label>';
+        var inp = document.createElement('input');
+        inp.type = 'number'; inp.step = d.step || 'any'; inp.value = cur;
+        inp.setAttribute('data-expert-key', d.key);
+        inp.addEventListener('input', function () {
+          var v = parseFloat(inp.value);
+          var std = d.get();
+          if (isNaN(v) || Math.abs(v - std) <= 1e-12) delete ND.expert.values[d.key];
+          else ND.expert.values[d.key] = v;
+          markChanged();
+          refreshMeta();
+          ND.expert.onChange();
+        });
+        wrap.appendChild(inp);
+        fieldsEl.appendChild(wrap);
+      });
+      markChanged();
+    }
+    function markChanged() {
+      var changedKeys = {};
+      ND.expertChanged().forEach(function (c) { changedKeys[c.def.key] = true; });
+      fieldsEl.querySelectorAll('.expert-field').forEach(function (w) {
+        var inp = w.querySelector('input');
+        var on = !!changedKeys[inp.getAttribute('data-expert-key')];
+        w.classList.toggle('is-changed', on);
+        var b = w.querySelector('.expert-badge');
+        if (b) b.style.display = on ? '' : 'none';
+      });
+    }
+    if (toggle) toggle.addEventListener('change', function () {
+      ND.expert.on = !!toggle.checked;
+      ND.expert.values = {};
+      fieldsEl.style.display = ND.expert.on ? '' : 'none';
+      if (actionsEl) actionsEl.style.display = ND.expert.on ? '' : 'none';
+      if (ND.expert.on) renderFields();
+      refreshMeta();
+      ND.expert.onChange();
+    });
+    var resetBtn = document.getElementById('expertReset');
+    if (resetBtn) resetBtn.addEventListener('click', function () {
+      ND.expert.values = {};
+      renderFields();
+      refreshMeta();
+      ND.expert.onChange();
+    });
+    refreshMeta();
+  };
+
   document.addEventListener('DOMContentLoaded', function () { ND.loadPrices(); ND.initPrintButtons(); });
 })();

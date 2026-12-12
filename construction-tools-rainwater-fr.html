@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculateur eaux pluviales — rendement du toit et taille de cuve pour le Cameroun | NDASI</title>
+<meta name="description" content="Calculez combien d’eau de pluie votre toit collecte par an au Cameroun et la taille de cuve adaptée à votre consommation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-rainwater-fr.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-rainwater-fr.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-rainwater.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-rainwater-fr.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculateur eaux pluviales — rendement du toit et taille de cuve pour le Cameroun | NDASI">
+<meta property="og:description" content="Calculez combien d’eau de pluie votre toit collecte par an au Cameroun et la taille de cuve adaptée à votre consommation.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-rainwater-fr.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur eaux pluviales", "url": "https://ndasi.com/construction-tools-rainwater-fr.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ndasi.com/index-fr.html"}, {"@type": "ListItem", "position": 2, "name": "Outils de construction", "item": "https://ndasi.com/construction-tools-fr.html"}, {"@type": "ListItem", "position": 3, "name": "Eaux pluviales", "item": "https://ndasi.com/construction-tools-rainwater-fr.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi le calculateur ne dimensionne-t-il pas gouttières et descentes ?", "acceptedAnswer": {"@type": "Answer", "text": "Le dimensionnement des évacuations demande des intensités de pluie (courbes IDF). Notre recherche n’a trouvé aucune donnée IDF vérifiée pour le Cameroun : l’outil se limite donc honnêtement au rendement annuel et à la taille du stockage, au lieu d’inventer des intensités."}}, {"@type": "Question", "name": "Pourquoi Buea utilise-t-il la pluie de Limbe ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucune valeur de pluie unique fiable pour Buea (situation en pente, environ 1 000 m) n’a été trouvée. Buea utilise donc la valeur de Limbe (4 032 mm) comme repère clairement marqué — ou saisissez votre valeur locale."}}, {"@type": "Question", "name": "Comment la taille de la cuve est-elle déduite ?", "acceptedAnswer": {"@type": "Answer", "text": "Stockage = votre consommation quotidienne × les jours secs à couvrir, arrondi au supérieur par pas de 0,5 m³. C’est une proposition à partir de vos propres chiffres, pas une norme."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="https://ndasi.com/construction-tools-rainwater.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index-fr.html#prices">Prix</a>
+      <a href="index-fr.html#calculator">Calculateur</a>
+      <a href="index-fr.html#products">Produits</a>
+      <a href="construction-tools-fr.html">Outils</a>
+      <a href="index-fr.html#production">Production</a>
+      <a href="index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="rainwater"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index-fr.html">Accueil</a><span>›</span><a href="construction-tools-fr.html">Outils de construction</a><span>›</span>Eaux pluviales</div><h1>Calculateur <em>eaux pluviales</em></h1><p class="lede">Combien d’eau votre toit collecte chaque année — et quelle cuve convient à votre consommation.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Vos données</h3><div class="field"><label for="inArea">Surface du toit (m²)</label><input type="range" id="rgArea" min="0" max="500" step="1" value="100"><input type="number" id="inArea" step="1" value="100"></div><div class="field"><label for="regionSel">Région</label><select id="regionSel"><option value="yaounde" selected>Yaoundé</option><option value="douala">Douala</option><option value="limbe">Limbe</option><option value="buea">Buea (repère Limbe)</option><option value="kribi">Kribi</option><option value="own">Valeur propre</option></select></div><div id="ownRainWrap" style="display:none"><div class="field"><label for="inRain">Pluie annuelle (mm)</label><input type="number" id="inRain" value="1500" step="10"></div></div><div class="field"><label for="surfaceSel">Surface du toit</label><select id="surfaceSel"><option value="metal" selected>Métal (tôle)</option><option value="tile">Tuiles</option><option value="flat">Plat en béton</option></select></div><div class="field"><label for="inCons">Consommation d’eau (l/jour)</label><input type="range" id="rgCons" min="0" max="2000" step="10" value="200"><input type="number" id="inCons" step="10" value="200"></div><div class="field"><label for="inDays">Jours secs à couvrir</label><input type="range" id="rgDays" min="0" max="90" step="1" value="30"><input type="number" id="inDays" step="1" value="30"></div></div><div class="panel"><h3>Résultats</h3><div class="warn-line" id="proxyNote">Buea : valeur de Limbe utilisée comme repère marqué (aucune valeur fiable propre à Buea).</div><div class="warn-line" id="rainZero">Pluie à 0 : le rendement est nul — vérifiez votre valeur.</div><div class="out-row"><span>Eau de pluie par an</span><b id="outYield">–</b></div><div class="out-row"><span>Moyenne par mois</span><b id="outMonthly">–</b></div><div class="out-row"><span>Stockage proposé</span><b id="outStorage">–</b></div><p class="tool-note" id="rainUsed"></p><div class="bar-chart" id="monthChart"></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Demander un devis à NDASI</a><button type="button" class="btn btn-light" data-print>Imprimer / enregistrer en PDF</button></div><p class="tool-note">Rendement et stockage seulement — pas de dimensionnement des gouttières/descentes (aucune donnée IDF vérifiée pour le Cameroun).</p></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Mode expert</span></label><p class="expert-warn">⚠ Mode expert : vous modifiez des valeurs standard/de référence enregistrées sous votre propre responsabilité. Les valeurs modifiées sont marquées dans le résultat.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Réinitialiser aux valeurs standard</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Hypothèses utilisées</summary><div class="assump-body"><ul><li>Coefficients de ruissellement : métal 0,90, tuiles 0,85, toit plat béton 0,70 (hypothèses techniques, modifiables en mode expert).</li><li>Le graphique mensuel répartit le rendement annuel à parts égales (moyenne) — la pluie réelle est saisonnière, c’est une approximation signalée.</li><li>Stockage arrondi au supérieur par pas de 0,5 m³.</li><li>Aucun coût de gouttières/descentes : aucun prix vérifié n’a été trouvé — rien n’est inventé.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Récupérer l’eau de pluie <em>au Cameroun</em></h2><p>Avec 1 541 mm de pluie par an à Yaoundé et 3 603 mm à Douala, un toit de 100 m² collecte entre 130 000 et 360 000 litres par an selon la région et la surface du toit. Ce calculateur convertit votre toit, la pluie de votre région et le coefficient de ruissellement en rendement annuel et mensuel moyen.</p><p>La cuve proposée suit votre consommation : litres par jour × jours secs à couvrir. Ce que l’outil ne fait pas — dimensionner gouttières et descentes — demande des intensités de pluie qu’aucune source vérifiée ne fournit pour le Cameroun.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Questions fréquentes</h2><details class="faq"><summary>Pourquoi le calculateur ne dimensionne-t-il pas gouttières et descentes ?</summary><p>Le dimensionnement des évacuations demande des intensités de pluie (courbes IDF). Notre recherche n’a trouvé aucune donnée IDF vérifiée pour le Cameroun : l’outil se limite donc honnêtement au rendement annuel et à la taille du stockage, au lieu d’inventer des intensités.</p></details><details class="faq"><summary>Pourquoi Buea utilise-t-il la pluie de Limbe ?</summary><p>Aucune valeur de pluie unique fiable pour Buea (situation en pente, environ 1 000 m) n’a été trouvée. Buea utilise donc la valeur de Limbe (4 032 mm) comme repère clairement marqué — ou saisissez votre valeur locale.</p></details><details class="faq"><summary>Comment la taille de la cuve est-elle déduite ?</summary><p>Stockage = votre consommation quotidienne × les jours secs à couvrir, arrondi au supérieur par pas de 0,5 m³. C’est une proposition à partir de vos propres chiffres, pas une norme.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-roof-fr.html">Toiture</a><a href="construction-tools-septic-fr.html">Fosse septique</a><a href="construction-tools-fr.html">Tous les outils</a></div></div><div class="wrap"><div class="sources-fineprint">Sources : Pluie annuelle — normales climatiques OMM via BlueGreenAtlas (bluegreenatlas.com, consulté le 12 décembre 2026) : Yaoundé 1 541 mm, Douala 3 603 mm ; Limbe 4 032 mm et Kribi 3 142 mm — Weather-and-Climate (weather-and-climate.com, consulté le 12 décembre 2026) ; Buea utilise la valeur de Limbe comme repère marqué ; coefficients de ruissellement (hypothèses). Aucune donnée d’intensité de pluie (IDF) vérifiée pour le Cameroun — pas de dimensionnement d’évacuation. Prix vérifiés le 12 décembre 2026 — valeurs de référence, les prix réels peuvent varier.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Calculateur eaux pluviales</h1>
+<h2>Données</h2><p id="prInputs"></p>
+<h2>Résultats</h2><div id="prResults"></div>
+<h2>Hypothèses</h2><p>Coefficients : métal 0,90, tuiles 0,85, plat 0,70 (hypothèses).</p>
+<h2>Base de prix et sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Estimation sans engagement.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-rainwater.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="#products">Blocs creux</a></li>
+          <li><a href="#products">Fondation &amp; plancher</a></li>
+          <li><a href="#products">Pavés autobloquants</a></li>
+          <li><a href="#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#prices">Prix officiels</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20mat%C3%A9riaux%20de%20construction." target="_blank" rel="noopener" aria-label="Discuter avec NDASI sur WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

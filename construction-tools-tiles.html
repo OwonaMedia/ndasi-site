@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tile Calculator — Tiles, Adhesive & Grout in FCFA | NDASI</title>
+<meta name="description" content="Calculate tiles, adhesive and grout room by room for floors and walls in Cameroon, cutting reserve included.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-tiles.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-tiles.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-tiles-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-tiles.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tile Calculator — Tiles, Adhesive & Grout in FCFA | NDASI">
+<meta property="og:description" content="Calculate tiles, adhesive and grout room by room for floors and walls in Cameroon, cutting reserve included.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-tiles.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tile Calculator", "url": "https://ndasi.com/construction-tools-tiles.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Tiles", "item": "https://ndasi.com/construction-tools-tiles.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do tile prices come only from Douala?", "acceptedAnswer": {"@type": "Answer", "text": "Douala is where our research found structured tile prices (Dodicom, Maison de Gros). Prices elsewhere can differ — every price field can be replaced with your local price."}}, {"@type": "Question", "name": "What does the cement-bed mode do?", "acceptedAnswer": {"@type": "Answer", "text": "In cement-bed (thick-bed) laying there is no bagged adhesive and no standard grout figure — the mortar comes from the concrete & mortar calculator (Tool 1). This tool then counts only the tiles and their cost, and says so."}}, {"@type": "Question", "name": "How much grout do I need?", "acceptedAnswer": {"@type": "Answer", "text": "The Mapei formula: (tile length + width) ÷ (length × width) × joint width × joint depth × 1.6 (cement-grout density). Small tiles with wide joints need surprisingly much grout per m²."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-tiles-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="tiles"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Tiles</div><h1>Tile <em>Calculator</em></h1><p class="lede">Tiles, adhesive and grout for floors and walls, cutting reserve included — room by room, with researched prices.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><h4 style="margin-bottom:14px">Rooms</h4><div id="roomsWrap"></div><button type="button" class="btn btn-light add-row-btn" id="addRoom">+ Add a room</button><div class="field"><label for="typeSel">Type</label><select id="typeSel"><option value="floor" selected>Floor</option><option value="wall">Wall (faïence)</option></select></div><div class="field"><label for="formatSel">Format</label><select id="formatSel"><option value="30x30">30 × 30 cm</option><option value="60x60" selected>60 × 60 cm</option><option value="own">Own format</option></select></div><div id="ownWrap" style="display:none"><div class="field"><label for="inOwnL">Own length (mm)</label><input type="number" id="inOwnL" value="300" step="10"></div><div class="field"><label for="inOwnW">Own width (mm)</label><input type="number" id="inOwnW" value="300" step="10"></div></div><div id="tilePriceWrap"><div class="price-box" id="pb-tiles"></div></div><div id="ownPriceWrap" style="display:none"><div class="field"><label for="inOwnPrice">Your price (FCFA/m²)</label><input type="number" id="inOwnPrice" value=""></div></div><div class="field"><label for="modeSel">Laying mode</label><select id="modeSel"><option value="adhesive" selected>Adhesive (cement glue)</option><option value="cement">Cement bed (thick-bed)</option></select></div><div class="field"><label for="trowelSel">Notched trowel</label><select id="trowelSel"><option value="default" selected>Standard (4 kg/m²)</option><option value="4">4 mm</option><option value="6">6 mm</option><option value="8">8 mm</option><option value="12">12 mm</option></select></div><div class="field"><label for="inBagKg">Adhesive bag size (kg)</label><input type="number" id="inBagKg" value="25" step="1"></div><div class="price-box" id="pb-adhesive"></div><div class="field"><label for="inJoint">Joint width (mm)</label><input type="range" id="rgJoint" min="0" max="10" step="0.5" value="3"><input type="number" id="inJoint" step="0.5" value="3"></div><div class="field"><label for="inDepth">Joint depth (mm)</label><input type="range" id="rgDepth" min="0" max="20" step="0.5" value="10"><input type="number" id="inDepth" step="0.5" value="10"></div><div class="field"><label for="inWaste">Cutting reserve (%)</label><input type="range" id="rgWaste" min="0" max="25" step="1" value="10"><input type="number" id="inWaste" step="1" value="10"></div><div class="check-field"><input type="checkbox" id="skirtingOn"><label for="skirtingOn">With skirting (same tile)</label></div><div class="field"><label for="inDoors">Doors (count, 0.90 m)</label><input type="number" id="inDoors" value="1" min="0" step="1"></div></div><div class="panel"><h3>Results</h3><div class="warn-line" id="zeroHint">Enter at least one room and a valid format.</div><div class="out-row"><span>Total area</span><b id="outArea">–</b></div><div class="out-row"><span>Tiles</span><b id="outTiles">–</b></div><div class="out-row"><span>Tile cost</span><b id="outTileCost">–</b></div><div id="adhBlock"><div class="out-row"><span>Adhesive</span><b id="outAdhesive">–</b></div><div class="out-row"><span>Grout</span><b id="outGrout">–</b></div></div><div class="warn-line" id="cementNote">Cement-bed laying: no bagged adhesive — calculate the mortar with Tool 1 (concrete & mortar).</div><div class="out-row"><span>Skirting pieces</span><b id="outSkirting">–</b></div><div class="out-total"><span>Total (tiles + adhesive)</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Adhesive consumption: 4 kg/m² standard (SikaCeram data); per trowel, the midpoint of the manufacturer range (4 mm: 1.75; 6 mm: 2.35; 8 mm: 2.95; 12 mm: 4.15 kg/m²).</li><li>No waste reserve on adhesive; the cutting reserve (10 % by default) applies to the tiles.</li><li>Grout: Mapei formula, cement-grout density 1.6 — grout and skirting carry no researched price, so no invented cost.</li><li>Tile prices: Douala only (Dodicom, Maison de Gros) — replace with your local price.</li><li>Adhesive bags: researched prices are per 20 kg bag (4,300 FCFA) and 25 kg bag (6,900 FCFA) — set the bag size to the product you buy.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Tiling <em>without running short</em></h2><p>Add your rooms one by one, choose the format and the laying mode: the tool counts the tiles with the cutting reserve, the adhesive by notched-trowel size (SikaCeram manufacturer data), and the grout by the Mapei formula.</p><p>In cement-bed laying there is no bagged adhesive: the tool counts the tiles and points you to the concrete & mortar calculator for the bedding mortar — honestly, without an invented figure.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Why do tile prices come only from Douala?</summary><p>Douala is where our research found structured tile prices (Dodicom, Maison de Gros). Prices elsewhere can differ — every price field can be replaced with your local price.</p></details><details class="faq"><summary>What does the cement-bed mode do?</summary><p>In cement-bed (thick-bed) laying there is no bagged adhesive and no standard grout figure — the mortar comes from the concrete & mortar calculator (Tool 1). This tool then counts only the tiles and their cost, and says so.</p></details><details class="faq"><summary>How much grout do I need?</summary><p>The Mapei formula: (tile length + width) ÷ (length × width) × joint width × joint depth × 1.6 (cement-grout density). Small tiles with wide joints need surprisingly much grout per m².</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-paint.html">Paint & Plaster</a><a href="construction-tools-concrete.html">Concrete & Mortar</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Adhesive consumption by trowel size — SikaCeram data sheets / Ceresit CM 11 (tun.sika.com, retrieved 12 Dec 2026); grout formula — Mapei formula via trade sources (density 1.6); tile and adhesive prices — Établissement Dodicom and Maison de Gros, Douala (findglocal.com / globuya.com, 2026) and China Shop CM (chinashop.cm, 2026). Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Tile Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Adhesive 4 kg/m², grout density 1.6.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-tiles.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

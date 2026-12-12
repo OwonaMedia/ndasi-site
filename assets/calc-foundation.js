@@ -67,11 +67,21 @@
     if (!ND.prices) return;
     var tech = ND.prices.technical;
     var mix = tech.concreteMixes.mixes.filter(function (m) { return m.ratio === $('mixSel').value; })[0];
+    (function () {
+      var eb = ND.expertVal('mixBags'), es = ND.expertVal('mixSand'), eg = ND.expertVal('mixGravel');
+      if (eb != null || es != null || eg != null) {
+        mix = Object.assign({}, mix);
+        if (eb != null) mix.bagsPerM3 = eb;
+        if (es != null) mix.sandM3PerM3 = es;
+        if (eg != null) mix.gravelM3PerM3 = eg;
+      }
+    })();
     var blockKey = $('blockSel').value;
     var inp = {
       type: state.type, L: ND.clamp0($('inL').value), B: ND.clamp0($('inB').value), T: ND.clamp0($('inT').value),
       concThick: ND.clamp0($('inConc').value), wallH: ND.clamp0($('inWallH').value),
-      blockPerM2: ND.prices.ndasiProducts[blockKey].perM2, blockThick: BLOCK_THICK[blockKey],
+      blockPerM2: ND.expertVal('blockPerM2') != null ? ND.expertVal('blockPerM2') : ND.prices.ndasiProducts[blockKey].perM2,
+      blockThick: ND.expertVal('blockThick') != null ? ND.expertVal('blockThick') : BLOCK_THICK[blockKey],
       blockPrice: ND.priceOf($('pb-block')).price,
       count: Math.max(1, parseInt($('inCount').value, 10) || 1),
       looseningPct: ND.clamp0($('inLoose').value), reservePct: ND.clamp0($('inReserve').value),
@@ -138,5 +148,16 @@
     ND.bindPair($(p[0]), $(p[1]), update); $(p[1]).addEventListener('input', update);
   });
   ['inCount', 'inTruck', 'inTrip'].forEach(function (id) { $(id).addEventListener('input', update); });
-  ND.onPrices(function () { renderPrices(); update(); });
+  ND.onPrices(function () {
+    renderPrices();
+    var fr = ND.lang === 'fr', tech = ND.prices.technical;
+    ND.initExpert([
+      { key: 'mixBags', label: fr ? 'Sacs de ciment par m³ (mélange choisi)' : 'Cement bags per m³ (selected mix)', unit: '', step: '0.01', get: function () { return tech.concreteMixes.mixes.filter(function (m) { return m.ratio === $('mixSel').value; })[0].bagsPerM3; } },
+      { key: 'mixSand', label: fr ? 'Sable par m³ (mélange choisi)' : 'Sand per m³ (selected mix)', unit: 'm³', step: '0.01', get: function () { return tech.concreteMixes.mixes.filter(function (m) { return m.ratio === $('mixSel').value; })[0].sandM3PerM3; } },
+      { key: 'mixGravel', label: fr ? 'Gravier par m³ (mélange choisi)' : 'Gravel per m³ (selected mix)', unit: 'm³', step: '0.01', get: function () { return tech.concreteMixes.mixes.filter(function (m) { return m.ratio === $('mixSel').value; })[0].gravelM3PerM3; } },
+      { key: 'blockPerM2', label: fr ? 'Blocs par m² de mur (bloc choisi)' : 'Blocks per m² of wall (selected block)', unit: '/m²', step: '0.1', get: function () { return ND.prices.ndasiProducts[$('blockSel').value].perM2; } },
+      { key: 'blockThick', label: fr ? 'Épaisseur du mur (bloc choisi)' : 'Wall thickness (selected block)', unit: 'm', step: '0.01', get: function () { return BLOCK_THICK[$('blockSel').value]; } }
+    ], update);
+    update();
+  });
 })();

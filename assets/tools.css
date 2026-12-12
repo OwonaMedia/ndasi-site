@@ -155,3 +155,42 @@ a.tool-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(26,24,2
 .cost-break>div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:10px 0;border-bottom:1px dashed var(--line-light)}
 .cost-break>div>span{font-family:var(--font-m);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,239,231,.7)}
 .cost-break>div>b{font-family:var(--font-d);font-weight:700;font-size:15.5px}
+
+/* ---------- expert mode (all tools) ---------- */
+.expert-box{margin-top:26px;border:1px dashed var(--terra);border-radius:var(--radius);background:var(--card);padding:20px 24px}
+.expert-toggle{display:flex;align-items:center;gap:10px;cursor:pointer;font-family:var(--font-m);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.expert-toggle input{width:19px;height:19px;accent-color:var(--terra);cursor:pointer}
+.expert-warn{font-size:13px;color:var(--ink-soft);line-height:1.55;margin-top:10px;max-width:75ch}
+.expert-fields{display:grid;grid-template-columns:repeat(2,1fr);gap:0 22px;margin-top:8px}
+@media(max-width:700px){.expert-fields{grid-template-columns:1fr}}
+.expert-field.is-changed input{border-color:var(--terra) !important;background:#FDF3EC}
+.expert-badge{font-family:var(--font-m);font-size:9px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:2px}
+.expert-actions{margin-top:6px}
+.expert-changed{font-size:13px;color:var(--ink-soft);line-height:1.6;margin-top:14px}
+.expert-changed b{color:var(--ink)}
+
+/* ---------- dynamic rows (steel rows, quote items) ---------- */
+.dyn-row{display:grid;grid-template-columns:repeat(4,1fr) 34px;gap:10px;align-items:end;margin-bottom:12px}
+.dyn-row .field{margin-bottom:0}
+.dyn-row .rm-btn{background:none;border:1px solid var(--line);border-radius:8px;color:var(--ink-soft);font-size:16px;height:44px;cursor:pointer}
+.dyn-row .rm-btn:hover{border-color:var(--terra);color:var(--terra)}
+@media(max-width:700px){.dyn-row{grid-template-columns:repeat(2,1fr) 34px}}
+.quote-row{display:grid;grid-template-columns:2.2fr .8fr .8fr 1.1fr 1.1fr 34px;gap:10px;align-items:end;margin-bottom:12px}
+.quote-row .field{margin-bottom:0}
+@media(max-width:900px){.quote-row{grid-template-columns:1fr 1fr 34px}}
+.add-row-btn{margin-top:2px}
+.check-field{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.check-field input{width:19px;height:19px;accent-color:var(--terra)}
+.check-field label{font-family:var(--font-m);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer}
+
+/* ---------- quote print layout (Tool 12) ---------- */
+.print-sheet .q-head{display:flex;justify-content:space-between;gap:30px;border-bottom:2px solid #000;padding-bottom:12px}
+.print-sheet .q-head h1{margin:0}
+.print-sheet .q-table{width:100%;border-collapse:collapse;margin-top:8px}
+.print-sheet .q-table th,.print-sheet .q-table td{border:1px solid #999;padding:6px 8px;text-align:left;font-size:12.5px}
+.print-sheet .q-table td.n,.print-sheet .q-table th.n{text-align:right}
+.print-sheet .q-totals{margin-top:12px;margin-left:auto;width:300px}
+.print-sheet .q-totals .ps-row{border-bottom:1px dashed #999}
+.print-sheet .q-sign{display:flex;justify-content:space-between;gap:40px;margin-top:54px;font-size:12px;color:#333}
+.print-sheet .q-sign div{border-top:1px solid #999;padding-top:8px;width:45%}
+

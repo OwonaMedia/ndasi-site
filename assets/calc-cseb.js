@@ -83,7 +83,9 @@
     var gross = inp.L * inp.H;
     if (state.openMode === 'pct') return Math.max(0, gross * (1 - inp.openPct / 100));
     var tech = ND.prices.phase3Constants.paint;
-    return Math.max(0, gross - (inp.windows * tech.windowAreaM2.default + inp.doors * tech.doorAreaM2.default));
+    var winA = ND.expertVal('winArea') != null ? ND.expertVal('winArea') : tech.windowAreaM2.default;
+    var doorA = ND.expertVal('doorArea') != null ? ND.expertVal('doorArea') : tech.doorAreaM2.default;
+    return Math.max(0, gross - (inp.windows * winA + inp.doors * doorA));
   }
   function update() {
     if (!ND.prices) return;
@@ -100,14 +102,16 @@
       L: base.L, H: base.H, thickness: parseFloat($('thickSel').value) || 0.15,
       wastePct: ND.clamp0($('inWaste').value),
       csebPrice: ND.priceOf($('pb-cseb')).price, parpPrice: ND.priceOf($('pb-parp')).price,
-      csebPerM2: P.ndasiProducts.csebBlock300x150x100.perM2, parpPerM2: P.ndasiProducts.hollowBlock400x150x200.perM2,
-      mix: mix, mortarShare: tech.mortarPerM3.mortarShareInMasonry.default,
+      csebPerM2: ND.expertVal('csebPerM2') != null ? ND.expertVal('csebPerM2') : P.ndasiProducts.csebBlock300x150x100.perM2,
+      parpPerM2: ND.expertVal('parpPerM2') != null ? ND.expertVal('parpPerM2') : P.ndasiProducts.hollowBlock400x150x200.perM2,
+      mix: mix, mortarShare: ND.expertVal('mortarShare') != null ? ND.expertVal('mortarShare') : tech.mortarPerM3.mortarShareInMasonry.default,
       mortarFactor: fair ? 1 : ND.clamp0($('inFactor').value),
       cementPrice: ND.priceOf($('pb-cement')).price, sandPrice: ND.priceOf($('pb-sand')).price,
       laborPerM2: ND.clamp0($('inLabor').value),
       transportCseb: ND.clamp0($('inTransC').value), transportParp: ND.clamp0($('inTransP').value),
       plasterOn: $('plasterSwitch').checked,
-      plaster: { cementKgPerM2: plasterRow.cementKgPerM2, sandM3PerM2: plasterRow.sandM3PerM2 }
+      plaster: { cementKgPerM2: ND.expertVal('plasterCement') != null ? ND.expertVal('plasterCement') : plasterRow.cementKgPerM2,
+                 sandM3PerM2: ND.expertVal('plasterSand') != null ? ND.expertVal('plasterSand') : plasterRow.sandM3PerM2 }
     };
     inp.netArea = netArea(base);
     var r = calc(inp), fr = ND.lang === 'fr';
@@ -218,5 +222,19 @@
   ['inWin', 'inDoor', 'inLabor', 'inTransC', 'inTransP'].forEach(function (id) { $(id).addEventListener('input', update); });
   if ($('rgSaveH')) { ND.bindPair($('rgSaveH'), $('inSaveH'), update); $('inSaveH').addEventListener('input', update); }
   ['inSaveW', 'inKwh'].forEach(function (id) { if ($(id)) $(id).addEventListener('input', update); });
-  ND.onPrices(function () { renderPrices(); update(); });
+  ND.onPrices(function () {
+    renderPrices();
+    var fr = ND.lang === 'fr', tech = ND.prices.technical, P = ND.prices;
+    var plasterRow = tech.plasterPerM2.rows.filter(function (r) { return r.ratio === '1:5' && r.thicknessMm === 12; })[0];
+    ND.initExpert([
+      { key: 'csebPerM2', label: fr ? 'Blocs BTC par m²' : 'CSEB blocks per m²', unit: '/m²', step: '0.01', get: function () { return P.ndasiProducts.csebBlock300x150x100.perM2; } },
+      { key: 'parpPerM2', label: fr ? 'Parpaings par m²' : 'Concrete blocks per m²', unit: '/m²', step: '0.01', get: function () { return P.ndasiProducts.hollowBlock400x150x200.perM2; } },
+      { key: 'mortarShare', label: fr ? 'Part de mortier dans la maçonnerie' : 'Mortar share in masonry', unit: 'm³/m³', step: '0.01', get: function () { return tech.mortarPerM3.mortarShareInMasonry.default; } },
+      { key: 'plasterCement', label: fr ? 'Enduit : ciment par m² (1:5, 12 mm)' : 'Plaster: cement per m² (1:5, 12 mm)', unit: 'kg/m²', step: '0.01', get: function () { return plasterRow.cementKgPerM2; } },
+      { key: 'plasterSand', label: fr ? 'Enduit : sable par m² (1:5, 12 mm)' : 'Plaster: sand per m² (1:5, 12 mm)', unit: 'm³/m²', step: '0.001', get: function () { return plasterRow.sandM3PerM2; } },
+      { key: 'winArea', label: fr ? 'Surface standard d\u2019une fenêtre' : 'Standard window area', unit: 'm²', step: '0.01', get: function () { return P.phase3Constants.paint.windowAreaM2.default; } },
+      { key: 'doorArea', label: fr ? 'Surface standard d\u2019une porte' : 'Standard door area', unit: 'm²', step: '0.01', get: function () { return P.phase3Constants.paint.doorAreaM2.default; } }
+    ], update);
+    update();
+  });
 })();

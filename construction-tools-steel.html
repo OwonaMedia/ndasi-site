@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steel Reinforcement Calculator — Bars, Lengths & Weights in FCFA | NDASI</title>
+<meta name="description" content="Count rebar lengths, weights and 12 m bars by diameter for beams, columns and slabs in Cameroon. Quantities only — no structural design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-steel.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-steel.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-steel-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-steel.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Steel Reinforcement Calculator — Bars, Lengths & Weights in FCFA | NDASI">
+<meta property="og:description" content="Count rebar lengths, weights and 12 m bars by diameter for beams, columns and slabs in Cameroon. Quantities only — no structural design.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-steel.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Steel Reinforcement Calculator", "url": "https://ndasi.com/construction-tools-steel.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Steel Reinforcement", "item": "https://ndasi.com/construction-tools-steel.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this calculator design my reinforcement?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only counts bars, lengths and weights from your inputs. How much steel a beam, column or slab needs is a structural-design question for a qualified engineer."}}, {"@type": "Question", "name": "Table or formula weight — what is the difference?", "acceptedAnswer": {"@type": "Answer", "text": "Both rest on the same basis: the table lists the EN 10080 nominal masses per diameter; the formula kg/m = 0.00617 × d² reproduces them. The table is the default because it matches the published nominal masses exactly."}}, {"@type": "Question", "name": "Why does Ø25 show a warning?", "acceptedAnswer": {"@type": "Answer", "text": "For Ø25 bars our research found only one price source (Infos Pratiques, a range). The price is shown, but marked as single-source so you can check it locally before ordering."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-steel-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="steel"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Steel Reinforcement</div><h1>Steel <em>Reinforcement</em> Calculator</h1><p class="lede">Lengths, weights and 12 m bar counts by diameter — for purchasing and cost, not for structural design.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><h4 style="margin-bottom:14px">Bar list (mode A)</h4><div id="rowsA"></div><button type="button" class="btn btn-light add-row-btn" id="addRowA">+ Add a diameter row</button><div class="field"><label for="inWaste">Verschnitt / chutes (%)</label><input type="range" id="rgWaste" min="0" max="25" step="1" value="5"><input type="number" id="inWaste" step="1" value="5"></div><div class="field"><label for="inLap">Lap / overlap allowance (%)</label><input type="range" id="rgLap" min="0" max="30" step="1" value="0"><input type="number" id="inLap" step="1" value="0"></div><div class="field"><label for="weightMode">Weight basis</label><select id="weightMode"><option value="table" selected>EN 10080 table</option><option value="formula">Formula 0.00617 × d²</option></select></div><div class="check-field"><input type="checkbox" id="modeBOn"><label for="modeBOn">Mode B — slab (two-way)</label></div><div id="modeBPanel" style="display:none"><div class="field"><label for="diaB">Diameter</label><select id="diaB"></select></div><div class="field"><label for="inBL">Slab length (m)</label><input type="range" id="rgBL" min="0" max="30" step="0.1" value="5"><input type="number" id="inBL" step="0.1" value="5"></div><div class="field"><label for="inBB">Slab width (m)</label><input type="range" id="rgBB" min="0" max="30" step="0.1" value="4"><input type="number" id="inBB" step="0.1" value="4"></div><div class="field"><label for="inSpacing">Spacing (m)</label><input type="range" id="rgSpacing" min="0.05" max="0.5" step="0.01" value="0.15"><input type="number" id="inSpacing" step="0.01" value="0.15"></div><div class="price-box" id="pb-steelB"></div></div></div><div class="panel"><h3>Results</h3><div class="warn-line" style="display:block">Quantity estimate only — this tool does not replace structural design. Reinforcement must be dimensioned by a qualified engineer.</div><div class="warn-line" id="zeroHint">Add bars or enable slab mode to see the quantities.</div><div class="warn-line" id="spacingHint">Spacing 0: the slab is ignored (no division by zero).</div><div id="outRows" class="cost-break"></div><div class="out-row"><span>Total weight</span><b id="outWeight">–</b></div><div class="out-row"><span>12 m bars (total)</span><b id="outBars">–</b></div><div class="out-row"><span>Of which cutting waste (length)</span><b id="outWaste">–</b></div><div class="out-total"><span>Total cost</span><b id="outTotal">–</b></div><div class="bar-chart" id="weightChart"></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div><p class="tool-note" id="bulkLine"></p></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Weights: EN 10080 nominal masses (table, default); the formula 0.00617 × d² gives the same values.</li><li>Cutting waste (5 % by default) applies to the number of 12 m bars to buy, not to the placed weight.</li><li>The lap allowance (0 % by default) lengthens the bars before counting and weighing.</li><li>Slab mode: bars = floor(opposite length ÷ spacing) + 1 per direction, both directions added.</li><li>Ø25: only one researched price source — check locally.</li><li>The per-tonne bulk price is shown for comparison only.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Counting bars, <em>not</em> designing</h2><p>This calculator turns your bar list — diameter, length per piece, number of pieces — into total lengths, weights and the number of 12 m bars to buy, at the cheapest comparable researched price per diameter. Slab mode counts the bars of a two-way mesh from the spacing.</p><p>It does not tell you how much steel your beam or slab must contain: that is a structural engineer’s job. Use it for purchasing and budgeting, never as a reinforcement drawing.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Does this calculator design my reinforcement?</summary><p>No. It only counts bars, lengths and weights from your inputs. How much steel a beam, column or slab needs is a structural-design question for a qualified engineer.</p></details><details class="faq"><summary>Table or formula weight — what is the difference?</summary><p>Both rest on the same basis: the table lists the EN 10080 nominal masses per diameter; the formula kg/m = 0.00617 × d² reproduces them. The table is the default because it matches the published nominal masses exactly.</p></details><details class="faq"><summary>Why does Ø25 show a warning?</summary><p>For Ø25 bars our research found only one price source (Infos Pratiques, a range). The price is shown, but marked as single-source so you can check it locally before ordering.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-concrete.html">Concrete & Mortar</a><a href="construction-tools-roof.html">Roofing</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Unit weights — EN 10080 nominal masses, formula kg/m = 0.00617 × d², cross-checked with Prometal FeE500 data sheet (prometal-cm.com, Jan 2026); bar prices — Infos Pratiques Cameroun (infospratiques.cm/prix-fer-beton-cameroun/, Apr–May 2026; Ø25: single source). Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Steel Reinforcement Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Quantity estimate only — this tool does not replace structural design. Reinforcement must be dimensioned by a qualified engineer.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-steel.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

@@ -90,14 +90,25 @@
   function update() {
     if (!ND.prices) return;
     var tech = ND.prices.technical;
+    var mix = currentMix();
+    (function () {
+      var eb = ND.expertVal('mixBags'), es = ND.expertVal('mixSand'), eg = ND.expertVal('mixGravel');
+      if (eb != null || es != null || eg != null) {
+        mix = Object.assign({}, mix);
+        if (eb != null) mix.bagsPerM3 = eb;
+        if (es != null) mix.sandM3PerM3 = es;
+        if (eg != null) mix.gravelM3PerM3 = eg;
+      }
+    })();
     var inp = {
       mode: state.mode,
       L: ND.clamp0($('inL').value), B: ND.clamp0($('inB').value), H: ND.clamp0($('inH').value),
       count: Math.max(1, parseInt($('inCount').value, 10) || 1),
-      mix: currentMix(), wastePct: ND.clamp0($('inWaste').value),
+      mix: mix, wastePct: ND.clamp0($('inWaste').value),
       masonryVol: ND.clamp0($('inMasVol').value),
-      mortarShare: tech.mortarPerM3.mortarShareInMasonry.default,
-      sandDensity: tech.densities.sandLoose.default, gravelDensity: tech.densities.gravelLoose.default,
+      mortarShare: ND.expertVal('mortarShare') != null ? ND.expertVal('mortarShare') : tech.mortarPerM3.mortarShareInMasonry.default,
+      sandDensity: ND.expertVal('sandDensity') != null ? ND.expertVal('sandDensity') : tech.densities.sandLoose.default,
+      gravelDensity: ND.expertVal('gravelDensity') != null ? ND.expertVal('gravelDensity') : tech.densities.gravelLoose.default,
       cementPrice: ND.priceOf($('pb-cement')).price,
       sandPrice: ND.priceOf($('pb-sand')).price,
       gravelPrice: ND.priceOf($('pb-gravel')).price
@@ -164,5 +175,17 @@
   ND.bindPair($('rgWaste'), $('inWaste'), update);
   $('inCount').addEventListener('input', update);
   $('mixSel').addEventListener('change', update);
-  ND.onPrices(function () { mixOptions(); renderPrices(); update(); });
+  ND.onPrices(function () {
+    mixOptions(); renderPrices();
+    var fr = ND.lang === 'fr', tech = ND.prices.technical;
+    ND.initExpert([
+      { key: 'mixBags', label: fr ? 'Sacs de ciment par m³ (mélange choisi)' : 'Cement bags per m³ (selected mix)', unit: '', step: '0.01', get: function () { return currentMix().bagsPerM3; } },
+      { key: 'mixSand', label: fr ? 'Sable par m³ (mélange choisi)' : 'Sand per m³ (selected mix)', unit: 'm³', step: '0.01', get: function () { return currentMix().sandM3PerM3; } },
+      { key: 'mixGravel', label: fr ? 'Gravier par m³ (mélange choisi)' : 'Gravel per m³ (selected mix)', unit: 'm³', step: '0.01', get: function () { return currentMix().gravelM3PerM3 || 0; } },
+      { key: 'mortarShare', label: fr ? 'Part de mortier dans la maçonnerie' : 'Mortar share in masonry', unit: 'm³/m³', step: '0.01', get: function () { return tech.mortarPerM3.mortarShareInMasonry.default; } },
+      { key: 'sandDensity', label: fr ? 'Densité du sable meuble' : 'Loose sand density', unit: 'kg/m³', step: '10', get: function () { return tech.densities.sandLoose.default; } },
+      { key: 'gravelDensity', label: fr ? 'Densité du gravier meuble' : 'Loose gravel density', unit: 'kg/m³', step: '10', get: function () { return tech.densities.gravelLoose.default; } }
+    ], update);
+    update();
+  });
 })();

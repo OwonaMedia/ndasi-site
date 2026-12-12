@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Septic Tank Calculator — Volume, Dimensions & Materials | NDASI</title>
+<meta name="description" content="Preliminary septic tank sizing for Cameroon: useful volume, inside dimensions and materials on DTU 64.1 practice and OXFAM values.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-septic.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-septic.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-septic-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-septic.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Septic Tank Calculator — Volume, Dimensions & Materials | NDASI">
+<meta property="og:description" content="Preliminary septic tank sizing for Cameroon: useful volume, inside dimensions and materials on DTU 64.1 practice and OXFAM values.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-septic.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Septic Tank Calculator", "url": "https://ndasi.com/construction-tools-septic.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Septic Tank", "item": "https://ndasi.com/construction-tools-septic.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is the minimum volume 3 m³ even for one person?", "acceptedAnswer": {"@type": "Answer", "text": "French DTU 64.1 practice — the sizing reference used in Cameroon — sets 3 m³ as the minimum for up to 5 main rooms. The pure formula gives only about 0.24 m³ for one person, which no practitioner would build; the tool applies the minimum and says so."}}, {"@type": "Question", "name": "Is this an official Cameroonian standard?", "acceptedAnswer": {"@type": "Answer", "text": "No Cameroonian septic design standard is published online. The sizing follows DTU 64.1 practice and OXFAM guidance values, which is what Cameroonian practice uses — a preliminary estimate, not an approval."}}, {"@type": "Question", "name": "Why is the steel not calculated automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Slab reinforcement depends on the span and the loads — a design question. Enter the steel quantity from your design (kg) and optionally its price per kg; the tool only adds it up."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-septic-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="septic"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Septic Tank</div><h1>Septic Tank <em>Calculator</em></h1><p class="lede">Useful volume, inside dimensions and materials for your tank — preliminary sizing on DTU 64.1 practice and OXFAM guidance.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><div class="field"><label for="inPersons">Persons</label><input type="range" id="rgPersons" min="1" max="30" step="1" value="5"><input type="number" id="inPersons" step="1" value="5"></div><div class="field"><label for="inQ">Wastewater per person (l/day)</label><input type="range" id="rgQ" min="30" max="150" step="5" value="60"><input type="number" id="inQ" step="5" value="60"></div><div class="field"><label for="inR">Retention time (days)</label><input type="range" id="rgR" min="1" max="3" step="0.5" value="2"><input type="number" id="inR" step="0.5" value="2"></div><div class="field"><label for="inS">Sludge per person (l/year)</label><input type="range" id="rgS" min="25" max="60" step="5" value="40"><input type="number" id="inS" step="5" value="40"></div><div class="field"><label for="inN">Years between emptying</label><input type="range" id="rgN" min="1" max="10" step="1" value="3"><input type="number" id="inN" step="1" value="3"></div><div class="field"><label for="inF">Emptyings per year</label><input type="number" id="inF" value="1" min="1" step="1"></div><div class="field"><label for="regionSel">Region</label><select id="regionSel"><option value="yaounde" selected>Yaoundé</option><option value="douala">Douala</option><option value="limbe">Limbe</option><option value="buea">Buea</option><option value="kribi">Kribi</option></select></div><div class="field"><label for="inSteelKg">Slab steel (kg, from your design)</label><input type="number" id="inSteelKg" value="0" step="1"></div><div class="field"><label for="inSteelPrice">Steel price (FCFA/kg, optional)</label><input type="number" id="inSteelPrice" value=""></div><div class="price-box" id="pb-cement"></div><div class="price-box" id="pb-sand"></div><div class="price-box" id="pb-gravel"></div><div class="price-box" id="pb-block"></div></div><div class="panel"><h3>Results</h3><div class="warn-line" style="display:block">Preliminary sizing only — not a construction approval. Keep at least 15 m from wells and water points, and check the local sanitation rules before building. ⚖️ The applicable local rules in Cameroon still have to be clarified before this tool goes live.</div><svg viewBox="0 0 220 160" style="width:100%;max-width:320px;margin:6px 0 14px" aria-hidden="true"><rect id="svgRect" x="10" y="20" width="200" height="120" fill="none" stroke="#E8A583" stroke-width="2"/><text id="svgL" x="110" y="14" fill="#F3EFE7" font-size="12" text-anchor="middle">L 2.00 m</text><text id="svgB" x="110" y="155" fill="#F3EFE7" font-size="12" text-anchor="middle">B 1.00 m</text><text id="svgT" x="196" y="84" fill="#F3EFE7" font-size="12">T 1.50 m</text></svg><div class="out-row"><span>Useful volume</span><b id="outVolume">–</b></div><div class="warn-line" id="minNote">Minimum volume of 3 m³ applied (DTU 64.1 practice) — the formula gives less.</div><div class="out-row"><span>Inside dimensions (L × W × D)</span><b id="outDims">–</b></div><div class="out-row"><span>Slab concrete (floor + cover)</span><b id="outSlab">–</b></div><div class="out-row"><span>Cement · sand · gravel</span><b id="outIngr">–</b></div><div class="out-row"><span>Foundation blocks (walls)</span><b id="outBlocks">–</b></div><p class="tool-note" id="steelMissing" style="display:none">Steel entered without a price — it is not in the total.</p><div class="out-total"><span>Total material cost</span><b id="outTotal">–</b></div><div class="bar-chart" id="costChart"></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Formula: capacity = persons × wastewater × retention + persons × sludge × years ÷ emptyings per year (OXFAM TBN9, DTU 64.1 practice).</li><li>Minimum volume 3 m³ (DTU 64.1 practice, up to 5 main rooms).</li><li>Dimensions derived from the 2 : 1 : 1.5 ratio (assumption); materials are calculated from the ROUNDED dimensions and the ROUNDED slab volume.</li><li>Floor + cover slabs: 0.15 m thick (assumption), 300 kg/m³ dosage, 0.10 m overhang per side.</li><li>Minimum distance to wells and water points: 15 m (OXFAM TBN9). ⚖️ Local sanitation rules to be clarified before go-live.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Sizing a septic tank, <em>preliminary</em></h2><p>This calculator follows the practice used in Cameroon — the OXFAM/DTU 64.1 formula: wastewater retained for two days plus the sludge accumulated between emptyings gives the capacity; below 3 m³ the practice minimum applies. The inside dimensions follow the usual 2 : 1 : 1.5 ratio.</p><p>The materials (slab concrete at 300 kg/m³ dosage, wall blocks) are calculated from the rounded dimensions, as on a real site. Keep at least 15 m from wells — and treat this result as a preliminary study, not a building approval.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Why is the minimum volume 3 m³ even for one person?</summary><p>French DTU 64.1 practice — the sizing reference used in Cameroon — sets 3 m³ as the minimum for up to 5 main rooms. The pure formula gives only about 0.24 m³ for one person, which no practitioner would build; the tool applies the minimum and says so.</p></details><details class="faq"><summary>Is this an official Cameroonian standard?</summary><p>No Cameroonian septic design standard is published online. The sizing follows DTU 64.1 practice and OXFAM guidance values, which is what Cameroonian practice uses — a preliminary estimate, not an approval.</p></details><details class="faq"><summary>Why is the steel not calculated automatically?</summary><p>Slab reinforcement depends on the span and the loads — a design question. Enter the steel quantity from your design (kg) and optionally its price per kg; the tool only adds it up.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-foundation.html">Foundation & Excavation</a><a href="construction-tools-rainwater.html">Rainwater</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Sizing formula and parameters — OXFAM Technical Brief TBN9 (inspectapedia.com/septic/Septic-Tank-Guidelines-OXFAM-TBN9.pdf, retrieved 12 Dec 2026) and French DTU 64.1 practice (no Cameroonian septic standard published); minimum volume 3 m³ — DTU practice; well distance ≥ 15 m — OXFAM TBN9; material prices as per NDASI price data (Infos Pratiques Cameroun, 2026; NDASI price list). Dimension ratio and slab thickness (assumptions). Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Septic Tank Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Preliminary sizing only — not a construction approval. Keep at least 15 m from wells and water points, and check the local sanitation rules before building. ⚖️ The applicable local rules in Cameroon still have to be clarified before this tool goes live.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-septic.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>
