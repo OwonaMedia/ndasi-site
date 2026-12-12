@@ -253,3 +253,15 @@ a.tool-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(26,24,2
   .hub-grid .tool-card{animation:none}
   .tool-main{animation:none}
 }
+
+/* fix (PR #11): calculator content must stay inside the detail main column.
+   ndasi.css sets .out-row b{white-space:nowrap}; the long source badges inside
+   the result values then impose a ~1030px min-content on the results panel,
+   which blows out the .tool-grid tracks in the narrower detail layout and
+   clips the values at the right edge. Scoped to .tool-layout (tool pages
+   only); hub and other pages keep the original nowrap behaviour. */
+.tool-layout .tool-main{min-width:0}
+.tool-layout .tool-grid>*{min-width:0;max-width:100%}
+.tool-layout .out-row{flex-wrap:wrap}
+.tool-layout .out-row>b{white-space:normal;min-width:0}
+.tool-layout .out-row .sub,.tool-layout .out-row .origin-badge{white-space:normal}
