@@ -7,52 +7,44 @@
 <meta name="robots" content="noindex,nofollow"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
 <link rel="icon" href="https://ndasi.com/NDASI_Logo_MASTER.PNG"/>
-<style>
-:root{--bg:#fff;--bg2:#f5f5f7;--text:#1d1d1f;--muted:#86868b;--accent:#0071e3;--hover:#0077ed;--border:#d2d2d7;--radius:20px;--nav:54px;--max:1100px}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);line-height:1.5;font-size:16px;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-header{position:fixed;top:0;left:0;right:0;height:var(--nav);background:rgba(255,255,255,.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,.1);z-index:1000;display:flex;align-items:center}
-.nav{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo img{height:40px;width:auto;max-width:120px;object-fit:contain;display:block;border-radius:0}
-nav a{color:var(--muted);font-weight:500;font-size:.95rem;margin-left:18px}
-nav a:hover,nav a.active{color:var(--text)}
-.langs{display:flex;gap:4px;background:#fff;border:1px solid var(--border);border-radius:20px;padding:3px}
-.langs a{padding:6px 10px;border-radius:16px;font-size:.85rem;color:var(--muted);font-weight:500}
-.langs a.active{background:var(--accent);color:#fff;font-weight:600}
-main{max-width:var(--max);margin:0 auto;padding:calc(var(--nav) + 48px) 20px 80px}
-h1{font-size:clamp(36px,6vw,56px);line-height:1.1;letter-spacing:-.02em;margin-bottom:16px}
-.lead{font-size:1.15rem;color:var(--muted);max-width:42rem;margin-bottom:28px}
-.badge{display:inline-block;background:var(--bg2);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:.85rem;color:var(--muted);margin-bottom:16px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;font-weight:600;transition:background .2s}
-.btn:hover{background:var(--hover)}
-.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:32px 0}
-.card{background:var(--bg2);border-radius:var(--radius);padding:24px;border:1px solid var(--border)}
-.card h2{font-size:1.2rem;margin:0 0 8px}
-.price{font-weight:600;margin:12px 0}
-.soon{color:var(--accent);font-weight:600;font-size:.9rem}
-footer{border-top:1px solid var(--border);padding:28px 20px;color:var(--muted);font-size:.9rem}
-footer .wrap{max-width:var(--max);margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-footer a:hover{color:var(--text)}
-.draft{background:#fff8e8;border:1px solid #e0c36a;border-radius:12px;padding:12px 16px;margin:16px 0 24px;font-size:.92rem}
-</style>
 <link rel="stylesheet" href="shop.css"/>
+<script src="/assets/ndasi.js" defer></script>
 </head>
 <body>
-<header>
-  <div class="nav">
-    <a class="logo" href="https://ndasi.com/index-fr.html"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI"/></a>
-    <div style="display:flex;align-items:center;gap:16px">
-      <nav>
-        <a href="https://ndasi.com/index-fr.html">Accueil</a>
-        <a href="https://ndasi.com/cseb-blocks.html">CSEB</a>
-        <a class="active" href="./index.html">Boutique</a>
-        <a href="https://ndasi.com/contact-fr.html">Contact</a>
-      </nav>
-      <div class="langs"><a class="active" href="./index.html">FR</a><a href="./en/index.html">EN</a></div>
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="/shop/en/withdrawal.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="/index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/index-fr.html#prices">Prix</a>
+      <a href="/index-fr.html#calculator">Calculateur</a>
+      <a href="/index-fr.html#products">Produits</a>
+      <a href="/construction-tools-fr.html">Outils</a>
+      <a href="/index-fr.html#production">Production</a>
+      <a href="/about-fr.html">À propos</a>
+      <a href="/services-fr.html">Services</a>
+      <a href="/future-fr.html">Innovation</a>
+      <a href="/blog-fr.php">Blog</a>
+      <a href="https://cmrec.ndasi.com/?lang=fr" target="_blank" rel="noopener">Sécurité chantier</a>
+      <a href="/index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm active" href="/shop/" aria-current="page">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -132,11 +124,44 @@ footer a:hover{color:var(--text)}
 </main>
 <footer>
   <div class="wrap">
-    <div>© NDASI · Salomon Firmin Owona</div>
-    <div>
-      <a href="./cgv.html">Conditions générales</a> ·
-      <a href="./retractation.html">Rétractation</a> ·
-      <a href="https://ndasi.com/privacy-fr.html">Confidentialité</a>
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="/index-fr.html#products">Blocs creux</a></li>
+          <li><a href="/index-fr.html#products">Fondation &amp; plancher</a></li>
+          <li><a href="/index-fr.html#products">Pavés autobloquants</a></li>
+          <li><a href="/index-fr.html#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="/index-fr.html#prices">Prix officiels</a></li>
+          <li><a href="/index-fr.html#production">Production</a></li>
+          <li><a href="/index-fr.html#calculator">Calculateur de blocs</a></li>
+          <li><a href="/shop/">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="shop-legal"><span class="lbl">Boutique</span><a href="./cgv.html">Conditions générales</a> · <a href="./retractation.html">Rétractation</a> · <a href="/privacy-fr.html">Confidentialité</a></div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span><a href="/privacy-fr.html">Politique de Confidentialité</a> · <a href="/terms-fr.html">Conditions d'Utilisation</a> · <a href="/refunds-fr.html">Ventes et Remboursements</a> · <a href="/legal-fr.html">Mentions Légales</a></span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
     </div>
   </div>
 </footer>
