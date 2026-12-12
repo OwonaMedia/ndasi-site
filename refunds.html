@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sales and Refunds | Ndasi</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales and Refunds | Ndasi</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/ndasi.css">
-<link rel="stylesheet" href="style.css">
-<style>/* Redesign 2026: Papier-Hintergrund unter dem neuen Geruest */ body{background:var(--paper,#F3EFE7)}</style>
+<link rel="stylesheet" href="assets/content.css">
 
-    <!-- slide-menu styles: style.css (AUDIT FIX) -->
+
 </head>
 <body>
 
@@ -36,17 +36,18 @@
       <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="index.html#prices">Prices</a>
-      <a href="index.html#calculator">Calculator</a>
-      <a href="index.html#products">Products</a>
+      <a href="prices.html">Prices</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="products.html">Products</a>
       <a href="construction-tools.html">Tools</a>
-      <a href="index.html#production">Production</a>
+      <a href="production.html">Production</a>
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
       <a href="future.html">Innovation</a>
       <a href="blog.php">Blog</a>
       <a href="https://cmrec.ndasi.com/?lang=en" target="_blank" rel="noopener">Site Security</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Shop</a>
+      <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
@@ -55,8 +56,8 @@
   </div>
 </header>
 
-
-    <!-- NAVIGATION -->
+<main class="orig-content">
+<!-- NAVIGATION -->
     
     <!-- Slide Menu Overlay -->
     
@@ -93,31 +94,8 @@
             <p>For any sales or refund inquiries, please contact us at info@ndasi.com or call +237 6 51 32 25 91 (WhatsApp: +237 6 51 32 25 91).</p>
         </div>
     </section>
+</main>
 
-    
-
-<script>
-        function toggleSlideMenu() {
-            const hamburgerBtn = document.getElementById('hamburgerBtn');
-            const slideMenuOverlay = document.getElementById('slideMenuOverlay');
-            const slideMenu = document.getElementById('slideMenu');
-            const body = document.body;
-            if (!hamburgerBtn || !slideMenuOverlay || !slideMenu) return;
-            const open = !slideMenu.classList.contains('active');
-            hamburgerBtn.classList.toggle('active', open);
-            slideMenuOverlay.classList.toggle('active', open);
-            slideMenu.classList.toggle('active', open);
-            body.classList.toggle('nav-open', open);
-            body.style.overflow = open ? 'hidden' : '';
-            slideMenu.style.transform = open ? 'translateX(0)' : 'translateX(105%)';
-            slideMenuOverlay.style.opacity = open ? '1' : '0';
-            slideMenuOverlay.style.visibility = open ? 'visible' : 'hidden';
-            slideMenuOverlay.style.pointerEvents = open ? 'auto' : 'none';
-            hamburgerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        }
-</script>
-
-<!-- ══════════ FOOTER ══════════ -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -128,18 +106,18 @@
       <div>
         <h4>Products</h4>
         <ul>
-          <li><a href="index.html#products">Hollow blocks</a></li>
-          <li><a href="index.html#products">Foundation &amp; decking</a></li>
-          <li><a href="index.html#products">Interlocking pavers</a></li>
-          <li><a href="index.html#products">CSEB earth blocks</a></li>
+          <li><a href="products.html">Hollow blocks</a></li>
+          <li><a href="products.html">Foundation &amp; decking</a></li>
+          <li><a href="products.html">Interlocking pavers</a></li>
+          <li><a href="cseb-blocks.html">CSEB earth blocks</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
-          <li><a href="index.html#prices">Official prices</a></li>
-          <li><a href="index.html#production">Production</a></li>
-          <li><a href="index.html#calculator">Block calculator</a></li>
+          <li><a href="prices.html">Official prices</a></li>
+          <li><a href="production.html">Production</a></li>
+          <li><a href="calculator.html">Block calculator</a></li>
           <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
         </ul>
       </div>
@@ -160,7 +138,14 @@
     </div>
   </div>
 </footer>
-<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+
 <script src="assets/ndasi.js"></script>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script>
+<script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
 </body>
 </html>

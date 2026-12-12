@@ -17,6 +17,10 @@ Important facts:
 - [Home FR](https://ndasi.com/index-fr.html): Accueil français
 - [Products EN](https://ndasi.com/products.html): Hollow blocks, pavers, SEB catalog with photos
 - [Products FR](https://ndasi.com/products-fr.html): Catalogue produits
+- [Prices EN](https://ndasi.com/prices.html): Official NDASI tariff, delivery included within Yaoundé
+- [Prices FR](https://ndasi.com/prices-fr.html): Tarif officiel NDASI, livraison incluse dans Yaoundé
+- [Block Calculator EN](https://ndasi.com/calculator.html): Block quantities and budget for one wall at the official tariff
+- [Calculateur de blocs FR](https://ndasi.com/calculator-fr.html): Quantités de blocs et budget pour un mur au tarif officiel
 - [CSEB / SEB](https://ndasi.com/cseb-blocks.html): Stabilised earth blocks technical page
 - [Production EN](https://ndasi.com/production.html): Plant equipment and process
 - [Production FR](https://ndasi.com/production-fr.html): Processus de production
