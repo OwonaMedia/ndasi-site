@@ -86,7 +86,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 $pdo->beginTransaction();
 try {
     $stmt = $pdo->prepare('SELECT id, is_approved, token_used_at, token_expires_at FROM public.reviews WHERE id = ? FOR UPDATE');
-    $stmt->execute([(int)$review['id']]);
+    $stmt->execute([(string)$review['id']]);
     $fresh = $stmt->fetch();
     if (!$fresh || !empty($fresh['token_used_at'])
         || (!empty($fresh['token_expires_at']) && strtotime((string)$fresh['token_expires_at']) < time())) {
@@ -96,14 +96,14 @@ try {
     }
     if ($action === 'approve') {
         $pdo->prepare('UPDATE public.reviews SET is_approved = true, token_used_at = NOW() WHERE id = ?')
-            ->execute([(int)$review['id']]);
+            ->execute([(string)$review['id']]);
         $pdo->commit();
         ndasi_mf_page($lang, $t('Review published', 'Avis publié'),
             '<h1>' . $t('Review published.', 'Avis publié.') . '</h1>'
             . '<p>' . $t('The review is now visible on ndasi.com. The other link no longer works.', 'L\'avis est maintenant visible sur ndasi.com. L\'autre lien ne fonctionne plus.') . '</p>'
             . $reviewCard);
     }
-    $pdo->prepare('DELETE FROM public.reviews WHERE id = ?')->execute([(int)$review['id']]);
+    $pdo->prepare('DELETE FROM public.reviews WHERE id = ?')->execute([(string)$review['id']]);
     $pdo->commit();
     ndasi_mf_page($lang, $t('Review deleted', 'Avis supprimé'),
         '<h1>' . $t('Review deleted.', 'Avis supprimé.') . '</h1>'
