@@ -4,7 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Subscribe to NDASI Updates</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="style.css">
+<style>/* Redesign 2026: Papier-Hintergrund unter dem neuen Geruest */ body{background:var(--paper,#F3EFE7)}</style>
+
     <style>
         .subscription-form {
             max-width: 500px;
@@ -71,26 +77,42 @@
     </style>
 </head>
 <body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="index-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
     <!-- NDASI Header -->
-    <header>
-        <div class="nav-container">
-            <a href="index.html" class="logo"><img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo" style="height: 40px; width: auto;"></a>
-            <div class="mobile-menu-btn" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <nav class="nav-links" id="navLinks">
-                <a href="about.html">About</a>
-                <a href="production.html">Production</a>
-                <a href="products.html">Products</a>
-                <a href="services.html">Services</a>
-                <a href="future.html">Innovation</a>
-                <a href="blog/">Blog</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-        </div>
-    </header>
+    
 
     <section style="padding: 80px 0; background: #f8f9fa;">
         <div class="container">
@@ -131,22 +153,7 @@
         </div>
     </section>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Use</a>
-                <a href="refunds.html">Sales and Refunds</a>
-                <a href="legal.html">Legal</a>
-            </div>
-            <div class="footer-social" aria-label="Social media">
-                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
-                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
-            </div>
-
-            <p>Copyright © 2023 Ndasi Owona.</p>
-        </div>
-    </footer>
+    
 
     <script>
     document.getElementById("subscriptionForm").addEventListener("submit", function(e) {
@@ -194,5 +201,48 @@
         navLinks.classList.toggle("active");
     }
     </script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="index.html#products">Hollow blocks</a></li>
+          <li><a href="index.html#products">Foundation &amp; decking</a></li>
+          <li><a href="index.html#products">Interlocking pavers</a></li>
+          <li><a href="index.html#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#prices">Official prices</a></li>
+          <li><a href="index.html#production">Production</a></li>
+          <li><a href="index.html#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/ndasi.js"></script>
 </body>
 </html>

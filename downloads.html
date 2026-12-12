@@ -22,18 +22,41 @@
 </style>
 </head>
 <body>
-<header>
-  <div class="nav-container">
-    <a href="index-fr.html" class="logo" id="logo-link"><img src="NDASI_Logo_MASTER.PNG" alt="Ndasi Logo"></a>
-    <nav class="nav-links" id="navLinks">
-      <a href="about.html" id="nav-about">À propos</a>
-      <a href="products.html" id="nav-products">Produits</a>
-      <a href="cseb-blocks.html">CSEB</a>
-      <a href="shop/" class="active" id="nav-shop">Boutique</a>
-      <a href="contact-fr.html" id="nav-contact">Contact</a>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="index-fr.html">FR</a></span>
     </nav>
   </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
 </header>
+
+
 <main class="soon">
   <div class="lang-toggle" role="navigation" aria-label="Language">
     <button type="button" class="active" data-lang="fr" onclick="setLang('fr')">FR</button>
@@ -92,5 +115,48 @@ function setLang(lang){
 }
 if(location.hash==='#en' || new URLSearchParams(location.search).get('lang')==='en') setLang('en');
 </script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="index.html#products">Hollow blocks</a></li>
+          <li><a href="index.html#products">Foundation &amp; decking</a></li>
+          <li><a href="index.html#products">Interlocking pavers</a></li>
+          <li><a href="index.html#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#prices">Official prices</a></li>
+          <li><a href="index.html#production">Production</a></li>
+          <li><a href="index.html#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/ndasi.js"></script>
 </body>
 </html>

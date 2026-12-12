@@ -1,102 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>CSEB Blocks | Ndasi</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="assets/product-explorer.css">
-    <style>
-        .guide-content {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            line-height: 1.6;
-        }
-        .guide-section {
-            margin-bottom: 40px;
-            padding: 30px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-        }
-        .guide-section h2 {
-            color: var(--accent-color);
-            font-size: 2rem;
-            margin-bottom: 20px;
-            border-bottom: 2px solid #f0f0f0;
-            padding-bottom: 10px;
-        }
-        .guide-section h3 {
-            color: var(--text-primary);
-            font-size: 1.5rem;
-            margin: 25px 0 15px 0;
-        }
-        .guide-section h4 {
-            color: var(--text-primary);
-            font-size: 1.2rem;
-            margin: 20px 0 10px 0;
-            font-weight: 600;
-        }
-        .safety-alert {
-            background: #fef2f2;
-            border-left: 4px solid #dc2626;
-            padding: 15px 20px;
-            margin: 20px 0;
-            border-radius: 6px;
-        }
-        .safety-alert h4 {
-            color: #dc2626;
-            margin: 0 0 10px 0;
-        }
-        .equipment-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
-            margin: 20px 0;
-        }
-        .equipment-item {
-            background: #f8fafc;
-            padding: 20px;
-            border-radius: 8px;
-            border: 1px solid #e2e8f0;
-        }
-        .equipment-item h5 {
-            color: var(--accent-color);
-            margin-bottom: 10px;
-        }
-        .download-section {
-            text-align: center;
-            margin: 40px 0;
-            padding: 40px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 12px;
-            color: white;
-        }
-        .download-section h2 {
-            margin-bottom: 20px;
-        }
-        .btn-download {
-            display: inline-block;
-            padding: 15px 30px;
-            background: white;
-            color: var(--accent-color);
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            margin-top: 20px;
-            transition: all 0.3s ease;
-        }
-        .btn-download:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
-    </style>
-    <!-- NDASI_SEO -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSEB Blocks | Ndasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/product-explorer.css">
+<style>
+/* CSEB-Anleitung: Inhaltstypografie im neuen Design-System */
+.prose{max-width:900px}
+.prose h2{font-family:var(--font-d);font-weight:800;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.15;margin:44px 0 14px}
+.prose h3{font-family:var(--font-d);font-weight:700;font-size:1.15rem;margin:26px 0 10px}
+.prose p,.prose li{color:var(--ink-soft);font-size:16px}
+.prose ul,.prose ol{margin:0 0 16px 1.3em}
+.prose li{margin-bottom:8px}
+.prose table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:14px 0 22px;font-size:14.5px}
+.prose th,.prose td{padding:10px 14px;border-top:1px solid var(--line);text-align:left}
+.prose th{background:var(--ink);color:var(--paper);border-top:none}
+.prose img{border-radius:12px}
+.prose a{color:var(--terra);font-weight:600}
+</style>
+<!-- NDASI_SEO -->
     <meta name="description" content="Stabilised earth blocks (SEB/CSEB) from Ndasi: local soil, hydraulic compression, thermal comfort for Cameroon.">
     <link rel="canonical" href="https://ndasi.com/cseb-blocks.html">
     <link rel="alternate" hreflang="en" href="https://ndasi.com/cseb-blocks.html">
@@ -121,48 +48,62 @@
     <!-- /NDASI_SEO -->
 </head>
 <body>
-    <!-- NAVIGATION -->
-    <header>
-        <div class="nav-container">
-            <a href="index.html" class="logo">Ndasi</a>
-            <div class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
-            <nav class="nav-links" id="navLinks">
-                <a href="about.html">About</a>
-                <a href="production.html">Production</a>
-                <a href="products.html">Products</a>
-            <a href="https://ndasi.com/shop/en/">Shop</a>
-                <a href="cseb-blocks.html" class="active">CSEB Blocks</a>
-                <a href="services.html">Services</a>
-                <a href="future.html">Innovation</a>
-                <a href="downloads.html">Downloads</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-        </div>
-    </header>
 
-    <!-- HERO SECTION -->
-    <section class="hero" style="height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 205px;">
-        <div style="max-width: 900px;">
-            <h1 class="page-headline">CSEB Blocks - Compressed Stabilized Earth Blocks</h1>
-            <p style="font-size: 1.3rem; color: var(--text-secondary); margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-                Vollständiger Leitfaden zur Herstellung von stabilisierten Lehmziegeln (CSEB). Von der Materialauswahl bis zur maschinellen Produktion.
-            </p>
-            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-                <a href="#guide" class="btn btn-primary">Herstellungsanleitung</a>
-                <a href="downloads.html" class="btn btn-secondary">Download PDF</a>
-            </div>
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/index-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
 
-            <div class="official-tariff" style="margin:24px auto 0;max-width:700px;background:#fff;border:1px solid #d2d2d7;border-radius:16px;padding:20px 24px;text-align:left;">
-              <p style="margin:0 0 8px;"><strong>Official CSEB price: 300 FCFA</strong> per block, delivery included in Yaoundé. Outside Yaoundé, delivery is calculated after the order.</p>
-              <p style="margin:0;"><a href="https://ndasi.com/shop/en/" style="font-weight:600;">Order CSEB in the shop →</a> · <a href="https://ndasi.com/shop/">Boutique FR</a></p>
-            </div>
-        </div>
-    </section>
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
 
-    <!-- GUIDE CONTENT -->
+<!-- ══════════ PAGE HEAD ══════════ -->
+<section class="page-head">
+  <div class="wrap">
+    <div class="kicker">06 — The earth alternative</div>
+    <h1>CSEB Blocks — <em>Compressed Stabilized Earth Blocks</em></h1>
+    <p>Vollständiger Leitfaden zur Herstellung von stabilisierten Lehmziegeln (CSEB). Von der Materialauswahl bis zur maschinellen Produktion.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;position:relative">
+      <a href="#guide" class="btn btn-terra">Herstellungsanleitung</a>
+      <a href="downloads.html" class="btn btn-outline-l">Download PDF</a>
+    </div>
+    <div class="review-box" style="margin-top:30px;max-width:700px;text-align:left">
+      <p style="margin:0 0 8px;color:var(--ink)"><strong>Official CSEB price: 300 FCFA</strong> per block, delivery included in Yaoundé. Outside Yaoundé, delivery is calculated after the order.</p>
+      <p style="margin:0"><a href="https://ndasi.com/shop/en/" style="color:var(--terra);font-weight:600">Order CSEB in the shop →</a> · <a href="https://ndasi.com/shop/" style="color:var(--terra);font-weight:600">Boutique FR</a></p>
+    </div>
+  </div>
+</section>
 
-    <section class="cseb-advantages" style="max-width:1100px;margin:0 auto 40px;padding:0 20px;">
-      <div style="background:#f5f5f7;border:1px solid #d2d2d7;border-radius:16px;padding:24px 28px;">
+<!-- ══════════ CSEB ADVANTAGES (Bestand) ══════════ -->
+<section style="padding:56px 0 0">
+  <div class="wrap">
+    
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;">
         <h2 style="margin:0 0 12px;font-size:1.4rem;">Why CSEB outperforms cement blocks (parpaings) in tropical Africa</h2>
         <ul style="margin:0 0 0 1.2em;text-align:left;">
           <li style="margin:0 0 10px;"><strong>Natural thermal comfort.</strong> High thermal mass and moisture regulation keep interiors cooler in a hot, humid climate than typical hollow cement blocks.</li>
@@ -171,15 +112,29 @@
           <li style="margin:0;"><strong>Strength, sound insulation and modern looks.</strong> High compressive strength, good acoustics, and a contemporary natural appearance.</li>
         </ul>
       </div>
-    </section>
-
-    <section style="max-width:1100px;margin:0 auto 40px;padding:0 20px;">
-  <h2 style="margin:0 0 10px;font-size:1.6rem;">Stabilised Earth Blocks (SEB) - Product Range</h2>
-  <p style="margin:0 0 16px;color:var(--text-secondary);">Hover a product to preview it - click for details, specs and ordering.</p>
-  <div class="px-explorer" data-px-explorer data-categories="seb"></div>
+    
+  </div>
 </section>
 
-    <div class="guide-content" id="guide">
+<!-- ══════════ SEB PRODUCT RANGE + EXPLORER (Bestand) ══════════ -->
+<section class="sec" style="padding:70px 0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <div class="kicker" style="color:var(--terra)">Stabilised Earth Blocks (SEB)</div>
+        <h2>Product <em>range.</em></h2>
+      </div>
+      <p>Hover a product to preview it - click for details, specs and ordering.</p>
+    </div>
+    <div class="px-explorer" data-px-explorer data-categories="seb"></div>
+  </div>
+</section>
+
+<!-- ══════════ GUIDE (Bestand, unveraendert) ══════════ -->
+<section style="padding:10px 0 90px">
+  <div class="wrap">
+    <div class="prose">
+<div class="guide-content" id="guide">
         <div class="guide-section">
             <h2>1. Sicherheit und Werkstattaufbau</h2>
 
@@ -317,50 +272,82 @@
     </div>
 
     <!-- FOOTER -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Use</a>
-                <a href="refunds.html">Sales and Refunds</a>
-                <a href="legal.html">Legal</a>
-            </div>
-            <div class="footer-social" aria-label="Social media">
-                <a class="footer-fb" href="https://www.facebook.com/ndasi.inc/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.4V9.84c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.91h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg></a>
-                <a class="footer-ig" href="https://www.instagram.com/ndasi_com/" target="_blank" rel="noopener noreferrer" aria-label="Ndasi on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
-            </div>
+    </div>
+  </div>
+</section>
 
-            <p>Copyright © 2023 Ndasi Owona.</p>
-        </div>
-    </footer>
+<!-- ══════════ FAQ (Bestand) ══════════ -->
+<section class="sec" style="background:var(--paper-2);border-top:1px solid var(--line);padding:80px 0">
+  <div class="wrap">
+    <div class="faq rv" style="margin-top:0">
+      <h3>Common questions</h3>
+      <div class="faq-item">
+        <button class="faq-q">Where is Ndasi located?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Ndasi manufactures construction materials at its factory complex in Mvan / Entrée Complexe Beac, Yaoundé, Cameroon. Contact info@ndasi.com, phone +237 6 51 32 25 91 or WhatsApp +237 6 51 32 25 91 for visits and quotes.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What products does Ndasi make?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Ndasi produces calibrated hollow cement blocks, interlocking concrete pavers, and stabilised earth blocks (SEB/CSEB) for residential, institutional and NGO builds across Cameroon.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What are SEB or CSEB blocks?<span class="pl">+</span></button>
+        <div class="faq-a"><p>Stabilised Earth Blocks (SEB/CSEB) combine local soil with a small binder share, compressed hydraulically. Compared with classic cement blocks (parpaings) in tropical Africa, they offer cooler interiors through high thermal mass and moisture regulation, use far less cement, cost 300 FCFA per block, have a lower carbon footprint, and provide good strength, sound insulation and a modern natural look.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <script>
-        function toggleMenu() {
-            document.getElementById('navLinks').classList.toggle('active');
-        }
-    </script>
-<!-- NDASI_SEO_FAQ -->
-    <section class="seo-faq" aria-labelledby="seo-faq-heading">
-        <div class="inner-container" style="max-width: 900px; margin: 0 auto; padding: 60px 20px;">
-            <h2 id="seo-faq-heading" style="margin-bottom: 24px;">Common questions</h2>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">Where is Ndasi located?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi manufactures construction materials at its factory complex in Mvan / Entrée Complexe Beac, Yaoundé, Cameroon. Contact info@ndasi.com, phone +237 6 51 32 25 91 or WhatsApp +237 6 51 32 25 91 for visits and quotes.</p>
-            </div>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">What products does Ndasi make?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Ndasi produces calibrated hollow cement blocks, interlocking concrete pavers, and stabilised earth blocks (SEB/CSEB) for residential, institutional and NGO builds across Cameroon.</p>
-            </div>
-            <div class="seo-faq-item" style="margin-bottom: 22px;">
-                <h3 style="font-size: 1.15rem; margin-bottom: 8px;">What are SEB or CSEB blocks?</h3>
-                <p style="color: var(--text-secondary); line-height: 1.6;">Stabilised Earth Blocks (SEB/CSEB) combine local soil with a small binder share, compressed hydraulically. Compared with classic cement blocks (parpaings) in tropical Africa, they offer cooler interiors through high thermal mass and moisture regulation, use far less cement, cost 300 FCFA per block, have a lower carbon footprint, and provide good strength, sound insulation and a modern natural look.</p>
-            </div>
-        </div>
-    </section>
-<!-- /NDASI_SEO_FAQ -->
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="index.html#products">Hollow blocks</a></li>
+          <li><a href="index.html#products">Foundation &amp; decking</a></li>
+          <li><a href="index.html#products">Interlocking pavers</a></li>
+          <li><a href="index.html#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#prices">Official prices</a></li>
+          <li><a href="index.html#production">Production</a></li>
+          <li><a href="index.html#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<!-- floating WhatsApp -->
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
 
 <script src="assets/products.js"></script>
 <script src="assets/product-explorer.js"></script>
+<script src="assets/ndasi.js"></script>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script><script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
 </body>
 </html>
-
