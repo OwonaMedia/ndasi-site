@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ndasi | Block Calculator — Yaoundé, Cameroon</title>
+<meta name="description" content="How many blocks do you need? Enter your wall and get an instant quantity and budget estimate at the official NDASI tariff.">
+<link rel="canonical" href="https://ndasi.com/calculator.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/calculator.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/calculator-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="calculator-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="prices.html">Prices</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="products.html">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="production.html">Production</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="future.html">Innovation</a>
+      <a href="blog.php">Blog</a>
+      <a href="https://cmrec.ndasi.com/?lang=en" target="_blank" rel="noopener">Site Security</a>
+      <a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════ SEITENKOPF ══════════ -->
+<section class="page-head">
+  <div class="wrap">
+    <div class="kicker">02 — Plan your wall</div>
+    <h1>How many blocks<br>do <em>you</em> need?</h1>
+    <p>Enter your wall, get an instant quantity and budget estimate at the official tariff — then send it straight to us on WhatsApp.</p>
+  </div>
+</section>
+
+<section class="sec calc-sec">
+  <div class="wrap">
+    <div class="calc-grid">
+      <div class="calc-panel rv">
+        <h3>Wall dimensions</h3>
+        <div class="field">
+          <label for="calcProduct">Block type</label>
+          <select id="calcProduct">
+            <option value="hollow150">Hollow block 400 × 150 × 200 — 375 FCFA</option>
+            <option value="hollow120">Hollow block 400 × 120 × 200 — 375 FCFA</option>
+            <option value="decking500">Decking block 500 × 150 × 200 — 550 FCFA</option>
+            <option value="foundation">Foundation block — 450 FCFA</option>
+            <option value="cseb">CSEB earth block 300 × 150 × 100 — 300 FCFA</option>
+          </select>
+        </div>
+        <div class="two-col">
+          <div class="field">
+            <label for="calcLen">Wall length (m)</label>
+            <input type="number" id="calcLen" value="12" min="0" step="0.1">
+          </div>
+          <div class="field">
+            <label for="calcHgt">Wall height (m)</label>
+            <input type="number" id="calcHgt" value="3" min="0" step="0.1">
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:6px">
+          <label for="calcOpen">Openings — doors &amp; windows <output id="openOut">10 %</output></label>
+          <input type="range" id="calcOpen" min="0" max="40" value="10">
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="calcWaste">Cutting &amp; breakage reserve <output id="wasteOut">10 %</output></label>
+          <input type="range" id="calcWaste" min="0" max="25" value="10">
+        </div>
+      </div>
+
+      <div class="calc-panel calc-out rv d1">
+        <h3>Your estimate</h3>
+        <div class="out-row"><span>Net wall area</span><b id="outArea">—</b></div>
+        <div class="out-row"><span>Blocks required</span><b id="outBlocks">—</b></div>
+        <div class="out-row"><span>Block type</span><b id="outType" style="font-size:15px">—</b></div>
+        <div class="out-total"><span>Estimated material cost<br>delivery incl. in Yaoundé</span><b><span id="outCost">—</span> <small>FCFA</small></b></div>
+        <a class="btn btn-wa" id="calcWa" href="https://wa.me/237651322591" target="_blank" rel="noopener">Send this estimate on WhatsApp</a>
+        <p class="calc-fine">Estimate only — final quote confirmed after site details. Calibrated ±1 mm blocks can cut mortar use by up to 30 % vs. hand-cast blocks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:70px;padding-bottom:90px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="kicker" style="color:var(--terra)">Blocks only — or the whole project?</div>
+        <h2>More than <em>one wall?</em></h2>
+      </div>
+      <p>This calculator counts NDASI blocks for a single wall. For concrete, steel, roofing, septic tanks and complete project quantities, use the free construction tools.</p>
+    </div>
+    <a class="btn btn-dark" href="construction-tools.html">Open the construction tools</a>
+    <a class="btn btn-ghost" href="prices.html">See official prices</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="products.html">Hollow blocks</a></li>
+          <li><a href="products.html">Foundation &amp; decking</a></li>
+          <li><a href="products.html">Interlocking pavers</a></li>
+          <li><a href="cseb-blocks.html">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="prices.html">Official prices</a></li>
+          <li><a href="production.html">Production</a></li>
+          <li><a href="calculator.html">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="refunds.html">Sales and Refunds</a> · <a href="legal.html">Legal</a></span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script src="assets/ndasi.js"></script>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script>
+<script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
+</body>
+</html>

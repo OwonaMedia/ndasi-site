@@ -1,36 +1,38 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Boutique — NDASI</title>
 <meta name="description" content="Boutique NDASI : briques en vente (livraison incluse à Yaoundé). Guides CSEB / BTC bientôt en français et en anglais."/>
 <link rel="canonical" href="https://ndasi.com/downloads.html"/>
 <link rel="alternate" hreflang="fr" href="https://ndasi.com/downloads.html"/>
 <link rel="alternate" hreflang="en" href="https://ndasi.com/downloads.html#en"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/content.css">
 <style>
-  main.soon{max-width:800px;margin:0 auto;padding:120px 20px 80px}
+  main.soon{max-width:800px;margin:0 auto;padding:84px 20px 80px}
   .lang-toggle{display:flex;gap:6px;margin-bottom:20px}
   .lang-toggle button{border:1px solid var(--border-color,#d2d2d7);background:#fff;border-radius:20px;padding:6px 12px;cursor:pointer;font-weight:500;color:var(--text-secondary,#86868b)}
-  .lang-toggle button.active{background:var(--accent-color,#0071e3);color:#fff;border-color:transparent}
+  .lang-toggle button.active{background:var(--accent-color,#B04E29);color:#fff;border-color:transparent}
   .panel[hidden]{display:none}
   .price-note{margin-top:24px;color:var(--text-secondary,#86868b)}
 </style>
+
 </head>
 <body>
 
 <!-- ══════════ TOPBAR ══════════ -->
 <div class="topbar">
   <div class="wrap">
-    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
     <nav>
       <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
       <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
-      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="index-fr.html">FR</a></span>
+      <span class="lang"><a href="downloads.html#en">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
     </nav>
   </div>
 </div>
@@ -38,31 +40,32 @@
 <!-- ══════════ NAV ══════════ -->
 <header class="nav" id="mainNav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Ndasi home">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
       <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
       <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="index.html#prices">Prices</a>
-      <a href="index.html#calculator">Calculator</a>
-      <a href="index.html#products">Products</a>
-      <a href="construction-tools.html">Tools</a>
-      <a href="index.html#production">Production</a>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="future.html">Innovation</a>
-      <a href="blog.php">Blog</a>
-      <a href="https://cmrec.ndasi.com/?lang=en" target="_blank" rel="noopener">Site Security</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="prices-fr.html">Prix</a>
+      <a href="calculator-fr.html">Calculateur</a>
+      <a href="products-fr.html">Produits</a>
+      <a href="construction-tools-fr.html">Outils</a>
+      <a href="production-fr.html">Production</a>
+      <a href="about-fr.html">À propos</a>
+      <a href="services-fr.html">Services</a>
+      <a href="future-fr.html">Innovation</a>
+      <a href="blog-fr.php">Blog</a>
+      <a href="https://cmrec.ndasi.com/?lang=fr" target="_blank" rel="noopener">Sécurité chantier</a>
+      <a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique</a>
+      <a href="contact-fr.html">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
       <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-
+<main class="orig-content">
 <main class="soon">
   <div class="lang-toggle" role="navigation" aria-label="Language">
     <button type="button" class="active" data-lang="fr" onclick="setLang('fr')">FR</button>
@@ -81,8 +84,8 @@
     </ul>
     <p style="margin-top:16px;color:#86868b">Les guides et livres numériques sur les BTC / CSEB arrivent bientôt, en <strong>français</strong> et en <strong>anglais</strong>, à 1 958 FCFA le titre.</p>
     <p style="margin-top:28px">
-      <a class="btn" href="shop/" style="display:inline-block;background:#0071e3;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Commander briques et pavés</a>
-      <a href="contact-fr.html" style="margin-left:16px;color:#0071e3;font-weight:600">Nous écrire</a>
+      <a class="btn" href="shop/" style="display:inline-block;background:#B04E29;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Commander briques et pavés</a>
+      <a href="contact-fr.html" style="margin-left:16px;color:#B04E29;font-weight:600">Nous écrire</a>
     </p>
   </div>
   <div class="panel" id="panel-en" hidden>
@@ -98,53 +101,36 @@
     </ul>
     <p style="margin-top:16px;color:#86868b">CSEB / BTC guides and e-books are coming soon, in <strong>French</strong> and <strong>English</strong>, at 1,958 FCFA each.</p>
     <p style="margin-top:28px">
-      <a class="btn" href="shop/en/" style="display:inline-block;background:#0071e3;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Order bricks and pavers</a>
-      <a href="contact.html" style="margin-left:16px;color:#0071e3;font-weight:600">Contact us</a>
+      <a class="btn" href="shop/en/" style="display:inline-block;background:#B04E29;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600">Order bricks and pavers</a>
+      <a href="contact.html" style="margin-left:16px;color:#B04E29;font-weight:600">Contact us</a>
     </p>
   </div>
 </main>
-<script>
-function setLang(lang){
-  document.documentElement.lang = lang;
-  document.getElementById('panel-fr').hidden = lang !== 'fr';
-  document.getElementById('panel-en').hidden = lang !== 'en';
-  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active', b.getAttribute('data-lang')===lang);});
-  document.getElementById('logo-link').href = lang==='fr' ? 'index-fr.html' : 'index.html';
-  document.getElementById('nav-about').href = lang==='fr' ? 'about-fr.html' : 'about.html';
-  document.getElementById('nav-about').textContent = lang==='fr' ? 'À propos' : 'About';
-  document.getElementById('nav-products').textContent = lang==='fr' ? 'Produits' : 'Products';
-  document.getElementById('nav-shop').textContent = lang==='fr' ? 'Boutique' : 'Shop';
-  document.getElementById('nav-shop').href = lang==='fr' ? 'shop/' : 'shop/en/';
-  document.getElementById('nav-contact').href = lang==='fr' ? 'contact-fr.html' : 'contact.html';
-  document.getElementById('nav-contact').textContent = 'Contact';
-  if(lang==='en') history.replaceState(null,'','#en'); else if(location.hash) history.replaceState(null,'',location.pathname);
-}
-if(location.hash==='#en' || new URLSearchParams(location.search).get('lang')==='en') setLang('en');
-</script>
-<!-- ══════════ FOOTER ══════════ -->
+</main>
+
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
-        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
       </div>
       <div>
-        <h4>Products</h4>
+        <h4>Produits</h4>
         <ul>
-          <li><a href="index.html#products">Hollow blocks</a></li>
-          <li><a href="index.html#products">Foundation &amp; decking</a></li>
-          <li><a href="index.html#products">Interlocking pavers</a></li>
-          <li><a href="index.html#products">CSEB earth blocks</a></li>
+          <li><a href="products-fr.html">Blocs creux</a></li>
+          <li><a href="products-fr.html">Fondation &amp; plancher</a></li>
+          <li><a href="products-fr.html">Pavés autobloquants</a></li>
+          <li><a href="cseb-blocks.html">Blocs de terre CSEB</a></li>
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h4>Entreprise</h4>
         <ul>
-          <li><a href="index.html#prices">Official prices</a></li>
-          <li><a href="index.html#production">Production</a></li>
-          <li><a href="index.html#calculator">Block calculator</a></li>
-          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+          <li><a href="prices-fr.html">Prix officiels</a></li>
+          <li><a href="production-fr.html">Production</a></li>
+          <li><a href="calculator-fr.html">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
         </ul>
       </div>
       <div>
@@ -153,17 +139,34 @@ if(location.hash==='#en' || new URLSearchParams(location.search).get('lang')==='
           <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
           <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
           <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
-          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+          <li><a href="https://ndasi.com/downloads.html#en">English version →</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bot">
       <span>© 2026 Ndasi Construction Materials</span>
-      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="refunds.html">Sales and Refunds</a> · <a href="legal.html">Legal</a></span>
-      <span>Yaoundé · Cameroon — EN | FR</span>
+      <span><a href="privacy-fr.html">Politique de Confidentialité</a> · <a href="terms-fr.html">Conditions d'Utilisation</a> · <a href="refunds-fr.html">Ventes et Remboursements</a> · <a href="legal-fr.html">Mentions Légales</a></span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
     </div>
   </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script>
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('panel-fr').hidden = lang !== 'fr';
+  document.getElementById('panel-en').hidden = lang !== 'en';
+  document.querySelectorAll('.lang-toggle button').forEach(function(b){b.classList.toggle('active', b.getAttribute('data-lang')===lang);});
+  if(lang==='en') history.replaceState(null,'','#en'); else if(location.hash) history.replaceState(null,'',location.pathname);
+}
+if(location.hash==='#en' || new URLSearchParams(location.search).get('lang')==='en') setLang('en');
+</script>
 <script src="assets/ndasi.js"></script>
+<script>window.goatcounter={path:function(){return "/"+location.hostname.replace("www.","")+location.pathname}}</script>
+<script data-goatcounter="https://stats.owona.de/count" async src="https://stats.owona.de/count.js"></script>
 </body>
 </html>

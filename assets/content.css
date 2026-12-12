@@ -1,0 +1,138 @@
+/* ══════════════════════════════════════════════════════════════
+   NDASI — content.css (Umbau 2026)
+   Inhalts-Styles der ursprünglichen Seiten, bereinigt übernommen
+   aus der alten style.css. Enthält AUSSCHLIESSLICH Inhalts-Regeln:
+   keine Header-, Navigations- oder Footer-Regeln (die kommen
+   allein aus assets/ndasi.css). Die alte Farbwelt ist auf das
+   Design-System 2026 abgebildet (Paper/Ink/Terra statt Apple-Blau).
+   Blog-/Artikel-Regeln der alten style.css bleiben dort — das
+   Blog-System lädt weiterhin style.css und ist nicht Teil dieser
+   Datei.
+   ══════════════════════════════════════════════════════════════ */
+:root{
+  --bg-color:#FFFFFF;
+  --bg-secondary:#EFE9DC;
+  --bg-light:#F7F3EA;
+  --text-main:#1A1814;
+  --text-primary:#1A1814;
+  --text-secondary:#5C564B;
+  --accent-color:#B04E29;
+  --accent-hover:#8C3A1C;
+  --border-color:#D9D2C4;
+  --card-radius:20px;
+  --max-width:1200px;
+  --transition:all .4s cubic-bezier(.4,0,.2,1);
+}
+
+/* ---------- Layout der ursprünglichen Inhalte ---------- */
+.orig-content section{padding:90px 20px;max-width:var(--max-width);margin:0 auto}
+.orig-content .inner-container{max-width:var(--max-width);margin:0 auto;padding:90px 20px}
+.orig-content section.inner-container{padding:90px 20px}
+.bg-gray{background-color:var(--bg-secondary);width:100%;max-width:100%}
+.orig-content img{border-radius:var(--card-radius)}
+.orig-content ul{list-style:none}
+.split-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.content-block p{font-size:1.1rem;color:var(--text-secondary);margin-bottom:20px}
+
+/* ---------- Typografie der Inhalte ---------- */
+.orig-content h1,.orig-content h2,.orig-content h3,.orig-content h4{
+  font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:-.01em;color:var(--text-main);
+}
+.page-headline{
+  font-family:'Archivo',sans-serif;
+  font-size:clamp(40px,6vw,64px);
+  font-weight:900;
+  line-height:1.05;
+  margin-bottom:20px;
+  color:var(--text-main);
+}
+
+/* ---------- Kopfbereich der Unterseiten (Inhalt, nicht Site-Header) ---------- */
+.page-hero{padding-top:84px;padding-bottom:60px;text-align:center}
+.page-hero p{font-size:1.25rem;color:var(--text-secondary);margin-top:15px}
+
+/* .hero kommt auf der CSEB-Seite als Inhalts-Kopf vor — die
+   Slideshow-Regeln der Startseite (.hero in ndasi.css) hier
+   für Inhaltsseiten neutralisieren. */
+.orig-content .hero{
+  position:static;min-height:0;display:block;color:inherit;background:transparent;
+  overflow:visible;padding-top:84px;padding-bottom:40px;text-align:center;
+}
+.orig-content .hero::after{content:none}
+
+/* ---------- Buttons in Inhalten (Form aus ndasi.css, Farben hier) ---------- */
+.btn-primary{background-color:var(--accent-color);color:#fff}
+.btn-primary:hover{background-color:var(--accent-hover)}
+.btn-secondary{background-color:transparent;color:var(--accent-color);border:1px solid var(--accent-color)}
+.btn-secondary:hover{background-color:var(--accent-color);color:#fff}
+
+/* ---------- Karten & Raster ---------- */
+.card{
+  background:#fff;padding:40px;border-radius:20px;
+  box-shadow:0 10px 30px rgba(26,24,20,.06);transition:transform .3s;
+}
+.card:hover{transform:translateY(-5px)}
+.bento-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+
+/* ---------- Kontakt-Inhalte ---------- */
+.contact-wrapper{
+  background:var(--bg-secondary);padding:50px;border-radius:20px;
+  display:grid;grid-template-columns:1fr 1fr;gap:50px;
+}
+.info-row{display:flex;gap:15px;margin-bottom:20px}
+.info-row i{color:var(--accent-color);margin-top:5px}
+
+/* ---------- Abo-Optionen (Bestand) ---------- */
+.subscription-option{
+  display:flex;align-items:center;padding:20px;
+  border:1px solid var(--border-color);border-radius:8px;background:#FBF9F4;
+  transition:all .3s ease;cursor:pointer;
+}
+.subscription-option:hover{border-color:var(--accent-color)}
+.subscription-option input[type="checkbox"]{accent-color:var(--accent-color);width:20px;height:20px;margin-right:15px}
+.subscription-option label{font-weight:600;color:var(--text-primary);cursor:pointer;margin:0}
+.subscription-option p{margin:6px 0 0 0;font-size:.9rem;color:var(--text-secondary)}
+
+/* ---------- Sterne (Anzeige in Inhalten) ---------- */
+.stars{color:var(--terra,#B04E29);font-size:1.2rem;margin-top:5px}
+
+/* ---------- Responsive Inhalts-Regeln ---------- */
+@media (max-width:768px){
+  .split-layout,.contact-wrapper{grid-template-columns:1fr}
+  .orig-content section{padding:64px 20px}
+  .orig-content .inner-container{padding:64px 20px}
+}
+@media (max-width:480px){
+  .page-headline{font-size:clamp(32px,8vw,48px);line-height:1.15}
+  .orig-content .hero p{font-size:1.1rem;line-height:1.5}
+  .orig-content iframe{height:300px !important}
+}
+@media (hover:none) and (pointer:coarse){
+  .card:hover{transform:none}
+}
+
+/* ── Social-Chat-Schwebeknöpfe (Inhalts-Elemente der Originalseiten, aus style.css übernommen) ── */
+.whatsapp-float, .facebook-float { position: fixed; bottom: 20px; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 1100; transition: all 0.3s ease; text-decoration: none; color: #fff; box-sizing: border-box; }
+.whatsapp-float i, .facebook-float i { color: #fff; font-size: 28px; pointer-events: none; }
+.whatsapp-float { right: 20px; background: #25d366; box-shadow: 0 4px 12px rgba(37,211,102,0.4); animation: ndasi-pulse 2s infinite; }
+.facebook-float { right: 90px; background: #1877f2; box-shadow: 0 4px 12px rgba(24,119,242,0.4); }
+.whatsapp-float:hover, .facebook-float:hover { transform: scale(1.1); }
+.whatsapp-float:hover { box-shadow: 0 6px 20px rgba(37,211,102,0.6); }
+.facebook-float:hover { box-shadow: 0 6px 20px rgba(24,119,242,0.6); }
+@keyframes ndasi-pulse { 0% { box-shadow: 0 4px 12px rgba(37,211,102,0.4); } 50% { box-shadow: 0 4px 12px rgba(37,211,102,0.7); } 100% { box-shadow: 0 4px 12px rgba(37,211,102,0.4); } }
+.whatsapp-tooltip, .facebook-tooltip { position: absolute; bottom: 75px; right: 0; background: #333; color: #fff; padding: 8px 12px; border-radius: 6px; font-size: 14px; white-space: nowrap; opacity: 0; visibility: hidden; transition: all 0.3s ease; pointer-events: none; }
+.whatsapp-float:hover .whatsapp-tooltip, .facebook-float:hover .facebook-tooltip { opacity: 1; visibility: visible; }
+.whatsapp-tooltip::after, .facebook-tooltip::after { content: ''; position: absolute; top: 100%; right: 15px; border: 5px solid transparent; border-top-color: #333; }
+@media (prefers-reduced-motion: reduce) { .whatsapp-float { animation: none; } }
+@media (max-width: 768px) {
+  .whatsapp-float, .facebook-float { width: 55px; height: 55px; bottom: 15px; }
+  .whatsapp-float { right: 15px; }
+  .facebook-float { right: 75px; }
+  .whatsapp-float i, .facebook-float i { font-size: 24px; }
+  .whatsapp-tooltip, .facebook-tooltip { display: none; }
+}
+@media (max-width: 480px) {
+  .whatsapp-float, .facebook-float { width: 50px; height: 50px; }
+  .whatsapp-float i, .facebook-float i { font-size: 22px; }
+}
