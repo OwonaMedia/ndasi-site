@@ -1,0 +1,44 @@
+NDASI — Matériaux de construction · Yaoundé, Cameroun
+=====================================================
+
+PRESQUE TERMINÉ — CONFIRMEZ VOTRE INSCRIPTION
+
+Bonjour,
+
+vous vous êtes inscrit(e) sur ndasi.com avec l'adresse {{email}}.
+Pour terminer votre inscription, confirmez-la en un clic :
+
+Confirmer mon inscription :
+{{confirm_url}}
+
+Le lien ouvre une page de confirmation sur ndasi.com — un dernier
+clic et votre inscription est active. Le lien est valable jusqu'au
+{{expiry_date}} et ne peut être utilisé qu'une seule fois.
+
+VOTRE INSCRIPTION CONCERNE
+{{services_list_text}}
+
+Vous pourrez vous désinscrire à tout moment en un clic depuis
+chaque e-mail que nous vous enverrons.
+
+Vous n'êtes pas à l'origine de cette inscription ? Ignorez
+simplement cet e-mail — rien ne sera activé et votre adresse ne
+sera pas utilisée.
+
+--------------------------------------------------
+NDASI · Mvan / Entrée Complexe Beac, Yaoundé, Cameroun
++237 6 51 32 25 91 · info@ndasi.com · https://ndasi.com
+
+Suivez-nous :
+Facebook :  https://www.facebook.com/ndasi.inc/
+Instagram : https://www.instagram.com/ndasi_com/
+Messenger : https://m.me/272264419298083
+WhatsApp :  https://wa.me/237651322591
+
+Vous recevez cet e-mail parce qu'une inscription a été effectuée
+pour {{email}} sur ndasi.com. Aucun abonnement ne devient actif
+sans l'utilisation du lien de confirmation.
+
+Pas à l'origine de cette inscription, ou vous avez changé
+d'avis ? Désinscrivez-vous ici — rien ne sera activé :
+{{unsubscribe_url}}
