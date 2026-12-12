@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculateur temps & main-d’œuvre — jours d’équipe et coût en FCFA | NDASI</title>
+<meta name="description" content="Calculez les jours d’équipe et le coût de main-d’œuvre pour vos travaux au Cameroun, au jour ou au forfait, avec les taux de marché.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-time-fr.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-time-fr.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-time.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-time-fr.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculateur temps & main-d’œuvre — jours d’équipe et coût en FCFA | NDASI">
+<meta property="og:description" content="Calculez les jours d’équipe et le coût de main-d’œuvre pour vos travaux au Cameroun, au jour ou au forfait, avec les taux de marché.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-time-fr.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur temps & main-d’œuvre", "url": "https://ndasi.com/construction-tools-time-fr.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://ndasi.com/index-fr.html"}, {"@type": "ListItem", "position": 2, "name": "Outils de construction", "item": "https://ndasi.com/construction-tools-fr.html"}, {"@type": "ListItem", "position": 3, "name": "Temps & main-d’œuvre", "item": "https://ndasi.com/construction-tools-time-fr.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi aucun rendement journalier par défaut ?", "acceptedAnswer": {"@type": "Answer", "text": "Aucune table de productivité officielle n’existe pour le Cameroun, et le rendement dépend de votre équipe, du chantier et du matériau. Un défaut serait un chiffre inventé — le rendement par jour est donc une saisie obligatoire, tirée de votre propre expérience."}}, {"@type": "Question", "name": "Les taux journaliers sont-ils officiels ?", "acceptedAnswer": {"@type": "Answer", "text": "Il n’existe pas de grille salariale BTP officielle. Les défauts sont des observations de marché issues d’annonces d’emploi à Yaoundé/Douala (maçon 7 000 FCFA/jour, aide 3 500 FCFA/jour) ; le seul repère légal est le SMIG de 60 000 FCFA/mois."}}, {"@type": "Question", "name": "Pourquoi le coût utilise-t-il la durée brute, pas l’arrondie ?", "acceptedAnswer": {"@type": "Answer", "text": "La durée affichée est arrondie au demi-jour supérieur pour la planification ; le coût de main-d’œuvre multiplie le coût journalier de l’équipe par la durée exacte (brute), pour rester cohérent quand vous changez le nombre d’équipes."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OUVERTE AUJOURD’HUI</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><a href="https://ndasi.com/construction-tools-time.html">EN</a> &nbsp;|&nbsp; <b>FR</b></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index-fr.html" aria-label="Accueil Ndasi">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Matériaux de Construction</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index-fr.html#prices">Prix</a>
+      <a href="index-fr.html#calculator">Calculateur</a>
+      <a href="index-fr.html#products">Produits</a>
+      <a href="construction-tools-fr.html">Outils</a>
+      <a href="index-fr.html#production">Production</a>
+      <a href="index-fr.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/" target="_blank" rel="noopener">Commander dans la boutique</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="time"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index-fr.html">Accueil</a><span>›</span><a href="construction-tools-fr.html">Outils de construction</a><span>›</span>Temps & main-d’œuvre</div><h1>Calculateur <em>temps &amp; main-d’œuvre</em></h1><p class="lede">Jours d’équipe et coût de main-d’œuvre pour vos travaux — au jour ou au forfait, avec les taux de marché camerounais.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Vos données</h3><div class="field"><label for="taskSel">Tâche</label><select id="taskSel"><option value="blocks" selected>Pose de parpaings</option><option value="formwork">Coffrage</option><option value="plaster">Enduit</option><option value="own">Tâche propre</option></select></div><div class="field"><label for="inQty">Quantité <span id="unitLbl"></span></label><input type="range" id="rgQty" min="0" max="10000" step="10" value="1000"><input type="number" id="inQty" step="10" value="1000"></div><div class="mode-cards"><button type="button" class="mode-card on" data-tmode="day">Au jour</button><button type="button" class="mode-card" data-tmode="piece">Au forfait</button></div><div id="dayInputs"><div class="field"><label for="inOutput">Rendement par équipe et par jour (obligatoire) <span id="unitLbl2"></span></label><input type="number" id="inOutput" step="1" value="" placeholder="—"></div><div class="field"><label for="inTeams">Équipes</label><input type="number" id="inTeams" value="1" min="1" step="1"></div><div class="field"><label for="inMasons">Maçons (nombre)</label><input type="number" id="inMasons" value="1" min="0" step="1"></div><div class="field"><label for="inMasonRate">Taux maçon (FCFA/jour)</label><input type="number" id="inMasonRate" value=""></div><div class="field"><label for="inHelpers">Aides (nombre)</label><input type="number" id="inHelpers" value="2" min="0" step="1"></div><div class="field"><label for="inHelperRate">Taux aide (FCFA/jour)</label><input type="number" id="inHelperRate" value=""></div></div><div id="pieceInputs" style="display:none"><div class="field"><label for="inPieceRate">Forfait (FCFA par unité)</label><input type="number" id="inPieceRate" value=""></div></div></div><div class="panel"><h3>Résultats</h3><div id="dayResults"><div class="out-row"><span>Coût d’une équipe par jour</span><b id="outTeamCost">–</b></div><div class="out-row"><span>Durée (arrondie au demi-jour)</span><b id="outDays">–</b></div><div class="out-row"><span>Coût de main-d’œuvre</span><b id="outLabour">–</b></div><div class="out-row"><span>Rendement par personne et par jour</span><b id="outPerPerson">–</b></div><div class="warn-line" id="outHint">Renseignez le rendement par jour (obligatoire) et au moins un ouvrier pour voir la durée et le coût.</div></div><div id="pieceResults" style="display:none"><div class="out-row"><span>Coût au forfait</span><b id="outPieceCost">–</b></div></div><p class="tool-note" id="smigLine"></p><div class="out-total"><span>Total main-d’œuvre</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Demander un devis à NDASI</a><button type="button" class="btn btn-light" data-print>Imprimer / enregistrer en PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Mode expert</span></label><p class="expert-warn">⚠ Mode expert : vous modifiez des valeurs standard/de référence enregistrées sous votre propre responsabilité. Les valeurs modifiées sont marquées dans le résultat.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Réinitialiser aux valeurs standard</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Hypothèses utilisées</summary><div class="assump-body"><ul><li>Aucune table de productivité officielle n’existe — le rendement par jour est votre valeur d’expérience (saisie obligatoire, aucun défaut inventé).</li><li>Taux par défaut : maçon 7 000 FCFA/jour, aide 3 500 FCFA/jour (observations de marché Yaoundé/Douala, nov.–déc. 2026).</li><li>Chef de chantier : environ 200 000 FCFA/mois (estimation) — aucun taux journalier prouvé, donc pas de ligne d’équipe automatique.</li><li>Repère légal : SMIG 60 000 FCFA/mois (Décret n°2023/00338/PM du 21.03.2023).</li><li>La durée affichée est arrondie au demi-jour supérieur ; le coût utilise la durée exacte.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Planifier le temps <em>et les gens</em></h2><p>Combien de jours pour poser 1 000 parpaings, coffrer 80 m² ou enduire un mur ? Entrez la quantité et le rendement quotidien de votre équipe — de votre expérience, car aucune table officielle n’existe — et l’outil calcule la durée et le coût de main-d’œuvre, au jour ou au forfait.</p><p>Les taux par défaut viennent d’annonces d’emploi réelles à Yaoundé et Douala ; le SMIG est affiché comme repère légal. Ajustez tout à votre chantier.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Questions fréquentes</h2><details class="faq"><summary>Pourquoi aucun rendement journalier par défaut ?</summary><p>Aucune table de productivité officielle n’existe pour le Cameroun, et le rendement dépend de votre équipe, du chantier et du matériau. Un défaut serait un chiffre inventé — le rendement par jour est donc une saisie obligatoire, tirée de votre propre expérience.</p></details><details class="faq"><summary>Les taux journaliers sont-ils officiels ?</summary><p>Il n’existe pas de grille salariale BTP officielle. Les défauts sont des observations de marché issues d’annonces d’emploi à Yaoundé/Douala (maçon 7 000 FCFA/jour, aide 3 500 FCFA/jour) ; le seul repère légal est le SMIG de 60 000 FCFA/mois.</p></details><details class="faq"><summary>Pourquoi le coût utilise-t-il la durée brute, pas l’arrondie ?</summary><p>La durée affichée est arrondie au demi-jour supérieur pour la planification ; le coût de main-d’œuvre multiplie le coût journalier de l’équipe par la durée exacte (brute), pour rester cohérent quand vous changez le nombre d’équipes.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-quote-fr.html">Générateur de devis</a><a href="construction-tools-concrete-fr.html">Béton & mortier</a><a href="construction-tools-fr.html">Tous les outils</a></div></div><div class="wrap"><div class="sources-fineprint">Sources : Taux journaliers — observations du marché de l’emploi Yaoundé/Douala (Job Cameroun, job-cameroun.com, nov.–déc. 2026 ; taux de référence Hancover BTP, hancover-btp.netlify.app) ; forfaits — annonces Job Cameroun (déc. 2026) ; salaire minimum légal (SMIG) 60 000 FCFA/mois — Décret n°2023/00338/PM du 21 mars 2023. Aucune table de productivité officielle n’existe — les rendements sont vos propres valeurs. Prix vérifiés le 12 décembre 2026 — valeurs de référence, les prix réels peuvent varier.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Calculateur temps & main-d’œuvre</h1>
+<h2>Données</h2><p id="prInputs"></p>
+<h2>Résultats</h2><div id="prResults"></div>
+<h2>Hypothèses</h2><p>Rendement = valeur propre (obligatoire) ; taux = observations de marché.</p>
+<h2>Base de prix et sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Estimation sans engagement.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-time.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="Logo NDASI"></span>
+        <p style="max-width:34ch">Blocs de ciment premium, pavés et blocs de terre stabilisée — conçus et fabriqués à Yaoundé, au Cameroun.</p>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="#products">Blocs creux</a></li>
+          <li><a href="#products">Fondation &amp; plancher</a></li>
+          <li><a href="#products">Pavés autobloquants</a></li>
+          <li><a href="#products">Blocs de terre CSEB</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#prices">Prix officiels</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Calculateur de blocs</a></li>
+          <li><a href="https://ndasi.com/shop/" target="_blank" rel="noopener">Boutique en ligne</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index.html">English version →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroun — FR | EN</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Bonjour%21%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20mat%C3%A9riaux%20de%20construction." target="_blank" rel="noopener" aria-label="Discuter avec NDASI sur WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

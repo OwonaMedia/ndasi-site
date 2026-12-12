@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transport & Truck Calculator — Trips & Delivery Cost in FCFA | NDASI</title>
+<meta name="description" content="Calculate truck trips and delivery cost for sand, gravel, cement and blocks in Cameroon, by weight or volume — whichever limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-transport.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-transport.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-transport-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-transport.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Transport & Truck Calculator — Trips & Delivery Cost in FCFA | NDASI">
+<meta property="og:description" content="Calculate truck trips and delivery cost for sand, gravel, cement and blocks in Cameroon, by weight or volume — whichever limits.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-transport.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Transport & Truck Calculator", "url": "https://ndasi.com/construction-tools-transport.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Transport", "item": "https://ndasi.com/construction-tools-transport.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is there no default price per trip?", "acceptedAnswer": {"@type": "Answer", "text": "No standalone transport tariff (without material) is published in Cameroon — dealers quote totals per load including the material. Those researched totals are shown as an information line; the trip price itself stays your own negotiated value."}}, {"@type": "Question", "name": "What limits the number of trips — weight or volume?", "acceptedAnswer": {"@type": "Answer", "text": "Whichever fills first. Sand is usually volume-limited in a 20 t truck (12.5 m³ of sand already needs 2 trips), cement is weight-limited. The tool computes both and uses the limiting factor; the utilisation shows which one it was."}}, {"@type": "Question", "name": "Are the truck volumes official?", "acceptedAnswer": {"@type": "Answer", "text": "No — the load volumes (20 t truck 12 m³, 6-wheel 7 m³, paquebot 15 m³) and the 6-wheel tonnage (10 t) are marked assumptions from dealer practice; all are editable in expert mode."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-transport-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="transport"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Transport</div><h1>Transport &amp; <em>Truck</em> Calculator</h1><p class="lede">Truck trips and delivery cost for sand, gravel, cement and blocks — by the limiting factor, weight or volume.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><div class="field"><label for="modeSel">Quantity given as</label><select id="modeSel"><option value="weight" selected>Weight (t)</option><option value="volume">Volume (m³)</option><option value="bags">Cement bags (50 kg)</option></select></div><div class="field"><label for="inQty">Quantity <span id="qtyUnit">t</span></label><input type="range" id="rgQty" min="0" max="100" step="0.5" value="20"><input type="number" id="inQty" step="0.5" value="20"></div><div class="field"><label for="matSel">Material</label><select id="matSel"><option value="sand" selected>Sand</option><option value="gravel">Gravel</option><option value="cement">Cement</option><option value="earth">Earth / spoil</option><option value="own">Own material (no density)</option></select></div><div class="field"><label for="truckSel">Truck</label><select id="truckSel"><option value="truck20t" selected>20 t truck (10 wheels)</option><option value="truck6roues">6-wheel (≈10 t)</option><option value="paquebot">Paquebot (25 t)</option></select></div><div class="field"><label for="inTripPrice">Your price per trip (FCFA)</label><input type="number" id="inTripPrice" value=""></div><div class="check-field"><input type="checkbox" id="fuelOn"><label for="fuelOn">Add fuel (round trip)</label></div><div id="fuelWrap" style="display:none"><div class="field"><label for="inDistance">One-way distance (km)</label><input type="range" id="rgDistance" min="0" max="200" step="1" value="15"><input type="number" id="inDistance" step="1" value="15"></div><div class="field"><label for="inCons">Consumption (l/100 km)</label><input type="range" id="rgCons" min="0" max="80" step="1" value="35"><input type="number" id="inCons" step="1" value="35"></div></div></div><div class="panel"><h3>Results</h3><div class="warn-line" id="capHint">Truck capacity 0: no trips can be calculated.</div><div class="warn-line" id="densNote">Without a density, only one side (weight or volume) can be calculated.</div><div class="warn-line" id="earthNote">Earth density 1,400 kg/m³ = assumption (no published value; no earth transport price found).</div><div class="out-row"><span>Weight</span><b id="outWeight">–</b></div><div class="out-row"><span>Volume</span><b id="outVolume">–</b></div><div class="out-row"><span>Trips</span><b id="outTrips">–</b></div><div class="out-row"><span>Utilisation (limiting factor)</span><b id="outUtil">–</b></div><div class="out-row"><span>Trip cost</span><b id="outCost">–</b></div><div class="out-row"><span>Fuel</span><b id="outFuel">–</b></div><p class="tool-note" id="infoLine"></p><div class="out-total"><span>Total transport</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Densities: sand 1,600, gravel 1,500, bulk cement 1,440 kg/m³ (technical values); earth 1,400 kg/m³ (marked assumption).</li><li>Capacities: 20 t / 12 m³, 6-wheel 10 t / 7 m³, paquebot 25 t / 15 m³ — the volumes and the 6-wheel tonnage are assumptions (expert mode).</li><li>Trips follow the limiting factor (weight or volume); the utilisation shown is the limiting ratio.</li><li>Diesel price 828 FCFA/l (official CSPH structure since 3 Feb 2024) for the optional fuel line.</li><li>No published standalone transport tariff — the Yaoundé reference totals (material included) are information, never a default.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>How many trips for <em>your materials</em>?</h2><p>20 tonnes of sand are not one trip: at 1,600 kg/m³ that is 12.5 m³ — more than a 20 t truck’s volume, so two trips. This calculator always compares weight and volume and counts trips on the limiting factor.</p><p>The trip price stays your negotiated value: no standalone transport tariff is published in Cameroon. The researched Yaoundé totals (material + transport) are shown as reference points, never as a default price.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Why is there no default price per trip?</summary><p>No standalone transport tariff (without material) is published in Cameroon — dealers quote totals per load including the material. Those researched totals are shown as an information line; the trip price itself stays your own negotiated value.</p></details><details class="faq"><summary>What limits the number of trips — weight or volume?</summary><p>Whichever fills first. Sand is usually volume-limited in a 20 t truck (12.5 m³ of sand already needs 2 trips), cement is weight-limited. The tool computes both and uses the limiting factor; the utilisation shows which one it was.</p></details><details class="faq"><summary>Are the truck volumes official?</summary><p>No — the load volumes (20 t truck 12 m³, 6-wheel 7 m³, paquebot 15 m³) and the 6-wheel tonnage (10 t) are marked assumptions from dealer practice; all are editable in expert mode.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-paving.html">Paving</a><a href="construction-tools-foundation.html">Foundation & Excavation</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Truck capacities and per-trip reference prices (incl. material) — ETS Innovations and NOVACORP, Yaoundé (Facebook offers, Apr–Dec 2026); diesel price — CSPH official price structure (infospratiques.cm/prix-carburant-cameroun/, since 3 Feb 2024); densities — technical reference values; truck volumes and 6-wheel capacity (assumptions). No standalone per-trip transport tariff is published in Cameroon — trip prices are your own values. Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Transport & Truck Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Technical densities; truck volumes = assumptions.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-transport.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>

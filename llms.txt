@@ -35,6 +35,39 @@ Important facts:
 - [About FR (md)](https://ndasi.com/about-fr.md)
 - [CSEB / SEB (md)](https://ndasi.com/cseb-blocks.md)
 
+## Construction Tools (free calculators, EN + FR)
+
+- [Construction Tools hub EN](https://ndasi.com/construction-tools.html): All 14 NDASI building calculators for Cameroon, with sourced FCFA prices
+- [Outils de construction (hub FR)](https://ndasi.com/construction-tools-fr.html): Les 14 calculateurs de construction NDASI pour le Cameroun
+- [Concrete & Mortar Calculator EN](https://ndasi.com/construction-tools-concrete.html): Cement bags, sand, gravel and water per m³, regional cement prices
+- [Calculateur béton & mortier FR](https://ndasi.com/construction-tools-concrete-fr.html)
+- [Foundation & Excavation Calculator EN](https://ndasi.com/construction-tools-foundation.html): Excavation, footing concrete, foundation blocks, backfill, spoil trips
+- [Calculateur fondations & fouilles FR](https://ndasi.com/construction-tools-foundation-fr.html)
+- [Roofing Calculator EN](https://ndasi.com/construction-tools-roof.html): Sheets, ridge elements, purlins, rafters and screws from roof size and pitch
+- [Calculateur de toiture FR](https://ndasi.com/construction-tools-roof-fr.html)
+- [Steel Reinforcement Calculator EN](https://ndasi.com/construction-tools-steel.html): Rebar lengths, weights and 12 m bar counts by diameter — quantities only, no structural design
+- [Calculateur de ferraillage FR](https://ndasi.com/construction-tools-steel-fr.html)
+- [Paint & Plaster Calculator EN](https://ndasi.com/construction-tools-paint.html): Paint litres, primer, plaster cement and sand with openings deducted
+- [Calculateur peinture & enduit FR](https://ndasi.com/construction-tools-paint-fr.html)
+- [Paving Calculator EN](https://ndasi.com/construction-tools-paving.html): Pavers, bedding sand, base layer and edging, with installed-offer comparison
+- [Calculateur de pavés FR](https://ndasi.com/construction-tools-paving-fr.html)
+- [Rainwater Calculator EN](https://ndasi.com/construction-tools-rainwater.html): Annual roof yield and storage tank size — no drainage sizing (no verified IDF data)
+- [Calculateur eaux pluviales FR](https://ndasi.com/construction-tools-rainwater-fr.html)
+- [Septic Tank Calculator EN](https://ndasi.com/construction-tools-septic.html): Preliminary volume, dimensions and materials (DTU 64.1 practice, OXFAM)
+- [Calculateur de fosse septique FR](https://ndasi.com/construction-tools-septic-fr.html)
+- [Tile Calculator EN](https://ndasi.com/construction-tools-tiles.html): Tiles, adhesive by trowel size and grout by the Mapei formula, room by room
+- [Calculateur de carrelage FR](https://ndasi.com/construction-tools-tiles-fr.html)
+- [Time & Labour Calculator EN](https://ndasi.com/construction-tools-time.html): Crew days and labour cost by day rate or piece rate; daily output is your own value
+- [Calculateur temps & main-d’œuvre FR](https://ndasi.com/construction-tools-time-fr.html)
+- [CSEB vs Concrete Blocks EN](https://ndasi.com/construction-tools-cseb.html): Honest finished-wall cost comparison, break-even block price, long-term electricity scenario
+- [BTC contre parpaings FR](https://ndasi.com/construction-tools-cseb-fr.html)
+- [Quote Generator EN](https://ndasi.com/construction-tools-quote.html): Items, categories, margin then discount, local saving, JSON export/import, A4 print
+- [Générateur de devis FR](https://ndasi.com/construction-tools-quote-fr.html)
+- [Solar & Generator Calculator EN](https://ndasi.com/construction-tools-solar.html): Panels, batteries and inverter from daily use; generator orientation sizes
+- [Calculateur solaire & groupe FR](https://ndasi.com/construction-tools-solar-fr.html)
+- [Transport & Truck Calculator EN](https://ndasi.com/construction-tools-transport.html): Truck trips and delivery cost by the limiting factor, weight or volume
+- [Calculateur transport & camion FR](https://ndasi.com/construction-tools-transport-fr.html)
+
 ## Optional
 
 - [Sitemap](https://ndasi.com/sitemap.php)

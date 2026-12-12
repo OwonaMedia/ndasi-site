@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time & Labour Calculator — Crew Days & Labour Cost in FCFA | NDASI</title>
+<meta name="description" content="Calculate crew days and labour cost for building tasks in Cameroon, by day rate or piece rate, with market day rates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-time.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-time.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-time-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-time.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Time & Labour Calculator — Crew Days & Labour Cost in FCFA | NDASI">
+<meta property="og:description" content="Calculate crew days and labour cost for building tasks in Cameroon, by day rate or piece rate, with market day rates.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-time.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Time & Labour Calculator", "url": "https://ndasi.com/construction-tools-time.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Time & Labour", "item": "https://ndasi.com/construction-tools-time.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is there no default daily output?", "acceptedAnswer": {"@type": "Answer", "text": "No official productivity tables exist for Cameroon, and output depends on your crew, the site and the material. A default would be an invented number — so the output per day is a mandatory input you take from your own experience."}}, {"@type": "Question", "name": "Are the day rates official?", "acceptedAnswer": {"@type": "Answer", "text": "There is no official BTP wage table. The defaults are market observations from job listings in Yaoundé/Douala (mason 7,000 FCFA/day, helper 3,500 FCFA/day); the only legal anchor is the SMIG minimum wage of 60,000 FCFA/month."}}, {"@type": "Question", "name": "Why does the cost use the raw duration, not the rounded one?", "acceptedAnswer": {"@type": "Answer", "text": "The displayed duration is rounded up to half days for planning; the labour cost multiplies the team day cost by the exact (raw) duration so the two stay consistent when you change the team count."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-time-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="time"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Time & Labour</div><h1>Time &amp; <em>Labour</em> Calculator</h1><p class="lede">Crew days and labour cost for your building tasks — by day rate or piece rate, with Cameroonian market rates.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><div class="field"><label for="taskSel">Task</label><select id="taskSel"><option value="blocks" selected>Block laying</option><option value="formwork">Formwork</option><option value="plaster">Plastering</option><option value="own">Own task</option></select></div><div class="field"><label for="inQty">Quantity <span id="unitLbl"></span></label><input type="range" id="rgQty" min="0" max="10000" step="10" value="1000"><input type="number" id="inQty" step="10" value="1000"></div><div class="mode-cards"><button type="button" class="mode-card on" data-tmode="day">Day rate</button><button type="button" class="mode-card" data-tmode="piece">Piece rate</button></div><div id="dayInputs"><div class="field"><label for="inOutput">Output per team per day (mandatory) <span id="unitLbl2"></span></label><input type="number" id="inOutput" step="1" value="" placeholder="—"></div><div class="field"><label for="inTeams">Teams</label><input type="number" id="inTeams" value="1" min="1" step="1"></div><div class="field"><label for="inMasons">Masons (count)</label><input type="number" id="inMasons" value="1" min="0" step="1"></div><div class="field"><label for="inMasonRate">Mason rate (FCFA/day)</label><input type="number" id="inMasonRate" value=""></div><div class="field"><label for="inHelpers">Helpers (count)</label><input type="number" id="inHelpers" value="2" min="0" step="1"></div><div class="field"><label for="inHelperRate">Helper rate (FCFA/day)</label><input type="number" id="inHelperRate" value=""></div></div><div id="pieceInputs" style="display:none"><div class="field"><label for="inPieceRate">Piece rate (FCFA per unit)</label><input type="number" id="inPieceRate" value=""></div></div></div><div class="panel"><h3>Results</h3><div id="dayResults"><div class="out-row"><span>Team cost per day</span><b id="outTeamCost">–</b></div><div class="out-row"><span>Duration (rounded to half days)</span><b id="outDays">–</b></div><div class="out-row"><span>Labour cost</span><b id="outLabour">–</b></div><div class="out-row"><span>Output per person per day</span><b id="outPerPerson">–</b></div><div class="warn-line" id="outHint">Enter the daily output (mandatory) and at least one worker to see duration and cost.</div></div><div id="pieceResults" style="display:none"><div class="out-row"><span>Piece-rate cost</span><b id="outPieceCost">–</b></div></div><p class="tool-note" id="smigLine"></p><div class="out-total"><span>Total labour</span><b id="outTotal">–</b></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div></div></div></div></section><div class="wrap"><div class="expert-box" id="expertBox"><label class="expert-toggle"><input type="checkbox" id="expertToggle"><span>Expert mode</span></label><p class="expert-warn">⚠ Expert mode: You are changing stored standard/reference values at your own responsibility. Changed values are marked in the result.</p><div class="expert-fields" id="expertFields" style="display:none"></div><div class="expert-actions" id="expertActions" style="display:none"><button type="button" class="btn btn-light" id="expertReset">Reset to standard values</button></div><p class="expert-changed" id="expertChanged" style="display:none"></p></div></div><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>No official productivity tables exist — the daily output is your own experience value (mandatory input, no invented default).</li><li>Default rates: mason 7,000 FCFA/day, helper 3,500 FCFA/day (market observations Yaoundé/Douala, Nov–Dec 2026).</li><li>Foreman: about 200,000 FCFA/month (estimate) — no proven day rate, so no automatic team line.</li><li>Legal anchor: SMIG 60,000 FCFA/month (Décret n°2023/00338/PM of 21 Mar 2023).</li><li>The displayed duration rounds up to half days; the cost uses the exact duration.</li><li id="expertAssumpItem" style="display:none"></li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Planning time <em>and people</em></h2><p>How many days to lay 1,000 blocks, form 80 m² or plaster a wall? Enter the quantity and your crew’s daily output — from your experience, because no official table exists — and the tool calculates duration and labour cost, by day rate or piece rate.</p><p>The default rates come from real job listings in Yaoundé and Douala; the SMIG is shown as the legal anchor. Adjust everything to your site.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>Why is there no default daily output?</summary><p>No official productivity tables exist for Cameroon, and output depends on your crew, the site and the material. A default would be an invented number — so the output per day is a mandatory input you take from your own experience.</p></details><details class="faq"><summary>Are the day rates official?</summary><p>There is no official BTP wage table. The defaults are market observations from job listings in Yaoundé/Douala (mason 7,000 FCFA/day, helper 3,500 FCFA/day); the only legal anchor is the SMIG minimum wage of 60,000 FCFA/month.</p></details><details class="faq"><summary>Why does the cost use the raw duration, not the rounded one?</summary><p>The displayed duration is rounded up to half days for planning; the labour cost multiplies the team day cost by the exact (raw) duration so the two stay consistent when you change the team count.</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-quote.html">Quote Generator</a><a href="construction-tools-concrete.html">Concrete & Mortar</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Day rates — job-market observations Yaoundé/Douala (Job Cameroun, job-cameroun.com, Nov–Dec 2026; Hancover BTP reference rates, hancover-btp.netlify.app); piece rates — Job Cameroun listings (Dec 2026); legal minimum wage (SMIG) 60,000 FCFA/month — Décret n°2023/00338/PM of 21 Mar 2023. No official productivity tables exist — output rates are your own values. Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Time & Labour Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Output = own value (mandatory); rates = market observations.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div id="prExpert"></div><div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-time.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>
