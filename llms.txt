@@ -35,6 +35,19 @@ Important facts:
 - [About FR (md)](https://ndasi.com/about-fr.md)
 - [CSEB / SEB (md)](https://ndasi.com/cseb-blocks.md)
 
+## Construction Tools (free calculators, EN + FR)
+
+- [Construction Tools hub EN](https://ndasi.com/construction-tools.html): All 14 NDASI building calculators for Cameroon, with sourced FCFA prices
+- [Outils de construction (hub FR)](https://ndasi.com/construction-tools-fr.html): Les 14 calculateurs de construction NDASI pour le Cameroun
+- [Concrete & Mortar Calculator EN](https://ndasi.com/construction-tools-concrete.html): Cement bags, sand, gravel and water per m³, regional cement prices
+- [Calculateur béton & mortier FR](https://ndasi.com/construction-tools-concrete-fr.html)
+- [Foundation & Excavation Calculator EN](https://ndasi.com/construction-tools-foundation.html): Excavation, footing concrete, foundation blocks, backfill, spoil trips
+- [Calculateur fondations & fouilles FR](https://ndasi.com/construction-tools-foundation-fr.html)
+- [CSEB vs Concrete Blocks EN](https://ndasi.com/construction-tools-cseb.html): Honest finished-wall cost comparison, break-even block price, long-term electricity scenario
+- [BTC contre parpaings FR](https://ndasi.com/construction-tools-cseb-fr.html)
+
+Planned calculators (not yet live, listed on the hub as coming soon): Roofing, Steel Reinforcement, Paint & Plaster, Paving, Rainwater & Drainage, Septic Tank, Tiles, Construction Time & Labour, Construction Quote Generator, Solar & Generator, Transport & Truck.
+
 ## Optional
 
 - [Sitemap](https://ndasi.com/sitemap.php)

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foundation & Excavation Calculator — Digging, Concrete & Blocks in FCFA | NDASI</title>
+<meta name="description" content="Calculate excavation, footing concrete, foundation blocks, backfill and spoil-removal trips for your foundation in Cameroon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ndasi.css">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="canonical" href="https://ndasi.com/construction-tools-foundation.html">
+<link rel="alternate" hreflang="en" href="https://ndasi.com/construction-tools-foundation.html">
+<link rel="alternate" hreflang="fr" href="https://ndasi.com/construction-tools-foundation-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://ndasi.com/construction-tools-foundation.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Foundation & Excavation Calculator — Digging, Concrete & Blocks in FCFA | NDASI">
+<meta property="og:description" content="Calculate excavation, footing concrete, foundation blocks, backfill and spoil-removal trips for your foundation in Cameroon.">
+<meta property="og:url" content="https://ndasi.com/construction-tools-foundation.html">
+<meta property="og:image" content="https://ndasi.com/NDASI_Logo_MASTER.PNG">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Foundation & Excavation Calculator", "url": "https://ndasi.com/construction-tools-foundation.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "XAF"}, "inLanguage": ["en", "fr"], "provider": {"@type": "Organization", "name": "NDASI Construction Materials", "url": "https://ndasi.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ndasi.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "Construction Tools", "item": "https://ndasi.com/construction-tools.html"}, {"@type": "ListItem", "position": 3, "name": "Foundation & Excavation", "item": "https://ndasi.com/construction-tools-foundation.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How deep should a foundation be in Cameroon?", "acceptedAnswer": {"@type": "Answer", "text": "This calculator covers depths from 0.1 m to 3 m and leaves the choice to you and your engineer — the right depth depends on the soil, the building load and local practice. Enter your planned depth and the tool works out digging, concrete and block quantities for it."}}, {"@type": "Question", "name": "What does the soil loosening percentage mean?", "acceptedAnswer": {"@type": "Answer", "text": "Dug-up soil takes more space than soil in the ground. The default 25 % is a marked assumption: 8 m³ of digging becomes about 10 m³ of loose soil. It affects how much soil stays as backfill and how many truck trips you need for removal."}}, {"@type": "Question", "name": "Why is there no default price for spoil-removal trips?", "acceptedAnswer": {"@type": "Answer", "text": "Our price research found no reliable published rate for a removal trip — it depends on distance and the truck owner. The field stays empty on purpose: enter your local rate and the trips join the total; without it, the total simply leaves them out and says so."}}, {"@type": "Question", "name": "Which foundation types does the calculator cover?", "acceptedAnswer": {"@type": "Answer", "text": "Strip footings, pad footings, raft foundations and plain trenches. For pad footings, the foundation wall is calculated around the pad perimeter (4 × width)."}}]}</script>
+</head>
+<body>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="https://ndasi.com/construction-tools-foundation-fr.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#prices">Prices</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#products">Products</a>
+      <a href="construction-tools.html">Tools</a>
+      <a href="index.html#production">Production</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div data-tool="foundation"><section class="tool-head"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="construction-tools.html">Construction Tools</a><span>›</span>Foundation & Excavation</div><h1>Foundation &amp; <em>Excavation</em> Calculator</h1><p class="lede">Digging volume, footing concrete, foundation blocks, backfill and spoil-removal trips — for strip, pad and raft foundations and trenches, with Cameroon prices.</p></div></section><section class="tool-sec"><div class="wrap"><div class="price-date-line"></div><div class="tool-grid"><div class="panel"><h3>Your inputs</h3><div class="mode-cards"><button type="button" class="mode-card on" data-ftype="strip">Strip footing</button><button type="button" class="mode-card" data-ftype="pad">Pad footing</button><button type="button" class="mode-card" data-ftype="raft">Raft</button><button type="button" class="mode-card" data-ftype="trench">Trench only</button></div><div class="field"><label for="inL">Longueur (m)</label><input type="range" id="rgL" min="0" max="100" step="0.1" value="20"><input type="number" id="inL" step="0.1" value="20"></div><div class="field"><label for="inB">Largeur (m)</label><input type="range" id="rgB" min="0" max="3" step="0.05" value="0.5"><input type="number" id="inB" step="0.05" value="0.5"></div><div class="field"><label for="inT">Depth (m)</label><input type="range" id="rgT" min="0.1" max="3" step="0.05" value="0.8"><input type="number" id="inT" step="0.05" value="0.8"></div><div class="field"><label for="inConc">Footing concrete thickness (m)</label><input type="range" id="rgConc" min="0.05" max="0.6" step="0.05" value="0.25"><input type="number" id="inConc" step="0.05" value="0.25"></div><div class="field"><label for="inWallH">Foundation wall height (m)</label><input type="range" id="rgWallH" min="0" max="1.5" step="0.05" value="0.6"><input type="number" id="inWallH" step="0.05" value="0.6"></div><div class="field"><label for="blockSel">Foundation wall block</label><select id="blockSel"><option value="foundationBlock" selected>Foundation block 400 × 200 × 200</option><option value="hollowBlock400x150x200">Parpaing 400 × 150 × 200</option><option value="hollowBlock400x120x200">Parpaing 400 × 120 × 200</option></select></div><div class="field"><label for="inCount">Number of pieces</label><input type="number" id="inCount" value="1" min="1" step="1"></div><div class="field"><label for="mixSel">Concrete mix</label><select id="mixSel"><option value="1:1.5:3">1:1.5:3</option><option value="1:2:4" selected>1:2:4</option><option value="1:3:6">1:3:6</option><option value="1:4:8">1:4:8</option><option value="1:5:10">1:5:10</option></select></div><div class="field"><label for="regionSel">Region</label><select id="regionSel"><option value="yaounde" selected>Yaoundé</option><option value="douala">Douala</option><option value="limbe">Limbe</option><option value="buea">Buea</option><option value="kribi">Kribi</option></select></div><div class="field"><label for="inLoose">Soil loosening (%) — assumption</label><input type="range" id="rgLoose" min="0" max="40" step="1" value="25"><input type="number" id="inLoose" step="1" value="25"></div><div class="field"><label for="inReserve">Reserve (%)</label><input type="range" id="rgReserve" min="0" max="25" step="1" value="5"><input type="number" id="inReserve" step="1" value="5"></div><div class="field"><label for="inTruck">Truck capacity (m³)</label><input type="number" id="inTruck" value="10" step="0.5"></div><div class="field"><label for="inTrip">Price per spoil-removal trip (FCFA)</label><input type="number" id="inTrip" value=""></div><div class="price-box" id="pb-cement"></div><div class="price-box" id="pb-sand"></div><div class="price-box" id="pb-gravel"></div><div class="price-box" id="pb-block"></div></div><div class="panel"><h3>Results</h3><div class="warn-line" id="warnBox">Warning: the concrete and the wall are bigger than the excavation — please check your inputs.</div><div class="out-row"><span>Excavation (net / loose)</span><b id="outExc">–</b></div><div class="out-row"><span>Footing concrete</span><b id="outConc">–</b></div><div class="out-row"><span>Cement · sand · gravel</span><b id="outBags">–</b></div><div class="out-row"><span>Foundation blocks</span><b><span id="outBlocks">–</span><span class="sub" id="orgBlock"></span></b></div><div class="out-row"><span>Backfill</span><b id="outBackfill">–</b></div><div class="out-row"><span>Spoil removal (volume · trips)</span><b id="outSpoil">–</b></div><p class="tool-note" id="tripMissing" style="display:none">Trip price missing — spoil removal is not in the total.</p><h3 style="margin-top:26px">Cost breakdown</h3><div id="costBreak" class="cost-break"></div><div class="out-total"><span>Total cost</span><b id="outTotal">–</b></div><div class="bar-chart" id="volChart"></div><div class="btn-row"><a id="waBtn" class="btn btn-wa" href="#" target="_blank" rel="noopener">Request a quotation from NDASI</a><button type="button" class="btn btn-light" data-print>Print / save as PDF</button></div><p class="tool-note"><span id="orgCement"></span></p></div></div></div></section><div class="wrap"><details class="assumptions"><summary>Assumptions used</summary><div class="assump-body"><ul><li>Soil loosening 25 % — a marked assumption you can change; no published Cameroonian rate was found.</li><li>The reserve (5 % by default) applies to the concrete and the blocks.</li><li>For pad footings, the foundation wall runs around the pad perimeter (4 × width).</li><li>Wall thickness follows the block format: 0.15 m (150 blocks and the foundation block), 0.12 m (120 block).</li><li>The price per removal trip is your local value — no reliable published rate exists (a research gap, stated openly).</li></ul></div></details></div><section class="text-sec"><div class="wrap"><h2>Plan the digging and <em>foundation concrete</em></h2><p>Before the first concrete is poured, this foundation calculator answers the practical site questions: how many cubic metres must be dug, how much concrete goes into the footing, how many blocks form the foundation wall, how much of the soil comes back as backfill — and how many truck trips remove the rest.</p><p>Choose the foundation type (strip footing, pad footing, raft or plain trench), enter the dimensions, and quantities and costs update live with your region’s cement price and NDASI block prices. The removal-trip price stays your local value: no reliable published rate exists in Cameroon, so we do not invent one.</p></div></section><section class="faq-sec"><div class="wrap"><h2>Common questions</h2><details class="faq"><summary>How deep should a foundation be in Cameroon?</summary><p>This calculator covers depths from 0.1 m to 3 m and leaves the choice to you and your engineer — the right depth depends on the soil, the building load and local practice. Enter your planned depth and the tool works out digging, concrete and block quantities for it.</p></details><details class="faq"><summary>What does the soil loosening percentage mean?</summary><p>Dug-up soil takes more space than soil in the ground. The default 25 % is a marked assumption: 8 m³ of digging becomes about 10 m³ of loose soil. It affects how much soil stays as backfill and how many truck trips you need for removal.</p></details><details class="faq"><summary>Why is there no default price for spoil-removal trips?</summary><p>Our price research found no reliable published rate for a removal trip — it depends on distance and the truck owner. The field stays empty on purpose: enter your local rate and the trips join the total; without it, the total simply leaves them out and says so.</p></details><details class="faq"><summary>Which foundation types does the calculator cover?</summary><p>Strip footings, pad footings, raft foundations and plain trenches. For pad footings, the foundation wall is calculated around the pad perimeter (4 × width).</p></details></div></section><div class="wrap"><div class="rel-links"><a href="construction-tools-concrete.html">Concrete & Mortar</a><a href="construction-tools-cseb.html">CSEB vs Concrete Blocks</a><a href="construction-tools.html">All tools</a></div></div><div class="wrap"><div class="sources-fineprint">Sources: Concrete mix tables — Concrete Calculator (concretecalculator.org/blog/concrete-mix-ratios/, retrieved 12 Dec 2026); block prices — NDASI price list (ndasi.com, 2026); cement/sand/gravel prices — Infos Pratiques Cameroun (infospratiques.cm, 2026) and F2 CAD Academy (f2cadacademy.com, Nov 2026); soil loosening 25 % (assumption). Prices checked on 12 Dec 2026 — reference values, actual prices may vary.</div></div><div class="print-sheet">
+<h1 class="tool-name-print">Foundation & Excavation Calculator</h1>
+<h2>Inputs</h2><p id="prInputs"></p>
+<h2>Results</h2><div id="prResults"></div>
+<h2>Assumptions</h2><p>Soil loosening 25 % (assumption), reserve 5 %.</p>
+<h2>Price basis & sources</h2><div class="price-date-line"></div><div class="ps-sources" id="prSources"></div>
+<div class="ps-foot">NDASI Construction Materials · Mvan, Yaoundé · WhatsApp +237 651 322 591 · Non-binding estimate.</div>
+</div></div><script src="assets/prices-snapshot.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/calc-foundation.js"></script>
+<script src="assets/ndasi.js"></script>
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Hollow blocks</a></li>
+          <li><a href="#products">Foundation &amp; decking</a></li>
+          <li><a href="#products">Interlocking pavers</a></li>
+          <li><a href="#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#prices">Official prices</a></li>
+          <li><a href="#production">Production</a></li>
+          <li><a href="#calculator">Block calculator</a></li>
+          <li><a href="https://ndasi.com/shop/en/" target="_blank" rel="noopener">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="https://ndasi.com/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237651322591?text=Hello%21%20I%27m%20interested%20in%20your%20construction%20materials." target="_blank" rel="noopener" aria-label="Chat with NDASI on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+</body>
+</html>
