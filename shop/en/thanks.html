@@ -7,8 +7,9 @@
 <meta name="robots" content="noindex,nofollow"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
 <link rel="icon" href="https://ndasi.com/NDASI_Logo_MASTER.PNG"/>
+<link rel="stylesheet" href="/assets/ndasi.css"/>
 <link rel="stylesheet" href="../shop.css"/>
 <script>window.NDASI_SHOP={shopId:"ndasi",shopLive:true,apiBase:"https://owona.de",language:"en",xafRate:655,checkoutUrl:"./checkout.html",catalogUrl:"./index.html",products:[
   {id:"ndasi-brick-wall",name:"Briques pour murs (Wall blocks)",name_en:"Wall blocks (Briques pour murs)",unit_amount:57,xaf_unit_amount:375,type:"physical",available:true,max_quantity:20000},
@@ -21,19 +22,44 @@
   {id:"ndasi-art-of-earth-en",name:"The Art of Earth",unit_amount:299,language:"en",type:"ebook",available:false}
 ]};</script>
 <script src="../shop.js" defer></script>
+<script src="/assets/ndasi.js" defer></script>
 </head>
 <body>
-<header>
-  <div class="nav">
-    <a class="logo" href="https://ndasi.com/index.html"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI"/></a>
-    <div style="display:flex;align-items:center;gap:16px">
-      <nav>
-        <a href="https://ndasi.com/index.html">Home</a>
-        <a href="https://ndasi.com/cseb-blocks.html">CSEB</a>
-        <a class="active" href="./index.html">Shop</a>
-        <a href="https://ndasi.com/contact.html">Contact</a>
-      </nav>
-      <div class="langs"><a class="" href="../merci.html">FR</a><a class="active" href="./thanks.html">EN</a></div>
+<div class="topbar">
+  <div class="wrap">
+    <div class="loc"><span class="dot"></span> MVAN · ENTRÉE COMPLEXE BEAC — Yaoundé, CAMEROON <span class="hide-s">&nbsp;·&nbsp; PRODUCTION OPEN TODAY</span></div>
+    <nav>
+      <a href="tel:+237651322591" class="hide-s">+237 6 51 32 25 91</a>
+      <a href="mailto:info@ndasi.com" class="hide-s">INFO@NDASI.COM</a>
+      <span class="lang"><b>EN</b> &nbsp;|&nbsp; <a href="/shop/merci.html">FR</a></span>
+    </nav>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="mainNav">
+  <div class="wrap">
+    <a class="brand" href="/index.html" aria-label="Ndasi home">
+      <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+      <span class="brand-t"><strong>NDASI</strong><span>Construction Materials</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/prices.html">Prices</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="/products.html">Products</a>
+      <a href="/construction-tools.html">Tools</a>
+      <a href="/production.html">Production</a>
+      <a href="/about.html">About</a>
+      <a href="/services.html">Services</a>
+      <a href="/future.html">Innovation</a>
+      <a href="/blog.php">Blog</a>
+      <a href="https://cmrec.ndasi.com/?lang=en" target="_blank" rel="noopener">Site Security</a>
+      <a href="/shop/en/" class="active" aria-current="page">Shop</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-terra btn-sm" href="/shop/en/">Order in the shop</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -45,11 +71,44 @@
 </main>
 <footer>
   <div class="wrap">
-    <div>© NDASI · Salomon Firmin Owona</div>
-    <div>
-      <a href="./terms.html">Terms</a> ·
-      <a href="./withdrawal.html">Withdrawal</a> ·
-      <a href="https://ndasi.com/privacy.html">Privacy</a>
+    <div class="foot-grid">
+      <div>
+        <span class="logo-box"><img src="https://ndasi.com/NDASI_Logo_MASTER.PNG" alt="NDASI logo"></span>
+        <p style="max-width:34ch">Premium cement blocks, pavers and stabilised earth blocks — engineered and manufactured in Yaoundé, Cameroon.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="/index.html#products">Hollow blocks</a></li>
+          <li><a href="/index.html#products">Foundation &amp; decking</a></li>
+          <li><a href="/index.html#products">Interlocking pavers</a></li>
+          <li><a href="/index.html#products">CSEB earth blocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/index.html#prices">Official prices</a></li>
+          <li><a href="/index.html#production">Production</a></li>
+          <li><a href="/index.html#calculator">Block calculator</a></li>
+          <li><a href="/shop/en/">Online shop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mvan / Entrée Complexe Beac, Yaoundé</li>
+          <li><a href="tel:+237651322591">+237 6 51 32 25 91</a></li>
+          <li><a href="mailto:info@ndasi.com">info@ndasi.com</a></li>
+          <li><a href="/index-fr.html">Version française →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="shop-legal"><span class="lbl">Shop</span><a href="./terms.html">Shop Terms</a> · <a href="./withdrawal.html">Withdrawal</a> · <a href="/privacy.html">Privacy</a></div>
+    <div class="foot-bot">
+      <span>© 2026 Ndasi Construction Materials</span>
+      <span><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/refunds.html">Sales and Refunds</a> · <a href="/legal.html">Legal</a></span>
+      <span>Yaoundé · Cameroon — EN | FR</span>
     </div>
   </div>
 </footer>
