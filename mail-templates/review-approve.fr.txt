@@ -1,0 +1,36 @@
+NDASI — Matériaux de construction · Yaoundé, Cameroun
+=====================================================
+
+NOUVEL AVIS — VALIDATION REQUISE
+
+Un visiteur vient de déposer un avis sur ndasi.com. Il n'est PAS
+encore public. Lisez-le ci-dessous et décidez : approuvez-le et
+il apparaît sur le site, ou rejetez-le et il est supprimé.
+
+--------------------------------------------------
+Note : {{rating_stars}} ({{rating}} sur 5)
+
+« {{review_text}} »
+
+— {{reviewer_name}}
+Déposé le : {{review_date}} · Langue de l'avis : {{review_language}}
+--------------------------------------------------
+
+APPROUVER ET PUBLIER :
+{{approve_url}}
+
+REJETER ET SUPPRIMER :
+{{reject_url}}
+
+Chaque lien ouvre une page de confirmation sur ndasi.com —
+l'action ne s'exécute que lorsque vous la confirmez sur cette
+page. Les deux liens expirent le {{expiry_date}} ; utiliser l'un
+d'eux annule l'autre.
+
+--------------------------------------------------
+NDASI · Mvan / Entrée Complexe Beac, Yaoundé, Cameroun
++237 6 51 32 25 91 · info@ndasi.com · https://ndasi.com
+
+E-mail interne de modération pour l'équipe NDASI. Ne le
+transférez pas : les liens de cet e-mail permettent de publier
+ou de supprimer l'avis ci-dessus.

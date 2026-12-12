@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__ . '/ndasi_db.php';
+require_once __DIR__ . '/ndasi_mailflows.php';
 
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
@@ -56,16 +57,54 @@ try {
             exit;
         }
 
+        $lang = preg_replace('/[^a-z]/', '', strtolower((string)($input['language'] ?? $_POST['language'] ?? 'en'))) ?: 'en';
+        if (!in_array($lang, ['en', 'fr'], true)) {
+            $lang = 'en';
+        }
+
+        // Rate limit: max. 5 submissions per IP per hour (SPEC §5)
+        if (!ndasi_mf_rate_ok($pdo, 'review_ip', ndasi_mf_client_ip(), 5, 3600)) {
+            http_response_code(429);
+            echo json_encode([
+                'success' => false,
+                'error' => $lang === 'fr'
+                    ? 'Trop d\'avis envoyés. Veuillez réessayer plus tard.'
+                    : 'Too many reviews submitted. Please try again later.',
+            ]);
+            exit;
+        }
+
         // strip tags for storage
         $name = strip_tags($name);
         $review_text = strip_tags($review_text);
 
-        // Moderation: new reviews stay hidden until approved
+        // Moderation: new reviews stay hidden until approved.
+        // Two single-use decision tokens (approve / reject), only hashes stored (SPEC §4).
+        $approveToken = ndasi_mf_new_token();
+        $rejectToken = ndasi_mf_new_token();
         $stmt = $pdo->prepare(
-            'INSERT INTO public.reviews (name, rating, review_text, is_approved) VALUES (?, ?, ?, false)'
+            'INSERT INTO public.reviews (name, rating, review_text, is_approved, language, approve_token_hash, reject_token_hash, token_expires_at)
+             VALUES (?, ?, ?, false, ?, ?, ?, NOW() + INTERVAL \'30 days\')
+             RETURNING id'
         );
-        $stmt->execute([$name, $rating, $review_text]);
-        $lang = preg_replace('/[^a-z]/', '', strtolower((string)($input['language'] ?? $_POST['language'] ?? 'en'))) ?: 'en';
+        $stmt->execute([
+            $name,
+            $rating,
+            $review_text,
+            $lang,
+            ndasi_mf_token_hash($approveToken),
+            ndasi_mf_token_hash($rejectToken),
+        ]);
+        $reviewId = (int)$stmt->fetchColumn();
+
+        // Moderation e-mail to info@ndasi.com with the two decision links (SPEC §2).
+        // A mail failure must not fail the submission — the review is stored and pending.
+        try {
+            ndasi_mf_send_review_moderation_mail($pdo, $reviewId, $name, $rating, $review_text, $lang, $approveToken, $rejectToken);
+        } catch (Throwable $mailError) {
+            error_log('NDASI review moderation mail failed for review ' . $reviewId . ': ' . $mailError->getMessage());
+        }
+
         $okMsg = $lang === 'fr'
             ? 'Merci ! Votre avis sera publié après validation.'
             : 'Thank you! Your review will appear after approval.';
@@ -78,4 +117,38 @@ try {
 } catch (Throwable $e) {
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Database error']);
+}
+
+function ndasi_mf_send_review_moderation_mail(
+    PDO $pdo,
+    int $reviewId,
+    string $name,
+    int $rating,
+    string $reviewText,
+    string $lang,
+    string $approveToken,
+    string $rejectToken
+): void {
+    $base = ndasi_mf_site_base();
+    $expiryTs = time() + 30 * 86400;
+    $vars = [
+        '{{reviewer_name}}' => $name,
+        '{{rating}}' => (string)$rating,
+        '{{rating_stars}}' => ndasi_mf_stars($rating),
+        '{{review_text}}' => $reviewText,
+        '{{review_date}}' => ndasi_mf_format_date($lang, time(), true),
+        '{{review_language}}' => $lang === 'fr' ? 'Français' : 'English',
+        '{{approve_url}}' => $base . '/review-action.php?t=' . $approveToken,
+        '{{reject_url}}' => $base . '/review-action.php?t=' . $rejectToken,
+        '{{expiry_date}}' => ndasi_mf_format_date($lang, $expiryTs),
+    ];
+    $htmlVars = $vars;
+    $htmlVars['{{reviewer_name}}'] = ndasi_mf_esc($name);
+    $htmlVars['{{review_text}}'] = nl2br(ndasi_mf_esc($reviewText));
+    $html = ndasi_mf_render('review-approve', $lang, 'html', $htmlVars);
+    $text = ndasi_mf_render('review-approve', $lang, 'txt', $vars);
+    $subject = $lang === 'fr'
+        ? 'Nouvel avis NDASI : ' . $rating . '★ de ' . $name . ' — approuver ou rejeter'
+        : 'New NDASI review: ' . $rating . '★ from ' . $name . ' — approve or reject';
+    ndasi_mf_send_multipart(ndasi_mf_moderation_email(), $subject, $html, $text);
 }
