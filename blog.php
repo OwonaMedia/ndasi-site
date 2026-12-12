@@ -71,9 +71,12 @@ header('Content-Type: text/html; charset=utf-8');
     <meta name="author" content="Salomon F. Owona">
     <link rel="author" href="https://salomonowona.com">
     <link rel="alternate" type="application/rss+xml" title="NDASI Blog" href="feed.php?lang=<?= ndasi_h($lang) ?>">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/ndasi.css">
+    <link rel="stylesheet" href="assets/blog.css">
     <?= ndasi_seo_json_ld(ndasi_seo_organization()) ?>
 </head>
 <body>
@@ -170,7 +173,7 @@ header('Content-Type: text/html; charset=utf-8');
 </section>
 
 <?= ndasi_footer($lang) ?>
-<?= ndasi_slide_menu_js() ?>
+<?= ndasi_page_scripts() ?>
 <?php if ($anyHeroVideo): ?>
 <script src="hero-video.js" defer></script>
 <?php endif; ?>
