@@ -62,6 +62,18 @@
 .warn-line{display:none;background:rgba(232,165,131,.14);border:1px solid #E8A583;color:#FFD9BE;border-radius:10px;padding:13px 16px;font-size:13.5px;margin:0 0 18px}
 .btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .btn-row .btn{flex:1;min-width:200px}
+/* fix: long CTA labels in the result button row must never overflow.
+   .btn (ndasi.css) is white-space:nowrap and .btn-row .btn had flex:1 +
+   min-width:200px, so at 540px viewport the WhatsApp CTA text (239px)
+   overflowed its 207px box and was covered by the print button
+   (measured on the live page, Tool-Reel pilot v2, 18.12.2026). Scoped
+   to .btn-row (tool result panels only): labels may wrap inside their
+   button, buttons may shrink below 200px, and on narrow screens the
+   row stacks full-width. EN "Request a quotation from NDASI" and FR
+   "Demander un devis a NDASI" / "Imprimer / enregistrer en PDF"
+   then always fit. */
+.btn-row .btn{white-space:normal;text-align:center;line-height:1.4;min-width:0}
+@media(max-width:640px){.btn-row{flex-direction:column}.btn-row .btn{flex:1 1 auto;width:100%}}
 
 /* bar chart */
 .bar-chart{margin-top:22px;display:grid;gap:10px}

@@ -33,6 +33,23 @@ RewriteRule ^mentions-legales/?$ /legal-fr.html [L,R=301]
 RewriteRule ^legal-notice\.html?$ /legal.html [L,R=301]
 RewriteRule ^legal-notice/?$ /legal.html [L,R=301]
 
+# Tool short links for reel descriptions (-> EN tool pages)
+#   https://ndasi.com/cal_cseb
+RewriteRule ^cal_mortar/?$ /construction-tools-concrete.html [L,R=301]  # Concrete & Mortar Calculator
+RewriteRule ^cal_foundation/?$ /construction-tools-foundation.html [L,R=301]  # Foundation & Excavation Calculator
+RewriteRule ^cal_roof/?$ /construction-tools-roof.html [L,R=301]  # Roofing Calculator
+RewriteRule ^cal_steel/?$ /construction-tools-steel.html [L,R=301]  # Steel Reinforcement Calculator
+RewriteRule ^cal_paint/?$ /construction-tools-paint.html [L,R=301]  # Paint & Plaster Calculator
+RewriteRule ^cal_paving/?$ /construction-tools-paving.html [L,R=301]  # Paving Calculator
+RewriteRule ^cal_rain/?$ /construction-tools-rainwater.html [L,R=301]  # Rainwater Calculator
+RewriteRule ^cal_septic/?$ /construction-tools-septic.html [L,R=301]  # Septic Tank Calculator
+RewriteRule ^cal_tile/?$ /construction-tools-tiles.html [L,R=301]  # Tile Calculator
+RewriteRule ^cal_time/?$ /construction-tools-time.html [L,R=301]  # Time & Labour Calculator
+RewriteRule ^cal_cseb/?$ /construction-tools-cseb.html [L,R=301]  # CSEB vs Concrete Blocks Calculator
+RewriteRule ^cal_quote/?$ /construction-tools-quote.html [L,R=301]  # Quote Generator
+RewriteRule ^cal_solar/?$ /construction-tools-solar.html [L,R=301]  # Solar & Generator Calculator
+RewriteRule ^cal_transport/?$ /construction-tools-transport.html [L,R=301]  # Transport & Truck Calculator
+
 # Short links for social captions (→ short.php → post.php)
 #   https://ndasi.com/s/dbece52a
 #   https://ndasi.com/s/dbece52a/fr
