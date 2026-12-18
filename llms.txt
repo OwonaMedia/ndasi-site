@@ -72,6 +72,22 @@ Important facts:
 - [Transport & Truck Calculator EN](https://ndasi.com/construction-tools-transport.html): Truck trips and delivery cost by the limiting factor, weight or volume
 - [Calculateur transport & camion FR](https://ndasi.com/construction-tools-transport-fr.html)
 
+Short links (aliases used in NDASI reel descriptions; each redirects to the EN calculator):
+- https://ndasi.com/cal_mortar -> Concrete & Mortar Calculator (https://ndasi.com/construction-tools-concrete.html)
+- https://ndasi.com/cal_foundation -> Foundation & Excavation Calculator (https://ndasi.com/construction-tools-foundation.html)
+- https://ndasi.com/cal_roof -> Roofing Calculator (https://ndasi.com/construction-tools-roof.html)
+- https://ndasi.com/cal_steel -> Steel Reinforcement Calculator (https://ndasi.com/construction-tools-steel.html)
+- https://ndasi.com/cal_paint -> Paint & Plaster Calculator (https://ndasi.com/construction-tools-paint.html)
+- https://ndasi.com/cal_paving -> Paving Calculator (https://ndasi.com/construction-tools-paving.html)
+- https://ndasi.com/cal_rain -> Rainwater Calculator (https://ndasi.com/construction-tools-rainwater.html)
+- https://ndasi.com/cal_septic -> Septic Tank Calculator (https://ndasi.com/construction-tools-septic.html)
+- https://ndasi.com/cal_tile -> Tile Calculator (https://ndasi.com/construction-tools-tiles.html)
+- https://ndasi.com/cal_time -> Time & Labour Calculator (https://ndasi.com/construction-tools-time.html)
+- https://ndasi.com/cal_cseb -> CSEB vs Concrete Blocks Calculator (https://ndasi.com/construction-tools-cseb.html)
+- https://ndasi.com/cal_quote -> Quote Generator (https://ndasi.com/construction-tools-quote.html)
+- https://ndasi.com/cal_solar -> Solar & Generator Calculator (https://ndasi.com/construction-tools-solar.html)
+- https://ndasi.com/cal_transport -> Transport & Truck Calculator (https://ndasi.com/construction-tools-transport.html)
+
 ## Optional
 
 - [Sitemap](https://ndasi.com/sitemap.php)
